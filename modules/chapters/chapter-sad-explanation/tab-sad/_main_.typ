@@ -28,7 +28,7 @@
 #import "box/mode-of-transport-at-border.typ": content as mode-of-transport-at-border-box
 #import "box/inland-mode-of-transport.typ": content as inland-mode-of-transport-box
 #import "box/place-of-loading-discharge.typ": content as place-of-loading-discharge-box
-#import "box/bank-code.typ": content as bank-code-box
+#import "box/financial-and-banking-data.typ": content as financial-and-banking-box
 #import "box/office-of-entry-exit.typ": content as office-of-entry-exit-box
 #import "box/location-of-goods.typ": content as location-of-goods-box
 #import "box/packages-and-description-of-goods.typ": content as packages-and-description-of-goods-box
@@ -39,7 +39,7 @@
 #import "box/preference.typ": content as preference-box
 #import "box/procedure.typ": content as procedure-box
 #import "box/net-mass.typ": content as net-mass-box
-#import "box/box-39.typ": content as box-39-box
+#import "box/quota.typ": content as quota-box
 #import "box/transport-doc-previous-declaration.typ": content as transport-doc-previous-declaration-box
 #import "box/supplementary-units.typ": content as supplementary-units-box
 #import "box/item-price.typ": content as item-price-box
@@ -68,8 +68,8 @@
   #body
   #pagebreak()
 
-  #declaration-box
   #office-of-lodgement-destination-box
+  #declaration-box
   #exporter-consignor-box
   #forms-box
   #load-list-box
@@ -96,7 +96,7 @@
   #mode-of-transport-at-border-box
   #inland-mode-of-transport-box
   #place-of-loading-discharge-box
-  #bank-code-box
+  #financial-and-banking-box
   #office-of-entry-exit-box
   #location-of-goods-box
   #packages-and-description-of-goods-box
@@ -107,7 +107,7 @@
   #preference-box
   #procedure-box
   #net-mass-box
-  #box-39-box
+  #quota-box
   #transport-doc-previous-declaration-box
   #supplementary-units-box
   #item-price-box

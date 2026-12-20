@@ -10,6 +10,7 @@
 #let filling-method = [
   របៀបនៃការបំពេញ
 ]
+#let cross-field = []
 #let reference-code = [កូដយោង #text(weight: "bold")[ឧបសម្ព័ន្ធ]]
 #let example = [
   ឧទាហរណ៍
@@ -30,6 +31,6 @@
 #let content = [
   // === #{title}
   #overview
-  #align(center)[#sad-attached-document-ui()]
-  #generate-sad-explanation(filling-condition, filling-method, reference-code, example, common-error, note, reference-document)
+  #align(center)[#sad-scanned-document-ui()]
+  #generate-sad-explanation(filling-condition, filling-method, cross-field, reference-code, example, common-error, note, reference-document)
 ]

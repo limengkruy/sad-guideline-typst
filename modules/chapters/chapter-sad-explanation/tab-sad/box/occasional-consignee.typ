@@ -2,23 +2,40 @@
 
 #let title = [ប្រអប់ទី៩ - អ្នកនាំចូល/អ្នកនាំចេញម្ដងម្កាល]
 #let overview = [
-  #text(tracking:0.02em)[
-    សេចក្ដីពន្យល់
+  #text(tracking:-0.01em)[
+  ប្រអប់នេះត្រូវបានប្រើប្រាស់សម្រាប់ប្រតិបត្តិការនាំចូលឬនាំចេញទំនិញរបស់រូបវន្តបុគ្គល ឬអង្គភាព]ដែលមិនមែនជាក្រុមហ៊ុនអាជីវកម្មចុះបញ្ជីអចិន្ត្រៃយ៍ដូចជា ប្រជាពលរដ្ឋនាំចូលឬនាំចេញសម្ភារៈប្រើប្រាស់ផ្ទាល់ខ្លួន អង្គការឬស្ថានទូតដែលគ្មានលេខអត្តសញ្ញាណកម្មសារពើពន្ធ។ ការកំណត់នីតិវិធីសម្រាប់អ្នកនាំចេញ ឬអ្នកទទួលទំនិញម្តងម្កាល ជួយរក្សាគុណភាពទិន្នន័យរបស់រដ្ឋបាលគយ ព្រមទាំងសម្រួលលើសេវាសាធារណៈដល់សាធារណជនក្នុងការបំពេញប្រកាសទំនិញចូលឬចេញបានត្រឹមត្រូវស្របច្បាប់ ដោយមិនចាំបាច់មានការចុះបញ្ជីពាណិជ្ជកម្មពេញលេញ។
+  
+]
+#let filling-condition = [#filling-condition-option.conditional]
+#let filling-method = [
+  ប្រអប់នេះត្រូវបានបែងចែកជា៥ប្រអប់តូចៗ៖
+  - ប្រអប់លេខ១៖ សម្រាប់បំពេញកូដសម្គាល់ (ប្រសិនបើមាន)
+  - ប្រអប់លេខ២៖ សម្រាប់បំពេញកូដសញ្ជាតិ
+  - ប្រអប់លេខ៣៖ សម្រាប់បំពេញលេខអត្តសញ្ញាណប័ណ្ណ ឬលេខលិខិតឆ្លងដែន
+  - ប្រអប់លេខ៤៖ សម្រាប់បំពេញកាលបរិច្ឆេទផុតសុពលភាពអត្តសញ្ញាណប័ណ្ណ ឬលិខិតឆ្លងដែន
+  - ប្រអប់លេខ៥៖ សម្រាប់បំពេញឈ្មោះ លេខទូរស័ព្ទទំនាក់ទំនង និងអាសយដ្ឋាន តាមលំដាប់លំដោយ
+]
+#let cross-field = []
+#let reference-code = []
+#let example = [
+  លោក សុខ សុភ័ក្រ ដែលកាន់អត្តសញ្ញាណប័ណ្ណសញ្ជាតិខ្មែរ មានលេខ 301234567 បានផ្ញើទំនិញទៅកាន់ប្អូនប្រុសរបស់លោកនៅប្រទេសកូរ៉េ
+  #align(center)[
+    #let desc = text(size: body-font-size-small)[
+      SOK SOPHEAK
+      #linebreak()
+      031 234 567
+      #linebreak()
+      \#00, St. 149, Sangkat Khmuonh, Khan Sen Sok, Phnom Penh
+    ]
+    #occasional-consignee-box(financial-settlement-code: " ", nationality: "KH", id-number: "301234567", id-validity-date: "31/12/2030", info: desc)
   ]
 ]
-#let filling-condition = [#filling-condition-option.optional]
-#let filling-method = [
-  របៀបនៃការបំពេញ
-]
-#let reference-code = [កូដយោង #text(weight: "bold")[ឧបសម្ព័ន្ធ]]
-#let example = [
-  ឧទាហរណ៍
-]
 #let common-error = [
-  កំហុសដែលកើតមានជាចំបង
+  ការបំពេញព័ត៌មានមិនគ្រប់គ្រាន់ និងមិនសមស្របតាមលំដាប់លំដោយ
 ]
 #let note = [
-  កំណត់ចំណាំ
+  - #text(tracking:-0.02em)[ការបញ្ចូលព័ត៌មានត្រូវតែគ្រប់គ្រាន់ និងគួរស្របតាមលំដាប់លំដោយ (ឈ្មោះ លេខទូរស័ព្ទ អាសយដ្ឋាន) ដើម្បីបង្ករជាភាពងាយស្រួលក្នុងការត្រួតពិនិត្យ និងប្រើប្រាស់ព័ត៌មាន។]
+  - អាសយដ្ឋានគួរបំពេញដោយពេញលេញតាមទំរង់ លេខផ្ទះ ផ្លូវ ឃុំ/សង្កាត់ ស្រុក/ខណ្ឌ ខេត្ត/រាជធានី (\#Number, Street, Commune, District, Province/Capital)
 ]
 #let reference-document = [
   - ឯកសារយោងទី១
@@ -31,6 +48,6 @@
   === #{title}
   #overview
   #align(center)[#occasional-consignee-box()]
-  #generate-sad-explanation(filling-condition, filling-method, reference-code, example, common-error, note, reference-document)
+  #generate-sad-explanation(filling-condition, filling-method, cross-field, reference-code, example, common-error, note, reference-document)
   #pagebreak()
 ]

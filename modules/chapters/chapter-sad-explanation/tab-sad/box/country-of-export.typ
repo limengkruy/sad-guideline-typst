@@ -2,23 +2,35 @@
 
 #let title = [ប្រអប់ទី១៥ - ប្រទេសនាំចេញ]
 #let overview = [
-  #text(tracking:0.02em)[
-    សេចក្ដីពន្យល់
+  #text(tracking:-0.02em)[
+    ប្រទេសនាំចេញ សំដៅលើប្រទេសដែលបញ្ជូនទំនិញចេញដំបូងគេក្នុងប្រតិបត្តិការនាំចេញ។ ព័ត៌មាននេះមានសារៈសំខាន់ជាយុទ្ធសាស្ត្រក្នុងការជួយរដ្ឋបាលគយតាមដានខ្សែច្រវាក់ពាណិជ្ជកម្មអន្តរជាតិ គ្រប់គ្រងវិធានការត្រួតពិនិត្យទំនិញតាមតំបន់ភូមិសាស្ត្រ និងការចងក្រងស្ថិតិពាណិជ្ជកម្មជាតិ ព្រមទាំងផ្តល់កិច្ចសម្រួលពាណិជ្ជកម្មដល់ធុរជនក្នុងការផ្ទៀងផ្ទាត់ផ្លូវដឹកជញ្ជូនដើមឱ្យស្របតាមឯកសារដឹកជញ្ជូនអន្តរជាតិ។
   ]
 ]
-#let filling-condition = [#filling-condition-option.optional]
+#let filling-condition = [#filling-condition-option.required]
 #let filling-method = [
-  របៀបនៃការបំពេញ
+  ប្រអប់នេះត្រូវបានបែងចែកជា៣ផ្នែក៖
+  - ប្រអប់លេខ១ សម្រាប់បង្ហាញឈ្មោះប្រទេសនាំចេញ ស្របតាមការបំពេញកូដនៅប្រអប់លេខ២
+  - ប្រអប់លេខ២ សម្រាប់បំពេញកូដប្រទេសនាំចេញ
+  - ប្រអប់លេខ៣ សម្រាប់បំពេញកូដតំបន់នាំចេញ
 ]
-#let reference-code = [កូដយោង #text(weight: "bold")[ឧបសម្ព័ន្ធ]]
+#let cross-field = []
+#let reference-code = text(tracking:-0.03em)[កូដប្រទេសត្រូវបានប្រើប្រាស់កូដស្តង់ដារ២តួអក្សរ #text(font: body-font-no-auto)[(ISO 3166-1 alpha-2)]]
 #let example = [
-  ឧទាហរណ៍
+  - ឧទាហរណ៍ទី១៖ ក្រុមហ៊ុននៅប្រទេសកម្ពុជានាំចូលទំនិញដែលបានទិញពីក្រុមហ៊ុននៅប្រទេសចិន តែទំនិញត្រូវបានបញ្ជូនចេញពីប្រទេសសិង្ហបុរី ដូចនេះប្រអប់ទី១៥ ត្រូវតែបំពេញជា ប្រទេសសិង្ហបុរី។
+  #align(center)[#country-of-export-box(country-name: "Singapore", country-code: "SG", region-code: " ")]
+
+  - ឧទាហរណ៍ទី២៖ ក្រុមហ៊ុននៅប្រទេសកម្ពុជានាំចូលទំនិញដែលបានទិញពីក្រុមហ៊ុននៅប្រទេសចិន  ដោយបានផ្ទេរនាវានៅប្រទេសសិង្ហបុរី ដូចនេះប្រអប់ទី១៥ ត្រូវតែបំពេញជា ប្រទេសចិន។
+  #align(center)[#country-of-export-box(country-name: "China", country-code: "CN", region-code: " ")]
+
+  - ឧទាហរណ៍ទី៣៖ ក្រុមហ៊ុននៅប្រទេសកម្ពុជានាំចេញទំនិញទៅប្រទេសចិន ដូចនេះប្រអប់ទី១៥ ត្រូវតែបំពេញជា ប្រទេសកម្ពុជា។
+  #align(center)[#country-of-export-box(country-name: "Cambodia", country-code: "KH", region-code: " ")]
 ]
 #let common-error = [
-  កំហុសដែលកើតមានជាចំបង
+  - ការភាន់ច្រឡំរវាង ប្រទេសនាំចេញ ជាមួយនឹង ប្រទេសដើមកំណើតទំនិញ។
+  - ការភាន់ច្រឡំរវាងប្រទេសនាំចេញ និងប្រទេសបញ្ជូនចុងក្រោយក្នុង។
 ]
 #let note = [
-  កំណត់ចំណាំ
+  ព័ត៌មានប្រទេសនាំចេញ សម្រាប់បញ្ជាក់ពីប្រទេសដើមទីដែលទំនិញចាប់ផ្តើមធ្វើដំណើរ។ ក្នុងករណីការដឹកជញ្ជូនត្រង់ដោយគ្មានការផ្ទេរទំនិញនៅប្រទេសទី៣ កូដប្រទេសនាំចេញ នឹងត្រូវបំពេញដូចគ្នាទៅនឹងកូដក្នុងប្រអប់ទី១០។
 ]
 #let reference-document = [
   - ឯកសារយោងទី១
@@ -31,6 +43,6 @@
   === #{title}
   #overview
   #align(center)[#country-of-export-box()]
-  #generate-sad-explanation(filling-condition, filling-method, reference-code, example, common-error, note, reference-document)
+  #generate-sad-explanation(filling-condition, filling-method, cross-field, reference-code, example, common-error, note, reference-document)
   #pagebreak()
 ]
