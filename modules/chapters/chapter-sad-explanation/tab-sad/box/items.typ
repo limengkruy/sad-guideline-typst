@@ -2,28 +2,23 @@
 
 #let title = [ប្រអប់ទី៥ - ចំនួនមុខទំនិញ]
 #let overview = [
-  #text(tracking:0.02em)[
-    សេចក្ដីពន្យល់
+  #text(tracking:-0.02em)[
+    ផ្នែកចំនួនមុខទំនិញសម្រាប់បញ្ជាក់អំពីចំនួនសរុបនៃមុខទំនិញដាច់ដោយឡែកពីគ្នា ដែលបានប្រកាសនៅក្នុងប្រតិវេទន៍គយនោះ។ តួលេខនៃមុខទំនិញសរុបដើរតួជាសូចនាករគន្លឹះក្នុងការធានាគុណភាពទិន្នន័យសម្រាប់រដ្ឋបាលគយ ដោយធានាថាចំនួនទិន្នន័យជាក់ស្តែងដែលបានបញ្ចូលក្នុងផ្នែកព័ត៌មានមុខទំនិញ មានចំនួនស្មើគ្នានឹងចំនួនដែលបានកត់ត្រានៅលើក្បាលទំព័រប្រតិវេទន៍។ ទន្ទឹមនឹងនេះវាក៏ផ្តល់ភាពងាយស្រួលដល់ប្រតិវេទករក្នុងការផ្ទៀងផ្ទាត់ និងគ្រប់គ្រងបរិមាណមុខទំនិញតាមវិក្កយបត្រពាណិជ្ជកម្មឱ្យបានត្រឹមត្រូវ ជៀសវាងការខកខាន ឬការបាត់បង់ទិន្នន័យមុខទំនិញណាមួយកំឡុងពេលបំពេញឯកសារ។
   ]
 ]
-#let filling-condition = [#filling-condition-option.optional]
-#let filling-method = [
-  របៀបនៃការបំពេញ
-]
-#let reference-code = [កូដយោង #text(weight: "bold")[ឧបសម្ព័ន្ធ]]
+#let filling-condition = [#filling-condition-option.autocomplete]
+#let filling-method = []
+#let cross-field = []
+#let reference-code = []
 #let example = [
-  ឧទាហរណ៍
+  ប្រតិវេទករបានប្រកាសនាំចូលចំនួន ៣ មុខដោយឡែកពីគ្នា មាន ក្រណាត់កប្បាស ឡេវអាវ និងខ្សែរូត ដូចនេះប្រព័ន្ធស្វ័យប្រវត្តកម្មទិន្នន័យគយនឹងបំពេញលេខ ៣ នៅក្នុងប្រអប់ទី៥ ដោយស្វ័យប្រវត្តិ
+  #align(center)[#items-box(number-of-items: "3")]
 ]
-#let common-error = [
-  កំហុសដែលកើតមានជាចំបង
-]
+#let common-error = [ការភាន់ច្រឡំរវាង ចំនួនមុខទំនិញ (ប្រអប់ទី៥) ជាមួយនឹង ចំនួនកញ្ចប់សរុប (ប្រអប់ទី៦) ឬបរិមាណទំនិញសរុប]
 #let note = [
-  កំណត់ចំណាំ
+  មុខទំនិញនីមួយៗ ត្រូវបានកំណត់ឡើងនៅពេលដែលមានភាពខុសគ្នាលើចំណុចណាមួយដូចជា លេខកូដសុខដុមនីយកម្ម ប្រទេសដើមកំណើត របបគយ ឬការអនុវត្តការអនុគ្រោះពន្ធ។ ប្រសិនបើលក្ខណៈទាំងនេះខុសគ្នា ទោះបីជាទំនិញស្ថិតក្នុងវិក្កយបត្រតែមួយក៏ដោយ ក៏ត្រូវបំបែកជាមុខទំនិញដាច់ដោយឡែក ដែលនាំឱ្យតួលេខក្នុងប្រអប់ទី៥ កើនឡើងតាមនោះដែរ។
 ]
-#let reference-document = [
-  - ឯកសារយោងទី១
-  - ឯកសារយោងទី២
-]
+#let reference-document = []
 
 // ============ Content Generation ============
 
@@ -31,6 +26,6 @@
   === #{title}
   #overview
   #align(center)[#items-box()]
-  #generate-sad-explanation(filling-condition, filling-method, reference-code, example, common-error, note, reference-document)
+  #generate-sad-explanation(filling-condition, filling-method, cross-field, reference-code, example, common-error, note, reference-document)
   #pagebreak()
 ]

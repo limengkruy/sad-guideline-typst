@@ -12,6 +12,7 @@
 #let table-cell-background-color = accent-color-light
 
 #let body-font = "Khmer OS Siemreap-Kh Auto"
+#let body-font-no-auto = "Khmer OS Siemreap"
 #let header-font = "Khmer OS Muol Light-Kh Auto"
 #let footer-font = "Khmer OS Siemreap-Kh Auto"
 #let base-font-1 = "Khmer OS Muol Light-Kh Auto"
@@ -24,6 +25,9 @@
 #let barcode-font = "Khmer OS Siemreap-Kh Auto"
 
 #let body-font-size = 12pt
+#let body-font-size-small = 10pt
+#let body-font-size-extra-small = 9pt
+#let body-font-size-x-extra-small = 7pt
 #let header-font-size = 12pt
 #let footer-font-size = 10pt
 #let base-font-1-size = 32pt

@@ -3,22 +3,21 @@
 #let title = [ប្រអប់ទី១៤ - ប្រតិវេទករ/អ្នកតំណាង]
 #let overview = [
   #text(tracking:0.02em)[
-    សេចក្ដីពន្យល់
+    ប្រតិវេទករ ជាអ្នកបំពេញបែបបទ និងចុះហត្ថលេខាលើប្រតិវេទន៍គយ ក្នុងនាមខ្លួនឯង ឬតំណាងឱ្យម្ចាស់ទំនិញ ដែលនឹងត្រូវទទួលខុសត្រូវចំពោះមុខច្បាប់។ ប្រតិវេទករអាចជាជើងសារគយដែលបានទទួលការអនុញ្ញាតតាមផ្លូវច្បាប់ ដើម្បីធ្វើអាជីវកម្មបំពេញបែបបទបញ្ចេញទំនិញពីគយដោយផ្ទាល់ជាមួយរដ្ឋបាលគយក្នុងនាមម្ចាស់ទំនិញ។
   ]
 ]
-#let filling-condition = [#filling-condition-option.optional]
+#let filling-condition = [#filling-condition-option.autocomplete]
 #let filling-method = [
-  របៀបនៃការបំពេញ
+  នៅពេលប្រតិវេទករចូលប្រើប្រាស់គណនីប្រព័ន្ធស្វ័យប្រវត្តិកម្មគយ លេខ អ.ត.ប ឈ្មោះក្រុមហ៊ុន និងអាសយដ្ឋានរបស់ប្រតិវេទករ ឬជើងសារគយ នឹងត្រូវប្រព័ន្ធទាញយកមកបំពេញក្នុងប្រអប់នេះដោយស្វ័យប្រវត្តិ
 ]
+#let cross-field = []
 #let reference-code = [កូដយោង #text(weight: "bold")[ឧបសម្ព័ន្ធ]]
-#let example = [
-  ឧទាហរណ៍
-]
+#let example = []
 #let common-error = [
   កំហុសដែលកើតមានជាចំបង
 ]
 #let note = [
-  កំណត់ចំណាំ
+  ប្រតិវេទករត្រូវទទួលខុសត្រូវតាមផ្លូវច្បាប់លើភាពត្រឹមត្រូវនៃទិន្នន័យដែលបានបញ្ចូលក្នុងប្រតិវេទន៍គយ ព្រមទាំងភាពត្រឹមត្រូវនៃឯកសារភ្ជាប់ទាំងអស់។ ប្រសិនបើក្នុងលក្ខខណ្ឌជាការផ្ទេរសិទ្ទិ ឬជាតំណាង ត្រូវភ្ជាប់មកជាមួយលិខិតផ្ទេរសិទ្ធិ ដែលបានចុះហត្ថលេខាដោយម្ចាស់ទំនិញ។
 ]
 #let reference-document = [
   - ឯកសារយោងទី១
@@ -31,6 +30,6 @@
   === #{title}
   #overview
   #align(center)[#declarant-box()]
-  #generate-sad-explanation(filling-condition, filling-method, reference-code, example, common-error, note, reference-document)
+  #generate-sad-explanation(filling-condition, filling-method, cross-field, reference-code, example, common-error, note, reference-document)
   #pagebreak()
 ]

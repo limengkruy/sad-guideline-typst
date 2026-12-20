@@ -10,6 +10,7 @@
 // SAD Guideline settings
 #let filling-condition-text = "លក្ខខណ្ឌបំពេញ"
 #let filling-method-text = "របៀបនៃការបំពេញ"
+#let cross-field-text = "ភាពស៊ីសង្វាក់ជាមួយប្រអប់ដទៃ"
 #let reference-code-text = "កូដយោង"
 #let reference-code-and-description-text = "កូដយោង និងសេចក្ដីពន្យល់"
 #let example-text = "ឧទាហរណ៍"
@@ -22,7 +23,9 @@
   required: "តម្រូវឱ្យបំពេញ",
   optional: "អាចបំពេញឬមិនបំពេញ",
   not-applicable: "មិនអាចអនុវត្តបាន",
-  autocomplete: "បំពេញដោយស្វ័យប្រវត្តិ"
+  autocomplete: "បំពេញដោយស្វ័យប្រវត្តិ",
+  not-available: "មិនសម្រាប់បំពេញ",
+  conditional: "បំពេញតាមករណីជាក់ស្ដែង",
 )
 
 // SAD
@@ -80,7 +83,7 @@
   )[#value]
 }
 
-#let generate-sad-explanation(filling-condition, filling-method, reference-code, example, common-error, note, reference-document) = {
+#let generate-sad-explanation(filling-condition, filling-method, cross-field, reference-code, example, common-error, note, reference-document) = {
   set list(
     marker: (
       [#sad-bullet-marker(1)],
@@ -100,6 +103,9 @@
   if filling-method != [] {
     [- #sad-bullet-explanation-title(filling-method-text) #filling-method]
   }
+  if cross-field != [] {
+    [- #sad-bullet-explanation-title(cross-field-text) #cross-field]
+  }
   if reference-code != [] {
     [- #sad-bullet-explanation-title(reference-code-and-description-text) #reference-code]
   }
@@ -117,4 +123,15 @@
     v(6pt)
     box-light-color([#sad-bullet-explanation-title(reference-document-text) #reference-document])
   }
+}
+
+#let annex-title(title) = {
+  [#text(
+    font: heading-1-font, 
+    size: heading-1-font-size,
+    fill: heading-1-font-color, 
+    style: heading-1-font-style, 
+    weight: heading-1-font-weight, 
+    stroke: if heading-1-font-weight == "bold" { (paint: heading-1-font-color, thickness: bold-thickness) } else { none }
+  )[#title]]
 }

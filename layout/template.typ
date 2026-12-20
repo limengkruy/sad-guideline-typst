@@ -40,6 +40,7 @@
 #let cell-height-2x = cell-height-1x * 2
 #let cell-height-2-and-half-x = cell-height-1x * 2.5
 #let cell-height-3x = cell-height-1x * 3
+#let cell-height-3-and-half-x = cell-height-1x * 3.5
 #let cell-height-4x = cell-height-1x * 4
 #let cell-height-5x = cell-height-1x * 5
 #let cell-height-6x = cell-height-1x * 6
@@ -59,6 +60,8 @@
 #let bullet-size = 0.5em
 #let bullet-margin = 0em
 #let bullet-text-indent = 0.6em
+
+#let bold-thickness = 0.06em
 
 #let cover-page-template(body) = {
   // Page setup
@@ -139,7 +142,7 @@
 
   // Global text defaults
   set text(font: body-font, size: body-font-size)
-  show text.where(weight: "bold").or(strong): set text(stroke: 0.06em + body-font-color)
+  show text.where(weight: "bold").or(strong): set text(stroke: bold-thickness + body-font-color)
   show text.where(style: "italic"): it => [#skew(ax: -12deg)[#it]]
   // show text.where(style: "italic"): it => [#fakeitalic[#it]]
   set par(
@@ -167,7 +170,7 @@
       fill: heading-1-font-color, 
       style: heading-1-font-style, 
       weight: heading-1-font-weight, 
-      stroke: if heading-1-font-weight == "bold" { (paint: heading-1-font-color, thickness: 0.06em) } else { none }
+      stroke: if heading-1-font-weight == "bold" { (paint: heading-1-font-color, thickness: bold-thickness) } else { none }
       )
     #it.body
   ])
@@ -183,7 +186,7 @@
       size: heading-2-font-size,
       fill: heading-2-font-color,
       style: heading-2-font-style, weight: heading-2-font-weight)
-    #show text.where(weight: "bold").or(strong): set text(stroke: 0.06em + heading-2-font-color)
+    #show text.where(weight: "bold").or(strong): set text(stroke: bold-thickness + heading-2-font-color)
     #it
   ])
 
@@ -197,7 +200,7 @@
     #set par(first-line-indent: (amount: hanging-indent, all: true))
     #set text(font: heading-3-font, size: heading-3-font-size,
               fill: heading-3-font-color, style: heading-3-font-style, weight: heading-3-font-weight)
-    #show text.where(weight: "bold").or(strong): set text(stroke: 0.06em + heading-3-font-color)
+    #show text.where(weight: "bold").or(strong): set text(stroke: bold-thickness + heading-3-font-color)
     #it
   ])
 

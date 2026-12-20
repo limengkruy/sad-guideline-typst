@@ -8,15 +8,15 @@
 #let office-of-lodgement-destination-box(
   office-code: "",
   office-name: "",
-  checkbox-1: false,
-  box-1: "",
-  box-2: "",
-  box-3: "",
-  checkbox-2: false,
-  submit-date: "",
-  sad-type: "",
-  sad-number: "",
-  sad-date: "",
+  pre-lodged-flag: false,
+  pre-lodged-serial: "",
+  pre-lodged-number: "",
+  pre-lodged-date: "",
+  arrival-departure-flag: false,
+  arrival-date: "",
+  register-serial: "",
+  register-number: "",
+  register-date: "",
   manifest: "",
 ) = {
   show table.cell: set text(
@@ -32,26 +32,26 @@
   if office-name == "" {
     office-name = gray-out-text("(2)")
   }
-  if box-1 == "" {
-    box-1 = gray-out-text("(3)")
+  if pre-lodged-serial == "" {
+    pre-lodged-serial = gray-out-text("(3)")
   }
-  if box-2 == "" {
-    box-2 = gray-out-text("(4)")
+  if pre-lodged-number == "" {
+    pre-lodged-number = gray-out-text("(4)")
   }
-  if box-3 == "" {
-    box-3 = gray-out-text("(5)")
+  if pre-lodged-date == "" {
+    pre-lodged-date = gray-out-text("(5)")
   }
-  if submit-date == "" {
-    submit-date = gray-out-text("(6)")
+  if arrival-date == "" {
+    arrival-date = gray-out-text("(6)")
   }
-  if sad-type == "" {
-    sad-type = gray-out-text("(7)")
+  if register-serial == "" {
+    register-serial = gray-out-text("(7)")
   }
-  if sad-number == "" {
-    sad-number = gray-out-text("(8)")
+  if register-number == "" {
+    register-number = gray-out-text("(8)")
   }
-  if sad-date == "" {
-    sad-date = gray-out-text("(9)")
+  if register-date == "" {
+    register-date = gray-out-text("(9)")
   }
   if manifest == "" {
     manifest = gray-out-text("(10)")
@@ -98,17 +98,17 @@
       ),
       align: left + horizon,
       )[
-        #checkbox(checked: checkbox-1)
+        #checkbox(checked: pre-lodged-flag)
         #blank-box(1mm)
-        #filling-area(box-1, 5%)
+        #filling-area(pre-lodged-serial, 5%)
         #blank-box(1mm)
-        #filling-area(box-2, 22%)
+        #filling-area(pre-lodged-number, 22%)
         #blank-box(1mm)
-        #filling-area(box-3, 23%)
+        #filling-area(pre-lodged-date, 23%)
         #blank-box(1mm)
-        #checkbox(checked: checkbox-2)
+        #checkbox(checked: arrival-departure-flag)
         #blank-box(1mm)
-        #filling-area(submit-date, 23%)
+        #filling-area(arrival-date, 23%)
       ],
 
     // fourth row
@@ -134,11 +134,11 @@
       ),
       align: left + horizon
       )[
-        #filling-area(sad-type, 5%)
+        #filling-area(register-serial, 5%)
         #blank-box(1mm)
-        #filling-area(sad-number, 43%)
+        #filling-area(register-number, 43%)
         #blank-box(1mm)
-        #filling-area(sad-date, 43%)
+        #filling-area(register-date, 43%)
       ],
 
     // sixth row
@@ -160,7 +160,7 @@
 }
 
 // Box 1 - Declaration
-#let declaration-box(flow: "", procedure: "", indicator: "") = {
+#let declaration-box(declaration-type: "", procedure-code: "", transit-document-code: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
@@ -168,14 +168,14 @@
     fill: sad-table-font-color,
   )
 
-  if flow == "" {
-    flow = gray-out-text("(1)")
+  if declaration-type == "" {
+    declaration-type = gray-out-text("(1)")
   }
-  if procedure == "" {
-    procedure = gray-out-text("(2)")
+  if procedure-code == "" {
+    procedure-code = gray-out-text("(2)")
   }
-  if indicator == "" {
-    indicator = gray-out-text("(3)")
+  if transit-document-code == "" {
+    transit-document-code = gray-out-text("(3)")
   }
   v(small-v-gap-table)
   table(
@@ -214,7 +214,7 @@
       ),
       fill: sad-table-cell-background-color,
       align: left + horizon
-    )[#filling-area(flow, 100%)],
+    )[#filling-area(declaration-type, 100%)],
     cell(
       stroke: (
         top: none,
@@ -223,7 +223,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(procedure, 100%)],
+      )[#filling-area(procedure-code, 100%)],
     cell(
       stroke: (
         top: none,
@@ -233,13 +233,13 @@
       ),
       fill: sad-table-cell-background-color,
       align: left + horizon
-      )[#filling-area(indicator, 100%)],
+      )[#filling-area(transit-document-code, 100%)],
   )
   v(small-v-gap-table)
 }
 
 // Box 2 - Exporter / Consignor
-#let exporter-consignor-box(no: "", description: "", note: "") = {
+#let exporter-consignor-box(exporter-code: "", exporter-name-address: "", acr-type: "", acr-code: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
@@ -247,20 +247,23 @@
     fill: sad-table-font-color,
   )
   
-  if no == "" {
-    no = gray-out-text("(1)")
+  if exporter-code == "" {
+    exporter-code = gray-out-text("(1)")
   }
-  if description == "" {
-    description = gray-out-text("(2)")
+  if exporter-name-address == "" {
+    exporter-name-address = gray-out-text("(2)")
   }
-  if note == "" {
-    note = gray-out-text("(3)")
+  if acr-type == "" {
+    acr-type = gray-out-text("(3)")
+  }
+  if acr-code == "" {
+    acr-code = gray-out-text("(4)")
   }
   v(small-v-gap-table)
   table(
     stroke: none,
     columns: (cell-width-5x, cell-width-5x),
-    rows: (cell-height-1-and-half-x, cell-height-5x, cell-height-1-and-half-x),
+    rows: (cell-height-1-and-half-x, cell-height-4x, cell-height-1-and-half-x),
     fill: sad-table-cell-background-color,
     
     // first row
@@ -284,7 +287,7 @@
       )[
         No.
         #blank-box(1mm)
-        #filling-area(no, 80%)
+        #filling-area(exporter-code, 80%)
       ],
 
     // second row
@@ -298,7 +301,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(description, 100%)
+        #filling-area(exporter-name-address, 100%)
       ],
     
     // third row
@@ -310,7 +313,9 @@
         right: none,
       ),
       align: left + horizon
-      )[],
+      )[
+        #filling-area(acr-type, 100%)
+      ],
     cell(
       stroke: (
         top: none,
@@ -320,24 +325,24 @@
       ),
       align: left + horizon
       )[
-        #filling-area(note, 100%)
+        #filling-area(acr-code, 100%)
       ],
   )
 }
 
 // Box 3 - Forms
-#let forms-box(current: "", all: "") = {
+#let forms-box(number-of-form: "", total-number-of-forms: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if current == "" {
-    current = gray-out-text("(1)")
+  if number-of-form == "" {
+    number-of-form = gray-out-text("(1)")
   }
-  if all == "" {
-    all = gray-out-text("(2)")
+  if total-number-of-forms == "" {
+    total-number-of-forms = gray-out-text("(2)")
   }
   v(small-v-gap-table)
   table(
@@ -368,7 +373,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(current, 100%)
+        #filling-area(number-of-form, 100%)
       ],
       cell(
       stroke: (
@@ -377,24 +382,24 @@
         left: table-border-size + sad-table-border-color,
         right: table-border-size + sad-table-border-color,
       ),
-      align: left + horizon
+      align: right + horizon
       )[
-        #filling-area(all, 100%)
+        #filling-area(total-number-of-forms, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 4 - Load List
-#let load-list-box(list: "") = {
+#let load-list-box(number-of-list: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if list == "" {
-    list = gray-out-text("(1)")
+  if number-of-list == "" {
+    number-of-list = gray-out-text("(1)")
   }
   v(small-v-gap-table)
   table(
@@ -422,24 +427,24 @@
         left: table-border-size + sad-table-border-color,
         right: table-border-size + sad-table-border-color,
       ),
-      align: left + horizon
+      align: right + horizon
       )[
-        #filling-area(list, 100%)
+        #filling-area(number-of-list, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 5 - Items
-#let items-box(item: "") = {
+#let items-box(number-of-items: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if item == "" {
-    item = gray-out-text("(1)")
+  if number-of-items == "" {
+    number-of-items = gray-out-text("(1)")
   }
   v(small-v-gap-table)
   table(
@@ -467,24 +472,24 @@
         left: table-border-size + sad-table-border-color,
         right: table-border-size + sad-table-border-color,
       ),
-      align: left + horizon
+      align: right + horizon
       )[
-        #filling-area(item, 100%)
+        #filling-area(number-of-items, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 6 - Number of Packages
-#let nbr-packages-box(package: "") = {
+#let nbr-packages-box(number-of-packages: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if package == "" {
-    package = gray-out-text("(1)")
+  if number-of-packages == "" {
+    number-of-packages = gray-out-text("(1)")
   }
   v(small-v-gap-table)
   table(
@@ -512,27 +517,27 @@
         left: table-border-size + sad-table-border-color,
         right: table-border-size + sad-table-border-color,
       ),
-      align: left + horizon
+      align: right + horizon
       )[
-        #filling-area(package, 100%)
+        #filling-area(number-of-packages, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 7 - Reference Number
-#let reference-number-box(ref_year: "", ref_number: "") = {
+#let reference-number-box(reference-year: "", reference-number: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if ref_year == "" {
-    ref_year = gray-out-text("(1)")
+  if reference-year == "" {
+    reference-year = gray-out-text("(1)")
   }
-  if ref_number == "" {
-    ref_number = gray-out-text("(2)")
+  if reference-number == "" {
+    reference-number = gray-out-text("(2)")
   }
   v(small-v-gap-table)
   table(
@@ -562,7 +567,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(ref_year, 100%)
+        #filling-area(reference-year, 100%)
       ],
     cell(
       stroke: (
@@ -573,34 +578,37 @@
       ),
       align: left + horizon
       )[
-        #filling-area(ref_number, 100%)
+        #filling-area(reference-number, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 8 - Importer / Consignee
-#let importer-consignee-box(no: "", description: "", note: "") = {
+#let importer-consignee-box(importer-code: "", importer-name-address: "", acr-type: "", acr-code: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if no == "" {
-    no = gray-out-text("(1)")
+  if importer-code == "" {
+    importer-code = gray-out-text("(1)")
   }
-  if description == "" {
-    description = gray-out-text("(2)")
+  if importer-name-address == "" {
+    importer-name-address = gray-out-text("(2)")
   }
-  if note == "" {
-    note = gray-out-text("(3)")
+  if acr-type == "" {
+    acr-type = gray-out-text("(3)")
+  }
+  if acr-code == "" {
+    acr-code = gray-out-text("(4)")
   }
   v(small-v-gap-table)
   table(
     stroke: none,
     columns: (cell-width-5x, cell-width-5x),
-    rows: (cell-height-1-and-half-x, cell-height-2x, cell-height-1-and-half-x),
+    rows: (cell-height-1-and-half-x, cell-height-4x, cell-height-1-and-half-x),
     fill: sad-table-cell-background-color,
     
     // first row
@@ -624,7 +632,7 @@
       )[
         No.
         #blank-box(1mm)
-        #filling-area(no, 80%)
+        #filling-area(importer-code, 80%)
       ],
 
     // second row
@@ -638,7 +646,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(description, 100%)
+        #filling-area(importer-name-address, 100%)
       ],
     
     // third row
@@ -650,7 +658,7 @@
         right: none,
       ),
       align: left + horizon
-      )[],
+      )[#filling-area(acr-type, 100%)],
     cell(
       stroke: (
         top: none,
@@ -660,40 +668,40 @@
       ),
       align: left + horizon
       )[
-        #filling-area(note, 100%)
+        #filling-area(acr-code, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 9 - Occasional Consignee
-#let occasional-consignee-box(code: "", id: "", name: "", date: "", address: "") = {
+#let occasional-consignee-box(financial-settlement-code: "", nationality: "", id-number: "", id-validity-date: "", info: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if( code == "") {
-    code = gray-out-text("(1)")
+  if( financial-settlement-code == "") {
+    financial-settlement-code = gray-out-text("(1)")
   }
-  if( id == "") {
-    id = gray-out-text("(2)")
+  if( nationality == "") {
+    nationality = gray-out-text("(2)")
   }
-  if( name == "") {
-    name = gray-out-text("(3)")
+  if( id-number == "") {
+    id-number = gray-out-text("(3)")
   }
-  if( date == "") {
-    date = gray-out-text("(4)")
+  if( id-validity-date == "") {
+    id-validity-date = gray-out-text("(4)")
   }
-  if( address == "") {
-    address = gray-out-text("(5)")
+  if( info == "") {
+    info = gray-out-text("(5)")
   }
   v(small-v-gap-table)
   table(
     stroke: none,
     columns: (cell-width-3x, cell-width-3x, cell-width-3x, cell-width-3x),
-    rows: (cell-height-1-and-half-x, cell-height-2x, cell-height-2x),
+    rows: (cell-height-1-and-half-x, cell-height-1-and-half-x, cell-height-3-and-half-x),
     
     // first row
     cell(
@@ -715,22 +723,19 @@
         right: table-border-size + sad-table-border-color,
       ),
       align: left + horizon
-      )[#filling-area(code, 100%)],
+      )[#filling-area(financial-settlement-code, 100%)],
 
     // second row
     cell(
-      rowspan: 2,
       stroke: (
         top: none,
-        bottom: table-border-size + sad-table-border-color,
+        bottom: none,
         left: table-border-size + sad-table-border-color,
         right: none,
       ),
       align: left + horizon
       )[
-        ID#linebreak()
-        Name#linebreak()
-        Address
+        ID
         ],
     cell(
       colspan: 3,
@@ -742,14 +747,27 @@
       ),
       align: left + horizon
       )[
-        #filling-area(id, 21%)
+        #filling-area(nationality, 21%)
         #blank-box(1mm)
-        #filling-area(name, 36%)
+        #filling-area(id-number, 36%)
         #blank-box(1mm)
-        #filling-area(date, 36%)
+        #filling-area(id-validity-date, 36%)
       ],
 
     // third row
+    
+    cell(
+      stroke: (
+        top: none,
+        bottom: table-border-size + sad-table-border-color,
+        left: table-border-size + sad-table-border-color,
+        right: none,
+      ),
+      align: left + horizon
+      )[
+        Name#linebreak()
+        Address
+      ],
     cell(
       colspan: 3,
       stroke: (
@@ -759,21 +777,21 @@
         right: table-border-size + sad-table-border-color,
       ),
       align: left + horizon
-      )[#filling-area(address, 100%)]
+      )[#filling-area(info, 100%)]
   )
   v(small-v-gap-table)
 }
 
 // Box 10 - Country of Last Clearance / First Destination
-#let country-lc-fd-box(code: "", box_x: "") = {
+#let country-lc-fd-box(country-code: "", box_x: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if code == "" {
-    code = gray-out-text("(1)")
+  if country-code == "" {
+    country-code = gray-out-text("(1)")
   }
   if box_x == "" {
     box_x = gray-out-text("(2)")
@@ -781,7 +799,7 @@
   v(small-v-gap-table)
   table(
     stroke: none,
-    columns: (cell-width-2x, cell-width-2x),
+    columns: (cell-width-2x, cell-width-1x),
     rows: (cell-height-1x, cell-height-1-and-half-x),
     
     // first row
@@ -806,7 +824,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(code, 100%)
+        #filling-area(country-code, 100%)
       ],
       cell(
       stroke: (
@@ -817,22 +835,22 @@
       ),
       align: left + horizon
       )[
-        #filling-area(box_x, 100%)
+        // #filling-area(box_x, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 11 - Trading Country
-#let trading-country-box(code: "", box_x: "") = {
+#let trading-country-box(country-code: "", box_x: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if code == "" {
-    code = gray-out-text("(1)")
+  if country-code == "" {
+    country-code = gray-out-text("(1)")
   }
   if box_x == "" {
     box_x = gray-out-text("(2)")
@@ -840,7 +858,7 @@
   v(small-v-gap-table)
   table(
     stroke: none,
-    columns: (cell-width-2x, cell-width-2x),
+    columns: (cell-width-2x, cell-width-1x),
     rows: (cell-height-1x, cell-height-1-and-half-x),
     
     // first row
@@ -865,7 +883,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(code, 100%)
+        #filling-area(country-code, 100%)
       ],
       cell(
       stroke: (
@@ -876,7 +894,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(box_x, 100%)
+        // #filling-area(box_x, 100%)
       ],
   )
   v(small-v-gap-table)
@@ -927,18 +945,18 @@
 }
 
 // Box 13 - Special Condition
-#let special-condition-box(box_1: "", box_2: "") = {
+#let special-condition-box(condition-code: "", return-date: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if box_1 == "" {
-    box_1 = gray-out-text("(1)")
+  if condition-code == "" {
+    condition-code = gray-out-text("(1)")
   }
-  if box_2 == "" {
-    box_2 = gray-out-text("(2)")
+  if return-date == "" {
+    return-date = gray-out-text("(2)")
   }
   v(small-v-gap-table)
   table(
@@ -968,7 +986,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(box_1, 100%)
+        #filling-area(condition-code, 100%)
       ],
     cell(
       stroke: (
@@ -979,34 +997,37 @@
       ),
       align: left + horizon
       )[
-        #filling-area(box_2, 100%)
+        #filling-area(return-date, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 14 - Declarant
-#let declarant-box(no: "", description: "", note: "") = {
+#let declarant-box(declarant-code: "", declarant-name-address: "", acr-type: "", acr-code: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if no == "" {
-    no = gray-out-text("(1)")
+  if declarant-code == "" {
+    declarant-code = gray-out-text("(1)")
   }
-  if description == "" {
-    description = gray-out-text("(2)")
+  if declarant-name-address == "" {
+    declarant-name-address = gray-out-text("(2)")
   }
-  if note == "" {
-    note = gray-out-text("(3)")
+  if acr-type == "" {
+    acr-type = gray-out-text("(3)")
+  }
+  if acr-code == "" {
+    acr-code = gray-out-text("(4)")
   }
   v(small-v-gap-table)
   table(
     stroke: none,
     columns: (cell-width-5x, cell-width-5x),
-    rows: (cell-height-1-and-half-x, cell-height-2x, cell-height-1-and-half-x),
+    rows: (cell-height-1-and-half-x, cell-height-4x, cell-height-1-and-half-x),
     
     // first row
     cell(
@@ -1029,7 +1050,7 @@
       )[
         No.
         #blank-box(1mm)
-        #filling-area(no, 80%)
+        #filling-area(declarant-code, 80%)
       ],
 
     // second row
@@ -1043,7 +1064,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(description, 100%)
+        #filling-area(declarant-name-address, 100%)
       ],
     
     // third row
@@ -1055,7 +1076,9 @@
         right: none,
       ),
       align: left + horizon
-      )[],
+      )[
+        #filling-area(acr-type, 100%)
+      ],
     cell(
       stroke: (
         top: none,
@@ -1065,28 +1088,28 @@
       ),
       align: left + horizon
       )[
-        #filling-area(note, 100%)
+        #filling-area(acr-code, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 15 - Country of Export
-#let country-of-export-box(country: "", code_a: "", code_b: "") = {
+#let country-of-export-box(country-name: "", country-code: "", region-code: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if country == "" {
-    country = gray-out-text("(1)")
+  if country-name == "" {
+    country-name = gray-out-text("(1)")
   }
-  if code_a == "" {
-    code_a = gray-out-text("(2)")
+  if country-code == "" {
+    country-code = gray-out-text("(2)")
   }
-  if code_b == "" {
-    code_b = gray-out-text("(3)")
+  if region-code == "" {
+    region-code = gray-out-text("(3)")
   }
   v(small-v-gap-table)
   table(
@@ -1135,7 +1158,7 @@
       align: left + horizon,
       fill: sad-table-cell-background-color,
       )[
-        #filling-area(country, 100%)
+        #filling-area(country-name, 100%)
       ],
     cell(
       stroke: (
@@ -1148,7 +1171,7 @@
       )[
         a
         #blank-box(1mm)
-        #filling-area(code_a, 65%)
+        #filling-area(country-code, 65%)
       ],
     cell(
       stroke: (
@@ -1161,22 +1184,22 @@
       )[
         b
         #blank-box(1mm)
-        #filling-area(code_b, 65%)
+        #filling-area(region-code, 65%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 16 - Country of Origin
-#let country-of-origin-box(country: "") = {
+#let country-of-origin-box(country-name: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if country == "" {
-    country = gray-out-text("(1)")
+  if country-name == "" {
+    country-name = gray-out-text("(1)")
   }
   v(small-v-gap-table)
   table(
@@ -1205,28 +1228,28 @@
       ),
       align: left + horizon,
       )[
-        #filling-area(country, 100%)
+        #filling-area(country-name, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 17 - Country of Destination
-#let country-of-destination-box(country: "", code_a: "", code_b: "") = {
+#let country-of-destination-box(country-name: "", country-code: "", region-code: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if country == "" {
-    country = gray-out-text("(1)")
+  if country-name == "" {
+    country-name = gray-out-text("(1)")
   }
-  if code_a == "" {
-    code_a = gray-out-text("(2)")
+  if country-code == "" {
+    country-code = gray-out-text("(2)")
   }
-  if code_b == "" {
-    code_b = gray-out-text("(3)")
+  if region-code == "" {
+    region-code = gray-out-text("(3)")
   }
   v(small-v-gap-table)
   table(
@@ -1268,7 +1291,7 @@
       )[
         a
         #blank-box(1mm)
-        #filling-area(code_a, 65%)
+        #filling-area(country-code, 65%)
       ],
     cell(
       stroke: (
@@ -1281,7 +1304,7 @@
       )[
         b
         #blank-box(1mm)
-        #filling-area(code_b, 65%)
+        #filling-area(region-code, 65%)
       ],
 
     
@@ -1310,7 +1333,7 @@
       align: left + horizon,
       fill: sad-table-cell-background-color,
       )[
-        #filling-area(country, 100%)
+        #filling-area(country-name, 100%)
       ],
     
   )
@@ -1318,7 +1341,7 @@
 }
 
 // Box 18 - IDT MOT at Arrival / Departure
-#let idt-mot-at-arrival-departure-box(identity: "", nationality: "") = {
+#let idt-mot-at-arrival-departure-box(identity: "", nationality-code: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
@@ -1328,8 +1351,8 @@
   if identity == "" {
     identity = gray-out-text("(1)")
   }
-  if nationality == "" {
-    nationality = gray-out-text("(2)")
+  if nationality-code == "" {
+    nationality-code = gray-out-text("(2)")
   }
   v(small-v-gap-table)
   table(
@@ -1372,14 +1395,14 @@
       ),
       align: left + horizon
       )[
-        #filling-area(nationality, 100%)
+        #filling-area(nationality-code, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 19 - Containerize
-#let containerize-box(checked: false) = {
+#let containerize-box(containerized-check: false) = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
@@ -1413,28 +1436,28 @@
       ),
       align: left + horizon
       )[
-        #align(center)[#checkbox(checked: checked)]
+        #align(center)[#checkbox(checked: containerized-check)]
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 20 - Delivery Terms
-#let delivery-terms-box(incoterms: "", delivery_place: "", box_x: "") = {
+#let delivery-terms-box(delivery-term-code: "", delivery-term-place: "", delivery-situation-code: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if incoterms == "" {
-    incoterms = gray-out-text("(1)")
+  if delivery-term-code == "" {
+    delivery-term-code = gray-out-text("(1)")
   }
-  if delivery_place == "" {
-    delivery_place = gray-out-text("(2)")
+  if delivery-term-place == "" {
+    delivery-term-place = gray-out-text("(2)")
   }
-  if box_x == "" {
-    box_x = gray-out-text("(3)")
+  if delivery-situation-code == "" {
+    delivery-situation-code = gray-out-text("(3)")
   }
   v(small-v-gap-table)
   table(
@@ -1466,7 +1489,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(incoterms, 100%)
+        #filling-area(delivery-term-code, 100%)
       ],
     cell(
       stroke: (
@@ -1477,7 +1500,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(delivery_place, 100%)
+        #filling-area(delivery-term-place, 100%)
       ],
     cell(
       stroke: (
@@ -1488,14 +1511,14 @@
       ),
       align: left + horizon
       )[
-        #filling-area(box_x, 100%)
+        #filling-area(delivery-situation-code, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 21 - Identity of Means of Transport Crossing the Border
-#let idt-mot-crossing-the-border-box(identity: "", mot: "", nationality: "") = {
+#let idt-mot-crossing-the-border-box(identity: "", number-of-truck: "", nationality-code: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
@@ -1505,11 +1528,11 @@
   if identity == "" {
     identity = gray-out-text("(1)")
   }
-  if mot == "" {
-    mot = gray-out-text("(2)")
+  if number-of-truck == "" {
+    number-of-truck = gray-out-text("(2)")
   }
-  if nationality == "" {
-    nationality = gray-out-text("(3)")
+  if nationality-code == "" {
+    nationality-code = gray-out-text("(3)")
   }
   v(small-v-gap-table)
   table(
@@ -1543,7 +1566,7 @@
       )[
         #filling-area(identity, 80%)
         #blank-box(2mm)
-        #filling-area(mot, 15%)
+        #filling-area(number-of-truck, 15%)
       ],
     cell(
       stroke: (
@@ -1554,25 +1577,25 @@
       ),
       align: left + horizon
       )[
-        #filling-area(nationality, 100%)
+        #filling-area(nationality-code, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 22 - Currency of Total Invoice Amount
-#let currency-total-invoice-amount-box(currency: "", amount: "") = {
+#let currency-total-invoice-amount-box(currency-code: "", total-amount: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if currency == "" {
-    currency = gray-out-text("(1)")
+  if currency-code == "" {
+    currency-code = gray-out-text("(1)")
   }
-  if amount == "" {
-    amount = gray-out-text("(2)")
+  if total-amount == "" {
+    total-amount = gray-out-text("(2)")
   }
   v(small-v-gap-table)
   table(
@@ -1603,7 +1626,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(currency, 100%)
+        #filling-area(currency-code, 100%)
       ],
     cell(
       stroke: (
@@ -1614,22 +1637,22 @@
       ),
       align: left + horizon
       )[
-        #filling-area(amount, 100%)
+        #filling-area(total-amount, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 23 - Exchange Rate
-#let exchange-rate-box(rate: "") = {
+#let exchange-rate-box(exchange-rate: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if rate == "" {
-    rate = gray-out-text("(1)")
+  if exchange-rate == "" {
+    exchange-rate = gray-out-text("(1)")
   }
   v(small-v-gap-table)
   table(
@@ -1657,27 +1680,27 @@
         left: table-border-size + sad-table-border-color,
         right: table-border-size + sad-table-border-color,
       ),
-      align: left + horizon
+      align: right + horizon
       )[
-        #filling-area(rate, 100%)
+        #filling-area(exchange-rate, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 24 - Nature of Transactions
-#let nature-of-transactions-box(code_1: "", code_2: "") = {
+#let nature-of-transactions-box(code-1: "", code-2: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if code_1 == "" {
-    code_1 = gray-out-text("(1)")
+  if code-1 == "" {
+    code-1 = gray-out-text("(1)")
   }
-  if code_2 == "" {
-    code_2 = gray-out-text("(2)")
+  if code-2 == "" {
+    code-2 = gray-out-text("(2)")
   }
   v(small-v-gap-table)
   table(
@@ -1708,7 +1731,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(code_1, 100%)
+        #filling-area(code-1, 100%)
       ],
     cell(
       stroke: (
@@ -1719,7 +1742,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(code_2, 100%)
+        #filling-area(code-2, 100%)
       ],
     cell(
       stroke: (
@@ -1735,15 +1758,15 @@
 }
 
 // Box 25 - Mode of Transport at the Border
-#let mode-of-transport-at-border-box(mot: "") = {
+#let mode-of-transport-at-border-box(mot-border-code: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if mot == "" {
-    mot = gray-out-text("(1)")
+  if mot-border-code == "" {
+    mot-border-code = gray-out-text("(1)")
   }
   v(small-v-gap-table)
   table(
@@ -1775,7 +1798,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(mot, 100%)
+        #filling-area(mot-border-code, 100%)
       ],
     cell(
       stroke: (
@@ -1791,15 +1814,15 @@
 }
 
 // Box 26 - Inland Mode of Transport
-#let inland-mode-of-transport-box(mot: "") = {
+#let inland-mode-of-transport-box(mot-inland-code: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if mot == "" {
-    mot = gray-out-text("(1)")
+  if mot-inland-code == "" {
+    mot-inland-code = gray-out-text("(1)")
   }
   v(small-v-gap-table)
   table(
@@ -1830,7 +1853,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(mot, 100%)
+        #filling-area(mot-inland-code, 100%)
       ],
     cell(
       stroke: (
@@ -1846,18 +1869,18 @@
 }
 
 // Box 27 - Place of Loading / Discharge
-#let place-of-loading-discharge-box(code: "", name: "") = {
+#let place-of-loading-discharge-box(place-code: "", place-name: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if code == "" {
-    code = gray-out-text("(1)")
+  if place-code == "" {
+    place-code = gray-out-text("(1)")
   }
-  if name == "" {
-    name = gray-out-text("(2)")
+  if place-name == "" {
+    place-name = gray-out-text("(2)")
   }
   v(small-v-gap-table)
   table(
@@ -1888,7 +1911,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(code, 100%)
+        #filling-area(place-code, 100%)
       ],
     cell(
       stroke: (
@@ -1899,37 +1922,37 @@
       ),
       align: left + horizon
       )[
-        #filling-area(name, 100%)
+        #filling-area(place-name, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
-// Box 28 - Bank Code
-#let bank-code-box(code: "", term: "", description: "", description1: "", note1: "", note2: "") = {
+// Box 28 - Financial and Banking Data
+#let financial-and-banking-data-box(bank-code: "", term-of-payment-code: "", term-of-payment-description: "", bank-name: "", bank-branch-code: "", bank-file-number: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if code == "" {
-    code = gray-out-text("(1)")
+  if bank-code == "" {
+    bank-code = gray-out-text("(1)")
   }
-  if term == "" {
-    term = gray-out-text("(2)")
+  if term-of-payment-code == "" {
+    term-of-payment-code = gray-out-text("(2)")
   }
-  if description == "" {
-    description = gray-out-text("(3)")
+  if term-of-payment-description == "" {
+    term-of-payment-description = gray-out-text("(3)")
   }
-  if description1 == "" {
-    description1 = gray-out-text("(4)")
+  if bank-name == "" {
+    bank-name = gray-out-text("(4)")
   }
-  if note1 == "" {
-    note1 = gray-out-text("(5)")
+  if bank-branch-code == "" {
+    bank-branch-code = gray-out-text("(5)")
   }
-  if note2 == "" {
-    note2 = gray-out-text("(6)")
+  if bank-file-number == "" {
+    bank-file-number = gray-out-text("(6)")
   }
   v(small-v-gap-table)
   table(
@@ -1966,7 +1989,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(code, 100%)
+        #filling-area(bank-code, 100%)
       ],
     
     // second row
@@ -1982,7 +2005,7 @@
     cell(
       align: left + horizon
       )[
-        #filling-area(term, 100%)
+        #filling-area(term-of-payment-code, 100%)
       ],
     cell(
       colspan: 2,
@@ -1994,7 +2017,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(description, 100%)
+        #filling-area(term-of-payment-description, 100%)
       ],
 
     // third row
@@ -2008,7 +2031,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(description1, 100%)
+        #filling-area(bank-name, 100%)
       ],
     
     // fourth row
@@ -2022,7 +2045,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(note1, 100%)
+        #filling-area(bank-branch-code, 100%)
       ],
     cell(
       colspan: 2,
@@ -2034,25 +2057,25 @@
       ),
       align: left + horizon
       )[
-        #filling-area(note2, 100%)
+        #filling-area(bank-file-number, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 29 - Office of Entry / Exit
-#let office-of-entry-exit-box(code: "", name: "",) = {
+#let office-of-entry-exit-box(office-code: "", office-name: "",) = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if code == "" {
-    code = gray-out-text("(1)")
+  if office-code == "" {
+    office-code = gray-out-text("(1)")
   }
-  if name == "" {
-    name = gray-out-text("(2)")
+  if office-name == "" {
+    office-name = gray-out-text("(2)")
   }
   v(small-v-gap-table)
   table(
@@ -2083,7 +2106,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(code, 100%)
+        #filling-area(office-code, 100%)
       ],
     cell(
       stroke: (
@@ -2094,22 +2117,22 @@
       ),
       align: left + horizon
       )[
-        #filling-area(name, 100%)
+        #filling-area(office-name, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 30 - Location of Goods
-#let location-of-goods-box(place: "") = {
+#let location-of-goods-box(location: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if place == "" {
-    place = gray-out-text("(1)")
+  if location == "" {
+    location = gray-out-text("(1)")
   }
   v(small-v-gap-table)
   table(
@@ -2139,40 +2162,40 @@
       ),
       align: left + horizon
       )[
-        #filling-area(place, 100%)
+        #filling-area(location, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 31 - Packages and Description of Goods
-#let packages-and-description-of-goods-box(mark1: "", mark2: "", nbr: "", pkg_code: "", pkg_name: "", hs_desc: "", commercial_desc: "") = {
+#let packages-and-description-of-goods-box(mark-and-number-package-1: "", mark-and-number-package-2: "", number-of-package: "", package-code: "", package-name: "", description-of-goods: "", commercial-description-of-goods: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if mark1 == "" {
-    mark1 = gray-out-text("(1)")
+  if mark-and-number-package-1 == "" {
+    mark-and-number-package-1 = gray-out-text("(1)")
   }
-  if mark2 == "" {
-    mark2 = gray-out-text("(2)")
+  if mark-and-number-package-2 == "" {
+    mark-and-number-package-2 = gray-out-text("(2)")
   }
-  if nbr == "" {
-    nbr = gray-out-text("(3)")
+  if number-of-package == "" {
+    number-of-package = gray-out-text("(3)")
   }
-  if pkg_code == "" {
-    pkg_code = gray-out-text("(4)")
+  if package-code == "" {
+    package-code = gray-out-text("(4)")
   }
-  if pkg_name == "" {
-    pkg_name = gray-out-text("(5)")
+  if package-name == "" {
+    package-name = gray-out-text("(5)")
   }
-  if hs_desc == "" {
-    hs_desc = gray-out-text("(6)")
+  if description-of-goods == "" {
+    description-of-goods = gray-out-text("(6)")
   }
-  if commercial_desc == "" {
-    commercial_desc = gray-out-text("(7)")
+  if commercial-description-of-goods == "" {
+    commercial-description-of-goods = gray-out-text("(7)")
   }
   v(small-v-gap-table)
   table(
@@ -2226,7 +2249,7 @@
         right: table-border-size + sad-table-border-color,
       ),
       )[
-        #filling-area(mark1, 100%)
+        #filling-area(mark-and-number-package-1, 100%)
       ],
 
     // third row
@@ -2242,7 +2265,7 @@
         right: table-border-size + sad-table-border-color,
       ),
       )[
-        #filling-area(mark2, 100%)
+        #filling-area(mark-and-number-package-2, 100%)
       ],
 
     // fourth row
@@ -2258,9 +2281,9 @@
         right: table-border-size + sad-table-border-color,
       ),
       )[
-        #filling-area(nbr, 20%)
+        #filling-area(number-of-package, 20%)
         #blank-box(2mm)
-        #filling-area(pkg_code, 75%)
+        #filling-area(package-code, 75%)
       ],
     
     // fifth row
@@ -2277,7 +2300,7 @@
       ),
       )[
         #blank-box(19mm)
-        #filling-area(pkg_name, 75%)
+        #filling-area(package-name, 75%)
       ],
 
     // sixth row
@@ -2305,7 +2328,7 @@
       )[
         Goods Description as Per Tariff
         #blank-box(2mm)
-        #filling-area(hs_desc, 48%)
+        #filling-area(description-of-goods, 48%)
       ],
     
     // eighth row
@@ -2321,22 +2344,22 @@
       )[
         Commercial Description
         #blank-box(2mm)
-        #filling-area(commercial_desc, 58%)
+        #filling-area(commercial-description-of-goods, 58%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 32 - Item No.
-#let item-no-box(no: "") = {
+#let item-no-box(item-number: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if no == "" {
-    no = gray-out-text("(1)")
+  if item-number == "" {
+    item-number = gray-out-text("(1)")
   }
   v(small-v-gap-table)
   table(
@@ -2368,7 +2391,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(no, 100%)
+        #filling-area(item-number, 100%)
       ],
     cell(
       stroke: (
@@ -2384,27 +2407,27 @@
 }
 
 // Box 33 - Commodity Code
-#let commodity-code-box(code: "", code_suf_1: "", code_suf_2: "", code_suf_3: "", code_suf_4: "") = {
+#let commodity-code-box(hs-code: "", code-national-precision-2: "", code-national-precision-3: "", code-national-precision-4: "", code-national-precision-5: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if code == "" {
-    code = gray-out-text("(1)")
+  if hs-code == "" {
+    hs-code = gray-out-text("(1)")
   }
-  if code_suf_1 == "" {
-    code_suf_1 = gray-out-text("(2)")
+  if code-national-precision-2 == "" {
+    code-national-precision-2 = gray-out-text("(2)")
   }
-  if code_suf_2 == "" {
-    code_suf_2 = gray-out-text("(3)")
+  if code-national-precision-3 == "" {
+    code-national-precision-3 = gray-out-text("(3)")
   }
-  if code_suf_3 == "" {
-    code_suf_3 = gray-out-text("(4)")
+  if code-national-precision-4 == "" {
+    code-national-precision-4 = gray-out-text("(4)")
   }
-  if code_suf_4 == "" {
-    code_suf_4 = gray-out-text("(5)")
+  if code-national-precision-5 == "" {
+    code-national-precision-5 = gray-out-text("(5)")
   }
   v(small-v-gap-table)
   table(
@@ -2477,7 +2500,7 @@
       align: left + horizon,
       fill: sad-table-cell-background-color
       )[
-        #filling-area(code, 100%)
+        #filling-area(hs-code, 100%)
       ],
     cell(
       stroke: (
@@ -2487,7 +2510,7 @@
         right: table-border-size + sad-table-border-color,
       ),
       align: left + horizon
-      )[#filling-area(code_suf_1, 100%)],
+      )[#filling-area(code-national-precision-2, 100%)],
     cell(
       stroke: (
         top: none,
@@ -2496,7 +2519,7 @@
         right: table-border-size + sad-table-border-color,
       ),
       align: left + horizon
-      )[#filling-area(code_suf_2, 100%)],
+      )[#filling-area(code-national-precision-3, 100%)],
     cell(
       colspan: 1,
       stroke: (
@@ -2506,7 +2529,7 @@
         right: table-border-size + sad-table-border-color,
       ),
       align: left + horizon,
-      )[#filling-area(code_suf_3, 100%)],
+      )[#filling-area(code-national-precision-4, 100%)],
     cell(
       colspan: 1,
       stroke: (
@@ -2516,24 +2539,24 @@
         right: table-border-size + sad-table-border-color,
       ),
       align: left + horizon,
-      )[#filling-area(code_suf_4, 100%)],
+      )[#filling-area(code-national-precision-5, 100%)],
   )
   v(small-v-gap-table)
 }
 
 // Box 34 - Country of Origin Code
-#let country-of-origin-code-box(code_a: "", code_b: "") = {
+#let country-of-origin-code-box(country-code: "", region-code: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if code_a == "" {
-    code_a = gray-out-text("(1)")
+  if country-code == "" {
+    country-code = gray-out-text("(1)")
   }
-  if code_b == "" {
-    code_b = gray-out-text("(2)")
+  if region-code == "" {
+    region-code = gray-out-text("(2)")
   }
   v(small-v-gap-table)
   table(
@@ -2565,7 +2588,7 @@
       )[
         a
         #blank-box(1mm)
-        #filling-area(code_a, 65%)
+        #filling-area(country-code, 65%)
       ],
     cell(
       stroke: (
@@ -2578,22 +2601,22 @@
       )[
         b
         #blank-box(1mm)
-        #filling-area(code_b, 65%)
+        #filling-area(region-code, 65%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 35 - Gross Mass
-#let gross-mass-box(mass: "") = {
+#let gross-mass-box(gross-mass: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if mass == "" {
-    mass = gray-out-text("(1)")
+  if gross-mass == "" {
+    gross-mass = gray-out-text("(1)")
   }
   v(small-v-gap-table)
   table(
@@ -2624,22 +2647,22 @@
       ),
       align: right + horizon
       )[
-        #filling-area(mass, 100%)
+        #filling-area(gross-mass, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 36 - Preference
-#let preference-box(code: "") = {
+#let preference-box(preference-code: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if code == "" {
-    code = gray-out-text("(1)")
+  if preference-code == "" {
+    preference-code = gray-out-text("(1)")
   }
   v(small-v-gap-table)
   table(
@@ -2669,25 +2692,25 @@
       ),
       align: left + horizon
       )[
-        #filling-area(code, 100%)
+        #filling-area(preference-code, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 37 - Procedure
-#let procedure-box(code4: "", code3: "") = {
+#let procedure-box(extend-procedure-code: "", national-procedure-code: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if code4 == "" {
-    code4 = gray-out-text("(1)")
+  if extend-procedure-code == "" {
+    extend-procedure-code = gray-out-text("(1)")
   }
-  if code3 == "" {
-    code3 = gray-out-text("(2)")
+  if national-procedure-code == "" {
+    national-procedure-code = gray-out-text("(2)")
   }
   v(small-v-gap-table)
   table(
@@ -2717,7 +2740,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(code4, 100%)
+        #filling-area(extend-procedure-code, 100%)
       ],
     cell(
       stroke: (
@@ -2728,22 +2751,22 @@
       ),
       align: left + horizon
       )[
-        #filling-area(code3, 100%)
+        #filling-area(national-procedure-code, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 38 - Net Mass
-#let net-mass-box(mass: "") = {
+#let net-mass-box(net-mass: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if mass == "" {
-    mass = gray-out-text("(1)")
+  if net-mass == "" {
+    net-mass = gray-out-text("(1)")
   }
   v(small-v-gap-table)
   table(
@@ -2774,22 +2797,22 @@
       ),
       align: right + horizon
       )[
-        #filling-area(mass, 100%)
+        #filling-area(net-mass, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
-// Box 39 - Box 39
-#let box-39-box(code: "") = {
+// Box 39 - Quota
+#let quota-box(quota-reference: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if code == "" {
-    code = gray-out-text("(1)")
+  if quota-reference == "" {
+    quota-reference = gray-out-text("(1)")
   }
   v(small-v-gap-table)
   table(
@@ -2819,28 +2842,28 @@
       ),
       align: left + horizon
       )[
-        #filling-area(code, 100%)
+        #filling-area(quota-reference, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 40 - Transport Document / Previous Declaration
-#let transport-doc-previous-declaration-box(doc_no: "", code: "", s_l: "") = {
+#let transport-doc-previous-declaration-box(transport-document-number: "", transport-document-issue-date: "", s-l: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if doc_no == "" {
-    doc_no = gray-out-text("(1)")
+  if transport-document-number == "" {
+    transport-document-number = gray-out-text("(1)")
   }
-  if code == "" {
-    code = gray-out-text("(2)")
+  if transport-document-issue-date == "" {
+    transport-document-issue-date = gray-out-text("(2)")
   }
-  if s_l == "" {
-    s_l = gray-out-text("(3)")
+  if s-l == "" {
+    s-l = gray-out-text("(3)")
   }
   v(small-v-gap-table)
   table(
@@ -2881,29 +2904,29 @@
       ),
       align: left + horizon
       )[
-        #filling-area(doc_no, 60%)
+        #filling-area(transport-document-number, 60%)
         #blank-box(1mm)
-        #filling-area(code, 23%)
+        #filling-area(transport-document-issue-date, 23%)
         #blank-box(1mm)
-        #filling-area(s_l, 12%)
+        #filling-area(s-l, 12%)
       ],    
   )
   v(small-v-gap-table)
 }
 
 // Box 41 - Supplementary Units
-#let supplementary-units-box(unit: "", quantity: "") = {
+#let supplementary-units-box(supplementary-unit-code: "", supplementary-unit-quantity: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if unit == "" {
-    unit = gray-out-text("(1)")
+  if supplementary-unit-code == "" {
+    supplementary-unit-code = gray-out-text("(1)")
   }
-  if quantity == "" {
-    quantity = gray-out-text("(2)")
+  if supplementary-unit-quantity == "" {
+    supplementary-unit-quantity = gray-out-text("(2)")
   }
   v(small-v-gap-table)
   table(
@@ -2934,7 +2957,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(unit, 100%)
+        #filling-area(supplementary-unit-code, 100%)
       ],
     cell(
       stroke: (
@@ -2943,24 +2966,24 @@
         left: none,
         right: table-border-size + sad-table-border-color,
       ),
-      align: left + horizon
+      align: right + horizon
       )[
-        #filling-area(quantity, 100%)
+        #filling-area(supplementary-unit-quantity, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 42 - Item Price  
-#let item-price-box(price: "") = {
+#let item-price-box(item-price: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if price == "" {
-    price = gray-out-text("(1)")
+  if item-price == "" {
+    item-price = gray-out-text("(1)")
   }
   v(small-v-gap-table)
   table(
@@ -2990,22 +3013,22 @@
       ),
       align: right + horizon
       )[
-        #filling-area(price, 100%)
+        #filling-area(item-price, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 43 - Valuation Method
-#let valuation-method-box(code: "") = {
+#let valuation-method-box(valuation-method-code: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if code == "" {
-    code = gray-out-text("(1)")
+  if valuation-method-code == "" {
+    valuation-method-code = gray-out-text("(1)")
   }
   v(small-v-gap-table)
   table(
@@ -3036,7 +3059,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(code, 100%)
+        #filling-area(valuation-method-code, 100%)
       ],
     cell(
       stroke: (
@@ -3052,39 +3075,39 @@
 }
 
 // Box 44 - Additional Information
-#let additional-info-box(license: "", dv: "", dq: "", attachment1: "", attachment2: "", text1: "", text2: "", text3: "", text4: "") = {
+#let additional-info-box(license-reference-number: "", deducted-value: "", deducted-quantity: "", value-detail-item: "", attached-document-code: "", previous-document-reference: "", additional-warehouse-code: "", reserved-field: "", free-text: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if license == "" {
-    license = gray-out-text("(1)")
+  if license-reference-number == "" {
+    license-reference-number = gray-out-text("(1)")
   }
-  if dv == "" {
-    dv = gray-out-text("(2)")
+  if deducted-value == "" {
+    deducted-value = gray-out-text("(2)")
   }
-  if dq == "" {
-    dq = gray-out-text("(3)")
+  if deducted-quantity == "" {
+    deducted-quantity = gray-out-text("(3)")
   }
-  if attachment1 == "" {
-    attachment1 = gray-out-text("(4)")
+  if value-detail-item == "" {
+    value-detail-item = gray-out-text("(4)")
   }
-  if attachment2 == "" {
-    attachment2 = gray-out-text("(5)")
+  if attached-document-code == "" {
+    attached-document-code = gray-out-text("(5)")
   }
-  if text1 == "" {
-    text1 = gray-out-text("(6)")
+  if previous-document-reference == "" {
+    previous-document-reference = gray-out-text("(6)")
   }
-  if text2 == "" {
-    text2 = gray-out-text("(7)")
+  if additional-warehouse-code == "" {
+    additional-warehouse-code = gray-out-text("(7)")
   }
-  if text3 == "" {
-    text3 = gray-out-text("(8)")
+  if reserved-field == "" {
+    reserved-field = gray-out-text("(8)")
   }
-  if text4 == "" {
-    text4 = gray-out-text("(9)")
+  if free-text == "" {
+    free-text = gray-out-text("(9)")
   }
   v(small-v-gap-table)
   table(
@@ -3125,13 +3148,13 @@
       align: left + horizon
       )[
         License No
-        #filling-area(license, 28%)
+        #filling-area(license-reference-number, 28%)
         #blank-box(2mm)
         DV
-        #filling-area(dv, 15%)
+        #filling-area(deducted-value, 15%)
         #blank-box(2mm)
         DQ
-        #filling-area(dq, 15%)
+        #filling-area(deducted-quantity, 15%)
       ],
 
     // second row
@@ -3148,7 +3171,7 @@
         right: table-border-size + sad-table-border-color,
       ),
       )[
-        #filling-area(attachment1, 100%)
+        #filling-area(value-detail-item, 100%)
       ],
 
     // third row
@@ -3161,7 +3184,7 @@
         right: table-border-size + sad-table-border-color,
       ),
       )[
-        #filling-area(attachment2, 100%)
+        #filling-area(attached-document-code, 100%)
       ],
 
     // fourth row
@@ -3175,9 +3198,9 @@
         right: table-border-size + sad-table-border-color,
       ),
       )[
-        #filling-area(text1, 65%)
+        #filling-area(previous-document-reference, 65%)
         #blank-box(1mm)
-        #filling-area(text2, 32%)
+        #filling-area(additional-warehouse-code, 32%)
       ],
 
     // fifth row
@@ -3191,24 +3214,24 @@
         right: table-border-size + sad-table-border-color,
       ),
       )[
-        #filling-area(text3, 65%)
+        #filling-area(reserved-field, 65%)
         #blank-box(1mm)
-        #filling-area(text4, 32%)
+        #filling-area(free-text, 32%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 45 - Adjustment
-#let adjustment-box(value: "") = {
+#let adjustment-box(rate-of-adjustment: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if value == "" {
-    value = gray-out-text("(1)")
+  if rate-of-adjustment == "" {
+    rate-of-adjustment = gray-out-text("(1)")
   }
   v(small-v-gap-table)
   table(
@@ -3238,22 +3261,22 @@
       ),
       align: right + horizon
       )[
-        #filling-area(value, 100%)
+        #filling-area(rate-of-adjustment, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 46 - Customs Value
-#let customs-value-box(value: "") = {
+#let customs-value-box(statistical-value: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if value == "" {
-    value = gray-out-text("(1)")
+  if statistical-value == "" {
+    statistical-value = gray-out-text("(1)")
   }
   v(small-v-gap-table)
   table(
@@ -3283,7 +3306,7 @@
       ),
       align: right + horizon
       )[
-        #filling-area(value, 100%)
+        #filling-area(statistical-value, 100%)
       ],
   )
   v(small-v-gap-table)
@@ -3291,14 +3314,9 @@
 
 // Box 47 - Calculation of Taxes
 #let calculation-of-taxes-box(
-  tax1: "", tax1_base: "", tax1_rate: "", tax1_amount: "", tax1_mp: "",
-  tax2: "", tax2_base: "", tax2_rate: "", tax2_amount: "", tax2_mp: "",
-  tax3: "", tax3_base: "", tax3_rate: "", tax3_amount: "", tax3_mp: "",
-  tax4: "", tax4_base: "", tax4_rate: "", tax4_amount: "", tax4_mp: "",
-  tax5: "", tax5_base: "", tax5_rate: "", tax5_amount: "", tax5_mp: "",
-  tax6: "", tax6_base: "", tax6_rate: "", tax6_amount: "", tax6_mp: "",
-  tax7: "", tax7_base: "", tax7_rate: "", tax7_amount: "", tax7_mp: "",
-  tax8: "", tax8_base: "", tax8_rate: "", tax8_amount: "", tax8_mp: "",
+  tax-list: (),
+  total-tax-amount: "",
+  total-tax-mp: "",
 ) = {
   show table.cell: set text(
     font: sad-table-font,
@@ -3306,46 +3324,14 @@
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if tax1 == "" { tax1 = gray-out-text("(1)") }
-  if tax1_base == "" { tax1_base = gray-out-text("(2)") }
-  if tax1_rate == "" { tax1_rate = gray-out-text("(3)") }
-  if tax1_amount == "" { tax1_amount = gray-out-text("(4)") }
-  if tax1_mp == "" { tax1_mp = gray-out-text("(5)") }
-  if tax2 == "" { tax2 = gray-out-text("(6)") }
-  if tax2_base == "" { tax2_base = gray-out-text("(7)") }
-  if tax2_rate == "" { tax2_rate = gray-out-text("(8)") }
-  if tax2_amount == "" { tax2_amount = gray-out-text("(9)") }
-  if tax2_mp == "" { tax2_mp = gray-out-text("(10)") }
-  if tax3 == "" { tax3 = gray-out-text("(11)") }
-  if tax3_base == "" { tax3_base = gray-out-text("(12)") }
-  if tax3_rate == "" { tax3_rate = gray-out-text("(13)") }
-  if tax3_amount == "" { tax3_amount = gray-out-text("(14)") }
-  if tax3_mp == "" { tax3_mp = gray-out-text("(15)") }
-  if tax4 == "" { tax4 = gray-out-text("(16)") }
-  if tax4_base == "" { tax4_base = gray-out-text("(17)") }
-  if tax4_rate == "" { tax4_rate = gray-out-text("(18)") }
-  if tax4_amount == "" { tax4_amount = gray-out-text("(19)") }
-  if tax4_mp == "" { tax4_mp = gray-out-text("(20)") }
-  if tax5 == "" { tax5 = gray-out-text("(21)") }
-  if tax5_base == "" { tax5_base = gray-out-text("(22)") }
-  if tax5_rate == "" { tax5_rate = gray-out-text("(23)") }
-  if tax5_amount == "" { tax5_amount = gray-out-text("(24)") }
-  if tax5_mp == "" { tax5_mp = gray-out-text("(25)") }
-  if tax6 == "" { tax6 = gray-out-text("(26)") }
-  if tax6_base == "" { tax6_base = gray-out-text("(27)") }
-  if tax6_rate == "" { tax6_rate = gray-out-text("(28)") }
-  if tax6_amount == "" { tax6_amount = gray-out-text("(29)") }
-  if tax6_mp == "" { tax6_mp = gray-out-text("(30)") }
-  if tax7 == "" { tax7 = gray-out-text("(31)") }
-  if tax7_base == "" { tax7_base = gray-out-text("(32)") }
-  if tax7_rate == "" { tax7_rate = gray-out-text("(33)") }
-  if tax7_amount == "" { tax7_amount = gray-out-text("(34)") }
-  if tax7_mp == "" { tax7_mp = gray-out-text("(35)") }
-  if tax8 == "" { tax8 = gray-out-text("(36)") }
-  if tax8_base == "" { tax8_base = gray-out-text("(37)") }
-  if tax8_rate == "" { tax8_rate = gray-out-text("(38)") }
-  if tax8_amount == "" { tax8_amount = gray-out-text("(39)") }
-  if tax8_mp == "" { tax8_mp = gray-out-text("(40)") }
+  if tax-list.len() == 0 {
+    tax-list = (
+      (gray-out-text("(1)"), gray-out-text("(2)"), gray-out-text("(3)"), gray-out-text("(4)"), gray-out-text("(5)")),
+    )
+  }
+  if total-tax-amount == "" { total-tax-amount = gray-out-text("(6)") }
+  if total-tax-mp == "" { total-tax-mp = gray-out-text("(7)") }
+
   v(small-v-gap-table)
   table(
     stroke: none,
@@ -3421,474 +3407,21 @@
       )[MP],
     
     // second row - tax 1
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax1, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax1_base, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax1_rate, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax1_amount, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax1_mp, 100%)
-      ],
-
-    // third row - tax 2
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax2, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax2_base, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax2_rate, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax2_amount, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax2_mp, 100%)
-      ],
-
-    // fourth row - tax 3
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax3, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax3_base, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax3_rate, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax3_amount, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax3_mp, 100%)
-      ],
     
-    // fifth row - tax 4
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax4, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax4_base, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax4_rate, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax4_amount, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax4_mp, 100%)
-      ],
-
-    // sixth row - tax 5
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax5, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax5_base, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax5_rate, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax5_amount, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax5_mp, 100%)
-      ],
-
-    // seventh row - tax 6
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax6, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax6_base, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax6_rate, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax6_amount, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax6_mp, 100%)
-      ],
-
-    // eighth row - tax 7
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax7, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax7_base, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax7_rate, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax7_amount, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: none,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax7_mp, 100%)
-      ],
-
-    // ninth row - tax 8
-    cell(
-      stroke: (
-        top: none,
-        bottom: table-border-size + sad-table-border-color,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax8, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: table-border-size + sad-table-border-color,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax8_base, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: table-border-size + sad-table-border-color,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax8_rate, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: table-border-size + sad-table-border-color,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax8_amount, 100%)
-      ],
-    cell(
-      stroke: (
-        top: none,
-        bottom: table-border-size + sad-table-border-color,
-        left: table-border-size + sad-table-border-color,
-        right: table-border-size + sad-table-border-color,
-      ),
-      align: left + horizon
-      )[
-        #filling-area(tax8_mp, 100%)
-      ],
   )
   v(small-v-gap-table)
 }
 
 // Box 48 - Deferred Payment
-#let deferred-payment-box(value: "") = {
+#let deferred-payment-box(deferred-payment-reference: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if value == "" {
-    value = gray-out-text("(1)")
+  if deferred-payment-reference == "" {
+    deferred-payment-reference = gray-out-text("(1)")
   }
   v(small-v-gap-table)
   table(
@@ -3918,25 +3451,25 @@
       ),
       align: left + horizon
       )[
-        #filling-area(value, 100%)
+        #filling-area(deferred-payment-reference, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box 49 - Identification of Warehouse
-#let identification-of-warehouse-box(name: "", code: "") = {
+#let identification-of-warehouse-box(identification-of-warehouse: "", warehouse-time-delay: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if name == "" {
-    name = gray-out-text("(1)")
+  if identification-of-warehouse == "" {
+    identification-of-warehouse = gray-out-text("(1)")
   }
-  if code == "" {
-    code = gray-out-text("(2)")
+  if warehouse-time-delay == "" {
+    warehouse-time-delay = gray-out-text("(2)")
   }
   v(small-v-gap-table)
   table(
@@ -3967,7 +3500,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(name, 100%)
+        #filling-area(identification-of-warehouse, 100%)
       ],
     cell(
       stroke: (
@@ -3978,7 +3511,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(code, 100%)
+        #filling-area(warehouse-time-delay, 100%)
       ],
   )
   v(small-v-gap-table)
@@ -3986,31 +3519,31 @@
 
 // Box B - Accounting Details
 #let accounting-details-box(
-  accounting: "", 
-  mop: "", 
-  assessment_code: "", assessment_number: "", assessment_suffix: "", assessment_date: "",
-  receipt_code: "", receipt_number: "", receipt_date: "",
-  guarantee_amount: "", guarantee_date: "",
-  fee_amount: "", declaration_amount: "") = {
+  total-taxes-amount-manual-input: "", 
+  mode-of-payment-name: "", 
+  assessment-serial: "", assessment-number: "", post-entry-number: "", assessment-date: "",
+  receipt-serial: "", receipt-number: "", receipt-date: "",
+  guarantee-amount: "", guarantee-date: "",
+  amount-of-global-taxes: "", total-amount-of-duty-and-tax: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if accounting == "" { accounting = gray-out-text("(1)") }
-  if mop == "" { mop = gray-out-text("(2)") }
-  if assessment_code == "" { assessment_code = gray-out-text("(3)") }
-  if assessment_number == "" { assessment_number = gray-out-text("(4)") }
-  if assessment_suffix == "" { assessment_suffix = gray-out-text("(5)") }
-  if assessment_date == "" { assessment_date = gray-out-text("(6)") }
-  if receipt_code == "" { receipt_code = gray-out-text("(7)") }
-  if receipt_number == "" { receipt_number = gray-out-text("(8)") }
-  if receipt_date == "" { receipt_date = gray-out-text("(9)") }
-  if guarantee_amount == "" { guarantee_amount = gray-out-text("(10)") }
-  if guarantee_date == "" { guarantee_date = gray-out-text("(11)") }
-  if fee_amount == "" { fee_amount = gray-out-text("(12)") }
-  if declaration_amount == "" { declaration_amount = gray-out-text("(13)") }
+  if total-taxes-amount-manual-input == "" { total-taxes-amount-manual-input = gray-out-text("(1)") }
+  if mode-of-payment-name == "" { mode-of-payment-name = gray-out-text("(2)") }
+  if assessment-serial == "" { assessment-serial = gray-out-text("(3)") }
+  if assessment-number == "" { assessment-number = gray-out-text("(4)") }
+  if post-entry-number == "" { post-entry-number = gray-out-text("(5)") }
+  if assessment-date == "" { assessment-date = gray-out-text("(6)") }
+  if receipt-serial == "" { receipt-serial = gray-out-text("(7)") }
+  if receipt-number == "" { receipt-number = gray-out-text("(8)") }
+  if receipt-date == "" { receipt-date = gray-out-text("(9)") }
+  if guarantee-amount == "" { guarantee-amount = gray-out-text("(10)") }
+  if guarantee-date == "" { guarantee-date = gray-out-text("(11)") }
+  if amount-of-global-taxes == "" { amount-of-global-taxes = gray-out-text("(12)") }
+  if total-amount-of-duty-and-tax == "" { total-amount-of-duty-and-tax = gray-out-text("(13)") }
   v(small-v-gap-table)
   table(
     stroke: none,
@@ -4036,7 +3569,7 @@
         right: table-border-size + sad-table-border-color,
       ),
       align: left + horizon
-      )[#filling-area(accounting, 100%)],
+      )[#filling-area(total-taxes-amount-manual-input, 100%)],
     
     // second row
     cell(
@@ -4057,7 +3590,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(mop, 100%)],
+      )[#filling-area(mode-of-payment-name, 100%)],
     cell(
       colspan: 2,
       stroke: (
@@ -4087,7 +3620,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(assessment_code, 100%)],
+      )[#filling-area(assessment-serial, 100%)],
     cell(
       stroke: (
         top: none,
@@ -4096,7 +3629,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(assessment_number, 100%)],
+      )[#filling-area(assessment-number, 100%)],
     cell(
       stroke: (
         top: none,
@@ -4105,7 +3638,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(assessment_suffix, 100%)],
+      )[#filling-area(post-entry-number, 100%)],
     cell(
       stroke: (
         top: none,
@@ -4123,7 +3656,7 @@
         right: table-border-size + sad-table-border-color,
       ),
       align: left + horizon
-      )[#filling-area(assessment_date, 100%)],
+      )[#filling-area(assessment-date, 100%)],
 
     // fourth row
     cell(
@@ -4143,7 +3676,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(receipt_code, 100%)],
+      )[#filling-area(receipt-serial, 100%)],
     cell(
       colspan: 2,
       stroke: (
@@ -4153,7 +3686,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(receipt_number, 100%)],
+      )[#filling-area(receipt-number, 100%)],
     cell(
       stroke: (
         top: none,
@@ -4171,7 +3704,7 @@
         right: table-border-size + sad-table-border-color,
       ),
       align: left + horizon
-      )[#filling-area(receipt_date, 100%)],
+      )[#filling-area(receipt-date, 100%)],
 
     // fifth row
     cell(
@@ -4192,7 +3725,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(guarantee_amount, 100%)],
+      )[#filling-area(guarantee-amount, 100%)],
     cell(
       stroke: (
         top: none,
@@ -4210,7 +3743,7 @@
         right: table-border-size + sad-table-border-color,
       ),
       align: left + horizon
-      )[#filling-area(guarantee_date, 100%)],
+      )[#filling-area(guarantee-date, 100%)],
     
     // sixth row
     cell(
@@ -4231,7 +3764,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(fee_amount, 100%)],
+      )[#filling-area(amount-of-global-taxes, 100%)],
     cell(
       stroke: (
         top: none,
@@ -4270,7 +3803,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(declaration_amount, 100%)],
+      )[#filling-area(total-amount-of-duty-and-tax, 100%)],
     cell(
       stroke: (
         top: none,
@@ -4294,18 +3827,18 @@
 }
 
 // Box 50 - Principal
-#let principal-box(no: "", note: "", represented_by: "", place_date: "", name: "") = {
+#let principal-box(principal-transit-code: "", principal-transit-name: "", representative-of-principal-for-transit: "", place-of-signature-of-transit: "", date-of-signature-of-transit: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if no == "" { no = gray-out-text("(1)") }
-  if note == "" { note = gray-out-text("(2)") }
-  if represented_by == "" { represented_by = gray-out-text("(3)") }
-  if place_date == "" { place_date = gray-out-text("(4)") }
-  if name == "" { name = gray-out-text("(5)") }
+  if principal-transit-code == "" { principal-transit-code = gray-out-text("(1)") }
+  if principal-transit-name == "" { principal-transit-name = gray-out-text("(2)") }
+  if representative-of-principal-for-transit == "" { representative-of-principal-for-transit = gray-out-text("(3)") }
+  if place-of-signature-of-transit == "" { place-of-signature-of-transit = gray-out-text("(4)") }
+  if date-of-signature-of-transit == "" { date-of-signature-of-transit = gray-out-text("(5)") }
   v(small-v-gap-table)
   table(
     stroke: none,
@@ -4342,7 +3875,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(no, 100%)],
+      )[#filling-area(principal-transit-code, 100%)],
     cell(
       stroke: (
         top: table-border-size + sad-table-border-color,
@@ -4372,7 +3905,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(note, 100%)],
+      )[#filling-area(principal-transit-name, 100%)],
     cell(
       colspan: 3,
       stroke: (
@@ -4403,7 +3936,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(represented_by, 100%)],
+      )[#filling-area(representative-of-principal-for-transit, 100%)],
     cell(
       stroke: (
         top: none,
@@ -4433,7 +3966,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(place_date, 100%)],
+      )[#filling-area(place-of-signature-of-transit, 100%)],
     cell(
       stroke: (
         top: none,
@@ -4442,7 +3975,7 @@
         right: table-border-size + sad-table-border-color,
       ),
       align: left + horizon
-      )[#filling-area(name, 100%)],
+      )[#filling-area(date-of-signature-of-transit, 100%)],
   )
   v(small-v-gap-table)
 }
@@ -4574,15 +4107,15 @@
 }
 
 // Box 52 - Guarantee not valid for
-#let guarantee-not-valid-for-box(note: "") = {
+#let guarantee-not-valid-for-box(guarantee-reference-code: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if note == "" {
-    note = gray-out-text("(1)")
+  if guarantee-reference-code == "" {
+    guarantee-reference-code = gray-out-text("(1)")
   }
   v(small-v-gap-table)
   table(
@@ -4620,7 +4153,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(note, 60%)],
+      )[#filling-area(guarantee-reference-code, 60%)],
     cell(
       stroke: (
         top: table-border-size + sad-table-border-color,
@@ -4656,21 +4189,21 @@
 }
 
 // Box 53 - Office of Destination and Country
-#let office-of-destination-and-country-box(office: "", name: "", country: "") = {
+#let office-of-destination-and-country-box(customs-office-of-destination-for-transit-code: "", customs-office-of-destination-for-transit-name: "", country-of-customs-office-of-destination-for-transit: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if office == "" {
-    office = gray-out-text("(1)")
+  if customs-office-of-destination-for-transit-code == "" {
+    customs-office-of-destination-for-transit-code = gray-out-text("(1)")
   }
-  if name == "" {
-    name = gray-out-text("(2)")
+  if customs-office-of-destination-for-transit-name == "" {
+    customs-office-of-destination-for-transit-name = gray-out-text("(2)")
   }
-  if country == "" {
-    country = gray-out-text("(3)")
+  if country-of-customs-office-of-destination-for-transit == "" {
+    country-of-customs-office-of-destination-for-transit = gray-out-text("(3)")
   }
   v(small-v-gap-table)
   table(
@@ -4702,7 +4235,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(office, 100%)
+        #filling-area(customs-office-of-destination-for-transit-code, 100%)
       ],
     cell(
       stroke: (
@@ -4713,7 +4246,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(name, 100%)
+        #filling-area(customs-office-of-destination-for-transit-name, 100%)
       ],
     cell(
       stroke: (
@@ -4724,25 +4257,25 @@
       ),
       align: left + horizon
       )[
-        #filling-area(country, 100%)
+        #filling-area(country-of-customs-office-of-destination-for-transit, 100%)
       ],
   )
   v(small-v-gap-table)
 }
 
 // Box D - Control by Office of Destination
-#let control-by-office-of-destination-box(value1: "", value2: "", value3: "", value4: "", value5: "") = {
+#let control-by-office-of-destination-box(result-of-control: "", seals-affixed-number: "", seals-affixed-identity: "", transit-time-limit: "", customs-officer-name: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if value1 == "" { value1 = gray-out-text("(1)") }
-  if value2 == "" { value2 = gray-out-text("(2)") }
-  if value3 == "" { value3 = gray-out-text("(3)") }
-  if value4 == "" { value4 = gray-out-text("(4)") }
-  if value5 == "" { value5 = gray-out-text("(5)") }
+  if result-of-control == "" { result-of-control = gray-out-text("(1)") }
+  if seals-affixed-number == "" { seals-affixed-number = gray-out-text("(2)") }
+  if seals-affixed-identity == "" { seals-affixed-identity = gray-out-text("(3)") }
+  if transit-time-limit == "" { transit-time-limit = gray-out-text("(4)") }
+  if customs-officer-name == "" { customs-officer-name = gray-out-text("(5)") }
   v(small-v-gap-table)
   table(
     stroke: none,
@@ -4800,7 +4333,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(value1, 100%)],
+      )[#filling-area(result-of-control, 100%)],
     cell(
       colspan: 2,
       stroke: (
@@ -4831,7 +4364,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(value2, 100%)],
+      )[#filling-area(seals-affixed-number, 100%)],
     cell(
       stroke: (
         top: none,
@@ -4840,7 +4373,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(value3, 100%)],
+      )[#filling-area(seals-affixed-identity, 100%)],
     cell(
       stroke: (
         top: none,
@@ -4849,7 +4382,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(value4, 100%)],
+      )[#filling-area(transit-time-limit, 100%)],
     cell(
       colspan: 2,
       stroke: (
@@ -4889,7 +4422,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(value1, 100%)],
+      )[#filling-area(customs-officer-name, 100%)],
     cell(
       colspan: 3,
       stroke: (
@@ -4905,17 +4438,17 @@
 }
 
 // Box 54 - Place and Date
-#let place-and-date-box(date: "", name: "", phone: "", username: "") = {
+#let place-and-date-box(date-of-declaration: "", name-of-declarant: "", telephone-of-declarant: "", username-of-declarant: "") = {
   show table.cell: set text(
     font: sad-table-font,
     size: sad-table-font-size,
     weight: sad-table-font-weight,
     fill: sad-table-font-color,
   )
-  if date == "" { date = gray-out-text("(1)") }
-  if name == "" { name = gray-out-text("(2)") }
-  if phone == "" { phone = gray-out-text("(3)") }
-  if username == "" { username = gray-out-text("(4)") }
+  if date-of-declaration == "" { date-of-declaration = gray-out-text("(1)") }
+  if name-of-declarant == "" { name-of-declarant = gray-out-text("(2)") }
+  if telephone-of-declarant == "" { telephone-of-declarant = gray-out-text("(3)") }
+  if username-of-declarant == "" { username-of-declarant = gray-out-text("(4)") }
   v(small-v-gap-table)
   table(
     stroke: none,
@@ -4954,7 +4487,7 @@
       ),
       align: left + horizon
       )[
-        #filling-area(date, 100%)
+        #filling-area(date-of-declaration, 100%)
       ],
     
     // third row
@@ -4966,7 +4499,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(name, 100%)],
+      )[#filling-area(name-of-declarant, 100%)],
     cell(
       stroke: (
         top: none,
@@ -4986,7 +4519,7 @@
         right: none,
       ),
       align: left + horizon
-      )[#filling-area(phone, 100%)],
+      )[#filling-area(telephone-of-declarant, 100%)],
     cell(
       stroke: (
         top: none,
@@ -4995,7 +4528,7 @@
         right: table-border-size + sad-table-border-color,
       ),
       align: left + horizon
-      )[#filling-area(username, 100%)],
+      )[#filling-area(username-of-declarant, 100%)],
   )
   v(small-v-gap-table)
 }

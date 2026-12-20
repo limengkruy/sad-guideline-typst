@@ -9,17 +9,17 @@
 
 // SAD - Valuation Note - General segment
 #let sad-valuation-note-general-segment-ui(
-  mode: "",
-  invoice-amount: "", invoice-currency: "", invoice-exchange-rate: "", invoice-amount-khr: "",
-  ex-freight-amount: "", ex-freight-currency: "", ex-freight-exchange-rate: "", ex-freight-amount-khr: "",
-  in-freight-amount: "", in-freight-currency: "", in-freight-exchange-rate: "", in-freight-amount-khr: "",
-  insurance-amount: "", insurance-currency: "", insurance-exchange-rate: "", insurance-amount-khr: "",
-  other-cost-amount: "", other-cost-currency: "", other-cost-exchange-rate: "", other-cost-amount-khr: "",
-  deduction-amount: "", deduction-currency: "", deduction-exchange-rate: "", deduction-amount-khr: "",
+  calculation-working-mode: "",
+  amount-of-invoice-in-foreign-currency: "", currency-code-for-invoice: "", currency-rate-for-invoice: "", amount-of-invoice-in-national-monetary-unit: "",
+  amount-of-external-freight-in-foreign-currency: "", currency-code-for-external-freight: "", currency-rate-for-external-freight: "", amount-of-external-freight-in-national-monetary-unit: "",
+  amount-of-internal-freight-in-foreign-currency: "", currency-code-for-internal-freight: "", currency-rate-for-internal-freight: "", amount-of-internal-freight-in-national-monetary-unit: "",
+  amount-of-insurance-in-foreign-currency: "", currency-code-for-insurance: "", currency-rate-for-insurance: "", amount-of-insurance-in-national-monetary-unit: "",
+  amount-of-other-cost-in-foreign-currency: "", currency-code-for-other-cost: "", currency-rate-for-other-cost: "", amount-of-other-cost-in-national-monetary-unit: "",
+  amount-of-deduction-in-foreign-currency: "", currency-code-for-deduction: "", currency-rate-for-deduction: "", amount-of-deduction-in-national-monetary-unit: "",
   total-gross-mass: "",
-  delivery-terms: "", delivery-location: "",
-  total-cost: "",
-  cif-value: ""
+  incoterms-code: "", incoterms-place: "",
+  total-amount-added-cost-in-national-monetary-unit: "",
+  total-cif-amount-in-national-monetary-unit: ""
 ) = {
   show table.cell: set text(
     font: sad-table-font,
@@ -28,95 +28,95 @@
     fill: sad-table-font-color,
   )
 
-  if mode == "" {
-    mode = gray-out-text("(1)")
+  if calculation-working-mode == "" {
+    calculation-working-mode = gray-out-text("(1)")
   }
-  if invoice-amount == "" {
-    invoice-amount = gray-out-text("(2)")
+  if amount-of-invoice-in-foreign-currency == "" {
+    amount-of-invoice-in-foreign-currency = gray-out-text("(2)")
   }
-  if invoice-currency == "" {
-    invoice-currency = gray-out-text("(3)")
+  if currency-code-for-invoice == "" {
+    currency-code-for-invoice = gray-out-text("(3)")
   }
-  if invoice-exchange-rate == "" {
-    invoice-exchange-rate = gray-out-text("(4)")
+  if currency-rate-for-invoice == "" {
+    currency-rate-for-invoice = gray-out-text("(4)")
   }
-  if invoice-amount-khr == "" {
-    invoice-amount-khr = gray-out-text("(5)")
+  if amount-of-invoice-in-national-monetary-unit == "" {
+    amount-of-invoice-in-national-monetary-unit = gray-out-text("(5)")
   }
-  if ex-freight-amount == "" {
-    ex-freight-amount = gray-out-text("(6)")
+  if amount-of-external-freight-in-foreign-currency == "" {
+    amount-of-external-freight-in-foreign-currency = gray-out-text("(6)")
   }
-  if ex-freight-currency == "" {
-    ex-freight-currency = gray-out-text("(7)")
+  if currency-code-for-external-freight == "" {
+    currency-code-for-external-freight = gray-out-text("(7)")
   }
-  if ex-freight-exchange-rate == "" {
-    ex-freight-exchange-rate = gray-out-text("(8)")
+  if currency-rate-for-external-freight == "" {
+    currency-rate-for-external-freight = gray-out-text("(8)")
   }
-  if ex-freight-amount-khr == "" {
-    ex-freight-amount-khr = gray-out-text("(9)")
+  if amount-of-external-freight-in-national-monetary-unit == "" {
+    amount-of-external-freight-in-national-monetary-unit = gray-out-text("(9)")
   }
-  if in-freight-amount == "" {
-    in-freight-amount = gray-out-text("(10)")
+  if amount-of-internal-freight-in-foreign-currency == "" {
+    amount-of-internal-freight-in-foreign-currency = gray-out-text("(10)")
   }
-  if in-freight-currency == "" {
-    in-freight-currency = gray-out-text("(11)")
+  if currency-code-for-internal-freight == "" {
+    currency-code-for-internal-freight = gray-out-text("(11)")
   }
-  if in-freight-exchange-rate == "" {
-    in-freight-exchange-rate = gray-out-text("(12)")
+  if currency-rate-for-internal-freight == "" {
+    currency-rate-for-internal-freight = gray-out-text("(12)")
   }
-  if in-freight-amount-khr == "" {
-    in-freight-amount-khr = gray-out-text("(13)")
+  if amount-of-internal-freight-in-national-monetary-unit == "" {
+    amount-of-internal-freight-in-national-monetary-unit = gray-out-text("(13)")
   }
-  if insurance-amount == "" {
-    insurance-amount = gray-out-text("(14)")
+  if amount-of-insurance-in-foreign-currency == "" {
+    amount-of-insurance-in-foreign-currency = gray-out-text("(14)")
   }
-  if insurance-currency == "" {
-    insurance-currency = gray-out-text("(15)")
+  if currency-code-for-insurance == "" {
+    currency-code-for-insurance = gray-out-text("(15)")
   }
-  if insurance-exchange-rate == "" {
-    insurance-exchange-rate = gray-out-text("(16)")
+  if currency-rate-for-insurance == "" {
+    currency-rate-for-insurance = gray-out-text("(16)")
   }
-  if insurance-amount-khr == "" {
-    insurance-amount-khr = gray-out-text("(17)")
+  if amount-of-insurance-in-national-monetary-unit == "" {
+    amount-of-insurance-in-national-monetary-unit = gray-out-text("(17)")
   }
-  if other-cost-amount == "" {
-    other-cost-amount = gray-out-text("(18)")
+  if amount-of-other-cost-in-foreign-currency == "" {
+    amount-of-other-cost-in-foreign-currency = gray-out-text("(18)")
   }
-  if other-cost-currency == "" {
-    other-cost-currency = gray-out-text("(19)")
+  if currency-code-for-other-cost == "" {
+    currency-code-for-other-cost = gray-out-text("(19)")
   }
-  if other-cost-exchange-rate == "" {
-    other-cost-exchange-rate = gray-out-text("(20)")
+  if currency-rate-for-other-cost == "" {
+    currency-rate-for-other-cost = gray-out-text("(20)")
   }
-  if other-cost-amount-khr == "" {
-    other-cost-amount-khr = gray-out-text("(21)")
+  if amount-of-other-cost-in-national-monetary-unit == "" {
+    amount-of-other-cost-in-national-monetary-unit = gray-out-text("(21)")
   }
-  if deduction-amount == "" {
-    deduction-amount = gray-out-text("(22)")
+  if amount-of-deduction-in-foreign-currency == "" {
+    amount-of-deduction-in-foreign-currency = gray-out-text("(22)")
   }
-  if deduction-currency == "" {
-    deduction-currency = gray-out-text("(23)")
+  if currency-code-for-deduction == "" {
+    currency-code-for-deduction = gray-out-text("(23)")
   }
-  if deduction-exchange-rate == "" {
-    deduction-exchange-rate = gray-out-text("(24)")
+  if currency-rate-for-deduction == "" {
+    currency-rate-for-deduction = gray-out-text("(24)")
   }
-  if deduction-amount-khr == "" {
-    deduction-amount-khr = gray-out-text("(25)")
+  if amount-of-deduction-in-national-monetary-unit == "" {
+    amount-of-deduction-in-national-monetary-unit = gray-out-text("(25)")
   }
   if total-gross-mass == "" {
     total-gross-mass = gray-out-text("(26)")
   }
-  if delivery-terms == "" {
-    delivery-terms = gray-out-text("(27)")
+  if incoterms-code == "" {
+    incoterms-code = gray-out-text("(27)")
   }
-  if delivery-location == "" {
-    delivery-location = gray-out-text("(28)")
+  if incoterms-place == "" {
+    incoterms-place = gray-out-text("(28)")
   }
-  if total-cost == "" {
-    total-cost = gray-out-text("(29)")
+  if total-amount-added-cost-in-national-monetary-unit == "" {
+    total-amount-added-cost-in-national-monetary-unit = gray-out-text("(29)")
   }
-  if cif-value == "" {
-    cif-value = gray-out-text("(30)")
+  if total-cif-amount-in-national-monetary-unit == "" {
+    total-cif-amount-in-national-monetary-unit = gray-out-text("(30)")
   }
   v(small-v-gap-table)
   table(
@@ -148,7 +148,7 @@
           align: left + horizon,
         )[
           Working mode
-          #filling-area(mode, 30%)
+          #filling-area(calculation-working-mode, 30%)
         ],
 
         // Header
@@ -227,7 +227,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(invoice-amount, 100%)],
+        )[#filling-area(amount-of-invoice-in-foreign-currency, 100%)],
         cell(
           stroke: (
               top: none,
@@ -245,7 +245,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(invoice-currency, 100%)],
+        )[#filling-area(currency-code-for-invoice, 100%)],
         cell(
           stroke: (
               top: none,
@@ -254,7 +254,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(invoice-exchange-rate, 100%)],
+        )[#filling-area(currency-rate-for-invoice, 100%)],
         cell(
           stroke: (
               top: none,
@@ -263,7 +263,7 @@
               right: table-border-size + primary-color,
           ),
           align: right + horizon,
-        )[#filling-area(invoice-amount-khr, 100%)],
+        )[#filling-area(amount-of-invoice-in-national-monetary-unit, 100%)],
 
         // External freight
         cell(
@@ -284,7 +284,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(ex-freight-amount, 100%)],
+        )[#filling-area(amount-of-external-freight-in-foreign-currency, 100%)],
         cell(
           stroke: (
               top: none,
@@ -302,7 +302,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(ex-freight-currency, 100%)],
+        )[#filling-area(currency-code-for-external-freight, 100%)],
         cell(
           stroke: (
               top: none,
@@ -311,7 +311,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(ex-freight-exchange-rate, 100%)],
+        )[#filling-area(currency-rate-for-external-freight, 100%)],
         cell(
           stroke: (
               top: none,
@@ -320,7 +320,7 @@
               right: table-border-size + primary-color,
           ),
           align: right + horizon,
-        )[#filling-area(ex-freight-amount-khr, 100%)],
+        )[#filling-area(amount-of-external-freight-in-national-monetary-unit, 100%)],
 
         // Internal freight
         cell(
@@ -341,7 +341,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(in-freight-amount, 100%)],
+        )[#filling-area(amount-of-internal-freight-in-foreign-currency, 100%)],
         cell(
           stroke: (
               top: none,
@@ -359,7 +359,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(in-freight-currency, 100%)],
+        )[#filling-area(currency-code-for-internal-freight, 100%)],
         cell(
           stroke: (
               top: none,
@@ -368,7 +368,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(in-freight-exchange-rate, 100%)],
+        )[#filling-area(currency-rate-for-internal-freight, 100%)],
         cell(
           stroke: (
               top: none,
@@ -377,7 +377,7 @@
               right: table-border-size + primary-color,
           ),
           align: right + horizon,
-        )[#filling-area(in-freight-amount-khr, 100%)],
+        )[#filling-area(amount-of-internal-freight-in-national-monetary-unit, 100%)],
 
         // Insurance
         cell(
@@ -398,7 +398,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(insurance-amount, 100%)],
+        )[#filling-area(amount-of-insurance-in-foreign-currency, 100%)],
         cell(
           stroke: (
               top: none,
@@ -416,7 +416,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(insurance-currency, 100%)],
+        )[#filling-area(currency-code-for-insurance, 100%)],
         cell(
           stroke: (
               top: none,
@@ -425,7 +425,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(insurance-exchange-rate, 100%)],
+        )[#filling-area(currency-rate-for-insurance, 100%)],
         cell(
           stroke: (
               top: none,
@@ -434,7 +434,7 @@
               right: table-border-size + primary-color,
           ),
           align: right + horizon,
-        )[#filling-area(insurance-amount-khr, 100%)],
+        )[#filling-area(amount-of-insurance-in-national-monetary-unit, 100%)],
 
         // Other costs
         cell(
@@ -455,7 +455,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(other-cost-amount, 100%)],
+        )[#filling-area(amount-of-other-cost-in-foreign-currency, 100%)],
         cell(
           stroke: (
               top: none,
@@ -473,7 +473,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(other-cost-currency, 100%)],
+        )[#filling-area(currency-code-for-other-cost, 100%)],
         cell(
           stroke: (
               top: none,
@@ -482,7 +482,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(other-cost-exchange-rate, 100%)],
+        )[#filling-area(currency-rate-for-other-cost, 100%)],
         cell(
           stroke: (
               top: none,
@@ -491,7 +491,7 @@
               right: table-border-size + primary-color,
           ),
           align: right + horizon,
-        )[#filling-area(other-cost-amount-khr, 100%)],
+        )[#filling-area(amount-of-other-cost-in-national-monetary-unit, 100%)],
 
         // Deduction
         cell(
@@ -512,7 +512,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(deduction-amount, 100%)],
+        )[#filling-area(amount-of-deduction-in-foreign-currency, 100%)],
         cell(
           stroke: (
               top: none,
@@ -530,7 +530,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(deduction-currency, 100%)],
+        )[#filling-area(currency-code-for-deduction, 100%)],
         cell(
           stroke: (
               top: none,
@@ -539,7 +539,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(deduction-exchange-rate, 100%)],
+        )[#filling-area(currency-rate-for-deduction, 100%)],
         cell(
           stroke: (
               top: none,
@@ -548,7 +548,7 @@
               right: table-border-size + primary-color,
           ),
           align: right + horizon,
-        )[#filling-area(deduction-amount-khr, 100%)],
+        )[#filling-area(amount-of-deduction-in-national-monetary-unit, 100%)],
 
         // Mass and Cost
         cell(
@@ -597,7 +597,7 @@
               right: table-border-size + primary-color,
           ),
           align: right + horizon,
-        )[#filling-area(total-cost, 100%)],
+        )[#filling-area(total-amount-added-cost-in-national-monetary-unit, 100%)],
 
         // Delivery terms
         cell(
@@ -617,7 +617,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(delivery-terms, 100%)],
+        )[#filling-area(incoterms-code, 100%)],
         cell(
           colspan: 3,
           stroke: (
@@ -627,7 +627,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(delivery-location, 100%)],
+        )[#filling-area(incoterms-place, 100%)],
         cell(
           stroke: (
               top: none,
@@ -645,7 +645,7 @@
               right: table-border-size + primary-color,
           ),
           align: right + horizon,
-        )[#filling-area(cif-value, 100%)],
+        )[#filling-area(total-cif-amount-in-national-monetary-unit, 100%)],
       )
     ]
   )
@@ -654,20 +654,20 @@
 
 
 #let sad-valuation-note-item-ui(
-  item: "",
-  invoice-amount: "", invoice-currency: "", invoice-exchange-rate: "", invoice-amount-khr: "",
-  ex-freight-amount: "", ex-freight-currency: "", ex-freight-exchange-rate: "", ex-freight-amount-khr: "",
-  in-freight-amount: "", in-freight-currency: "", in-freight-exchange-rate: "", in-freight-amount-khr: "",
-  insurance-amount: "", insurance-currency: "", insurance-exchange-rate: "", insurance-amount-khr: "",
-  other-cost-amount: "", other-cost-currency: "", other-cost-exchange-rate: "", other-cost-amount-khr: "",
-  deduction-amount: "", deduction-currency: "", deduction-exchange-rate: "", deduction-amount-khr: "",
-  delivery-terms: "", delivery-location: "",
-  total-cost: "",
-  cif-value: "",
+  item-number: "",
+  amount-of-invoice-in-foreign-currency: "", currency-code-for-invoice: "", currency-rate-for-invoice: "", amount-of-invoice-in-national-monetary-unit: "",
+  amount-of-external-freight-in-foreign-currency: "", currency-code-for-external-freight: "", currency-rate-for-external-freight: "", amount-of-external-freight-in-national-monetary-unit: "",
+  amount-of-internal-freight-in-foreign-currency: "", currency-code-for-internal-freight: "", currency-rate-for-internal-freight: "", amount-of-internal-freight-in-national-monetary-unit: "",
+  amount-of-insurance-in-foreign-currency: "", currency-code-for-insurance: "", currency-rate-for-insurance: "", amount-of-insurance-in-national-monetary-unit: "",
+  amount-of-other-cost-in-foreign-currency: "", currency-code-for-other-cost: "", currency-rate-for-other-cost: "", amount-of-other-cost-in-national-monetary-unit: "",
+  amount-of-deduction-in-foreign-currency: "", currency-code-for-deduction: "", currency-rate-for-deduction: "", amount-of-deduction-in-national-monetary-unit: "",
+  incoterms-code: "", incoterms-place: "",
+  amount-of-added-cost-in-national-monetary-unit: "",
+  cif-amount-in-national-monetary-unit: "",
   statistical-value: "",
-  supp-unit-code-1: "", supp-unit-name-1: "", supp-unit-qty-1: "",
-  supp-unit-code-2: "", supp-unit-name-2: "", supp-unit-qty-2: "",
-  market-value-rate: "", market-value-rate-currency: "", market-value-per: "", market-value-basis: "", market-value-amount: ""
+  supplementary-unit-1: "", supplementary-value-1-description: "", supplementary-value-1-amount: "",
+  supplementary-unit-2: "", supplementary-value-2-description: "", supplementary-value-2-amount: "",
+  market-value-rate: "", market-value-national-currency-code: "", market-value-basis-description: "", market-value-basis-amount: "", market-value-amount: ""
 ) = {
   show table.cell: set text(
     font: sad-table-font,
@@ -676,125 +676,125 @@
     fill: sad-table-font-color,
   )
 
-  if item == "" {
-    item = gray-out-text("(1)")
+  if item-number == "" {
+    item-number = gray-out-text("(1)")
   }
-  if invoice-amount == "" {
-    invoice-amount = gray-out-text("(2)")
+  if amount-of-invoice-in-foreign-currency == "" {
+    amount-of-invoice-in-foreign-currency = gray-out-text("(2)")
   }
-  if invoice-currency == "" {
-    invoice-currency = gray-out-text("(3)")
+  if currency-code-for-invoice == "" {
+    currency-code-for-invoice = gray-out-text("(3)")
   }
-  if invoice-exchange-rate == "" {
-    invoice-exchange-rate = gray-out-text("(4)")
+  if currency-rate-for-invoice == "" {
+    currency-rate-for-invoice = gray-out-text("(4)")
   }
-  if invoice-amount-khr == "" {
-    invoice-amount-khr = gray-out-text("(5)")
+  if amount-of-invoice-in-national-monetary-unit == "" {
+    amount-of-invoice-in-national-monetary-unit = gray-out-text("(5)")
   }
-  if ex-freight-amount == "" {
-    ex-freight-amount = gray-out-text("(6)")
+  if amount-of-external-freight-in-foreign-currency == "" {
+    amount-of-external-freight-in-foreign-currency = gray-out-text("(6)")
   }
-  if ex-freight-currency == "" {
-    ex-freight-currency = gray-out-text("(7)")
+  if currency-code-for-external-freight == "" {
+    currency-code-for-external-freight = gray-out-text("(7)")
   }
-  if ex-freight-exchange-rate == "" {
-    ex-freight-exchange-rate = gray-out-text("(8)")
+  if currency-rate-for-external-freight == "" {
+    currency-rate-for-external-freight = gray-out-text("(8)")
   }
-  if ex-freight-amount-khr == "" {
-    ex-freight-amount-khr = gray-out-text("(9)")
+  if amount-of-external-freight-in-national-monetary-unit == "" {
+    amount-of-external-freight-in-national-monetary-unit = gray-out-text("(9)")
   }
-  if in-freight-amount == "" {
-    in-freight-amount = gray-out-text("(10)")
+  if amount-of-internal-freight-in-foreign-currency == "" {
+    amount-of-internal-freight-in-foreign-currency = gray-out-text("(10)")
   }
-  if in-freight-currency == "" {
-    in-freight-currency = gray-out-text("(11)")
+  if currency-code-for-internal-freight == "" {
+    currency-code-for-internal-freight = gray-out-text("(11)")
   }
-  if in-freight-exchange-rate == "" {
-    in-freight-exchange-rate = gray-out-text("(12)")
+  if currency-rate-for-internal-freight == "" {
+    currency-rate-for-internal-freight = gray-out-text("(12)")
   }
-  if in-freight-amount-khr == "" {
-    in-freight-amount-khr = gray-out-text("(13)")
+  if amount-of-internal-freight-in-national-monetary-unit == "" {
+    amount-of-internal-freight-in-national-monetary-unit = gray-out-text("(13)")
   }
-  if insurance-amount == "" {
-    insurance-amount = gray-out-text("(14)")
+  if amount-of-insurance-in-foreign-currency == "" {
+    amount-of-insurance-in-foreign-currency = gray-out-text("(14)")
   }
-  if insurance-currency == "" {
-    insurance-currency = gray-out-text("(15)")
+  if currency-code-for-insurance == "" {
+    currency-code-for-insurance = gray-out-text("(15)")
   }
-  if insurance-exchange-rate == "" {
-    insurance-exchange-rate = gray-out-text("(16)")
+  if currency-rate-for-insurance == "" {
+    currency-rate-for-insurance = gray-out-text("(16)")
   }
-  if insurance-amount-khr == "" {
-    insurance-amount-khr = gray-out-text("(17)")
+  if amount-of-insurance-in-national-monetary-unit == "" {
+    amount-of-insurance-in-national-monetary-unit = gray-out-text("(17)")
   }
-  if other-cost-amount == "" {
-    other-cost-amount = gray-out-text("(18)")
+  if amount-of-other-cost-in-foreign-currency == "" {
+    amount-of-other-cost-in-foreign-currency = gray-out-text("(18)")
   }
-  if other-cost-currency == "" {
-    other-cost-currency = gray-out-text("(19)")
+  if currency-code-for-other-cost == "" {
+    currency-code-for-other-cost = gray-out-text("(19)")
   }
-  if other-cost-exchange-rate == "" {
-    other-cost-exchange-rate = gray-out-text("(20)")
+  if currency-rate-for-other-cost == "" {
+    currency-rate-for-other-cost = gray-out-text("(20)")
   }
-  if other-cost-amount-khr == "" {
-    other-cost-amount-khr = gray-out-text("(21)")
+  if amount-of-other-cost-in-national-monetary-unit == "" {
+    amount-of-other-cost-in-national-monetary-unit = gray-out-text("(21)")
   }
-  if deduction-amount == "" {
-    deduction-amount = gray-out-text("(22)")
+  if amount-of-deduction-in-foreign-currency == "" {
+    amount-of-deduction-in-foreign-currency = gray-out-text("(22)")
   }
-  if deduction-currency == "" {
-    deduction-currency = gray-out-text("(23)")
+  if currency-code-for-deduction == "" {
+    currency-code-for-deduction = gray-out-text("(23)")
   }
-  if deduction-exchange-rate == "" {
-    deduction-exchange-rate = gray-out-text("(24)")
+  if currency-rate-for-deduction == "" {
+    currency-rate-for-deduction = gray-out-text("(24)")
   }
-  if deduction-amount-khr == "" {
-    deduction-amount-khr = gray-out-text("(25)")
+  if amount-of-deduction-in-national-monetary-unit == "" {
+    amount-of-deduction-in-national-monetary-unit = gray-out-text("(25)")
   }
-  if delivery-terms == "" {
-    delivery-terms = gray-out-text("(26)")
+  if incoterms-code == "" {
+    incoterms-code = gray-out-text("(26)")
   }
-  if delivery-location == "" {
-    delivery-location = gray-out-text("(27)")
+  if incoterms-place == "" {
+    incoterms-place = gray-out-text("(27)")
   }
-  if total-cost == "" {
-    total-cost = gray-out-text("(28)")
+  if amount-of-added-cost-in-national-monetary-unit == "" {
+    amount-of-added-cost-in-national-monetary-unit = gray-out-text("(28)")
   }
-  if cif-value == "" {
-    cif-value = gray-out-text("(29)")
+  if cif-amount-in-national-monetary-unit == "" {
+    cif-amount-in-national-monetary-unit = gray-out-text("(29)")
   }
   if statistical-value == "" {
     statistical-value = gray-out-text("(30)")
   }
-  if supp-unit-code-1 == "" {
-    supp-unit-code-1 = gray-out-text("(31)")
+  if supplementary-unit-1 == "" {
+    supplementary-unit-1 = gray-out-text("(31)")
   }
-  if supp-unit-name-1 == "" {
-    supp-unit-name-1 = gray-out-text("(32)")
+  if supplementary-value-1-description == "" {
+    supplementary-value-1-description = gray-out-text("(32)")
   }
-  if supp-unit-qty-1 == "" {
-    supp-unit-qty-1 = gray-out-text("(33)")
+  if supplementary-value-1-amount == "" {
+    supplementary-value-1-amount = gray-out-text("(33)")
   }
-  if supp-unit-code-2 == "" {
-    supp-unit-code-2 = gray-out-text("(34)")
+  if supplementary-unit-2 == "" {
+    supplementary-unit-2 = gray-out-text("(34)")
   }
-  if supp-unit-name-2 == "" {
-    supp-unit-name-2 = gray-out-text("(35)")
+  if supplementary-value-2-description == "" {
+    supplementary-value-2-description = gray-out-text("(35)")
   }
-  if supp-unit-qty-2 == "" {
-    supp-unit-qty-2 = gray-out-text("(36)")
+  if supplementary-value-2-amount == "" {
+    supplementary-value-2-amount = gray-out-text("(36)")
   }
   if market-value-rate == "" {
     market-value-rate = gray-out-text("(37)")
   }
-  if market-value-rate-currency == "" {
-    market-value-rate-currency = gray-out-text("(38)")
+  if market-value-national-currency-code == "" {
+    market-value-national-currency-code = gray-out-text("(38)")
   }
-  if market-value-per == "" {
-    market-value-per = gray-out-text("(39)")
+  if market-value-basis-description == "" {
+    market-value-basis-description = gray-out-text("(39)")
   }
-  if market-value-basis == "" {
-    market-value-basis = gray-out-text("(40)")
+  if market-value-basis-amount == "" {
+    market-value-basis-amount = gray-out-text("(40)")
   }
   if market-value-amount == "" {
     market-value-amount = gray-out-text("(41)")
@@ -841,7 +841,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(item, 70%)#blank-box(30%)],
+        )[#filling-area(item-number, 70%)#blank-box(30%)],
         cell(
           stroke: (
               top: table-border-size + primary-color,
@@ -907,7 +907,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(invoice-amount, 100%)],
+        )[#filling-area(amount-of-invoice-in-foreign-currency, 100%)],
         cell(
           stroke: (
               top: none,
@@ -925,7 +925,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(invoice-currency, 100%)],
+        )[#filling-area(currency-code-for-invoice, 100%)],
         cell(
           stroke: (
               top: none,
@@ -934,7 +934,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(invoice-exchange-rate, 100%)],
+        )[#filling-area(currency-rate-for-invoice, 100%)],
         cell(
           stroke: (
               top: none,
@@ -943,7 +943,7 @@
               right: table-border-size + primary-color,
           ),
           align: right + horizon,
-        )[#filling-area(invoice-amount-khr, 100%)],
+        )[#filling-area(amount-of-invoice-in-national-monetary-unit, 100%)],
 
         // External freight
         cell(
@@ -964,7 +964,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(ex-freight-amount, 100%)],
+        )[#filling-area(amount-of-external-freight-in-foreign-currency, 100%)],
         cell(
           stroke: (
               top: none,
@@ -982,7 +982,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(ex-freight-currency, 100%)],
+        )[#filling-area(currency-code-for-external-freight, 100%)],
         cell(
           stroke: (
               top: none,
@@ -991,7 +991,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(ex-freight-exchange-rate, 100%)],
+        )[#filling-area(currency-rate-for-external-freight, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1000,7 +1000,7 @@
               right: table-border-size + primary-color,
           ),
           align: right + horizon,
-        )[#filling-area(ex-freight-amount-khr, 100%)],
+        )[#filling-area(amount-of-external-freight-in-national-monetary-unit, 100%)],
 
         // Internal freight
         cell(
@@ -1021,7 +1021,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(in-freight-amount, 100%)],
+        )[#filling-area(amount-of-internal-freight-in-foreign-currency, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1039,7 +1039,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(in-freight-currency, 100%)],
+        )[#filling-area(currency-code-for-internal-freight, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1048,7 +1048,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(in-freight-exchange-rate, 100%)],
+        )[#filling-area(currency-rate-for-internal-freight, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1057,7 +1057,7 @@
               right: table-border-size + primary-color,
           ),
           align: right + horizon,
-        )[#filling-area(in-freight-amount-khr, 100%)],
+        )[#filling-area(amount-of-internal-freight-in-national-monetary-unit, 100%)],
 
         // Insurance
         cell(
@@ -1078,7 +1078,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(insurance-amount, 100%)],
+        )[#filling-area(amount-of-insurance-in-foreign-currency, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1096,7 +1096,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(insurance-currency, 100%)],
+        )[#filling-area(currency-code-for-insurance, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1105,7 +1105,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(insurance-exchange-rate, 100%)],
+        )[#filling-area(currency-rate-for-insurance, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1114,7 +1114,7 @@
               right: table-border-size + primary-color,
           ),
           align: right + horizon,
-        )[#filling-area(insurance-amount-khr, 100%)],
+        )[#filling-area(amount-of-insurance-in-national-monetary-unit, 100%)],
 
         // Other costs
         cell(
@@ -1135,7 +1135,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(other-cost-amount, 100%)],
+        )[#filling-area(amount-of-other-cost-in-foreign-currency, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1153,7 +1153,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(other-cost-currency, 100%)],
+        )[#filling-area(currency-code-for-other-cost, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1162,7 +1162,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(other-cost-exchange-rate, 100%)],
+        )[#filling-area(currency-rate-for-other-cost, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1171,7 +1171,7 @@
               right: table-border-size + primary-color,
           ),
           align: right + horizon,
-        )[#filling-area(other-cost-amount-khr, 100%)],
+        )[#filling-area(amount-of-other-cost-in-national-monetary-unit, 100%)],
 
         // Deduction
         cell(
@@ -1192,7 +1192,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(deduction-amount, 100%)],
+        )[#filling-area(amount-of-deduction-in-foreign-currency, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1210,7 +1210,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(deduction-currency, 100%)],
+        )[#filling-area(currency-code-for-deduction, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1219,7 +1219,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(deduction-exchange-rate, 100%)],
+        )[#filling-area(currency-rate-for-deduction, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1228,7 +1228,7 @@
               right: table-border-size + primary-color,
           ),
           align: right + horizon,
-        )[#filling-area(deduction-amount-khr, 100%)],
+        )[#filling-area(amount-of-deduction-in-national-monetary-unit, 100%)],
 
         //Cost
         cell(
@@ -1258,7 +1258,7 @@
               right: table-border-size + primary-color,
           ),
           align: right + horizon,
-        )[#filling-area(total-cost, 100%)],
+        )[#filling-area(amount-of-added-cost-in-national-monetary-unit, 100%)],
 
         // Delivery terms and CIF value
         cell(
@@ -1278,7 +1278,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(delivery-terms, 100%)],
+        )[#filling-area(incoterms-code, 100%)],
         cell(
           colspan: 3,
           stroke: (
@@ -1288,7 +1288,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(delivery-location, 100%)],
+        )[#filling-area(incoterms-place, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1306,7 +1306,7 @@
               right: table-border-size + primary-color,
           ),
           align: right + horizon,
-        )[#filling-area(cif-value, 100%)],
+        )[#filling-area(cif-amount-in-national-monetary-unit, 100%)],
 
         // Statistical value
         cell(
@@ -1383,7 +1383,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(supp-unit-code-1, 100%)],
+        )[#filling-area(supplementary-unit-1, 100%)],
         cell(
           stroke: (
               top: table-border-size + primary-color,
@@ -1402,7 +1402,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(supp-unit-name-1, 100%)],
+        )[#filling-area(supplementary-value-1-description, 100%)],
         cell(
           stroke: (
               top: table-border-size + primary-color,
@@ -1420,7 +1420,7 @@
               right: table-border-size + primary-color,
           ),
           align: right + horizon,
-        )[#filling-area(supp-unit-qty-1, 100%)],
+        )[#filling-area(supplementary-value-1-amount, 100%)],
 
         // Supplementary Value 2
         cell(
@@ -1449,7 +1449,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(supp-unit-code-2, 100%)],
+        )[#filling-area(supplementary-unit-2, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1468,7 +1468,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(supp-unit-name-2, 100%)],
+        )[#filling-area(supplementary-value-2-description, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1486,7 +1486,7 @@
               right: table-border-size + primary-color,
           ),
           align: right + horizon,
-        )[#filling-area(supp-unit-qty-2, 100%)],
+        )[#filling-area(supplementary-value-2-amount, 100%)],
 
         // Market Value
         
@@ -1527,7 +1527,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(market-value-rate-currency, 100%)],
+        )[#filling-area(market-value-national-currency-code, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1546,7 +1546,7 @@
               right: table-border-size + primary-color,
           ),
           align: left + horizon,
-        )[#filling-area(market-value-per, 100%)],
+        )[#filling-area(market-value-basis-description, 100%)],
 
         // Basis - Market Value
         cell(
@@ -1567,7 +1567,7 @@
               right: none,
           ),
           align: right + horizon,
-        )[#filling-area(market-value-basis, 100%)],
+        )[#filling-area(market-value-basis-amount, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1614,18 +1614,18 @@
 
 #let sad-assessment-notice-ui(
   customs-office-code: "", customs-office-name: "",
-  trade-flow-code: "", trade-flow-number: "",
-  declaration-year: "", declaration-type: "", declaration-number: "", declaration-date: "",
-  reference-year: "", reference-number: "",
-  assessment-year: "", assessment-code: "", assessment-number: "", assessment-code-2: "", assessment-date: "",
-  nbr-of-items: "",
-  declarant-code: "", declarant-info: "",
-  company-code: "", company-info: "",
-  mode-of-payment: "", account-number: "", 
-  receipt-code: "", receipt-number: "", receipt-date: "",
-  statement-code: "", statement-number: "", statement-date: "",
-  item-tax: (), global-tax: (),
-  total-global-tax: "", total-items-tax: "", total-assessed-amount: "", amount-currently-status: "", amount-currently: "",
+  model-of-declaration: "", general-regime: "",
+  registration-year: "", registration-serial: "", registration-number: "", registration-date: "",
+  declarant-reference-year: "", declarant-reference-number: "",
+  assessment-year: "", assessment-serial: "", assessment-number: "", post-entry-number: "", assessment-date: "",
+  number-of-items: "",
+  declarant-code: "", declarant-name: "",
+  company-code: "", company-name: "",
+  mode-of-payment: "", accounting-code: "", 
+  receipt-serial: "", receipt-number: "", receipt-date: "",
+  statement-serial: "", statement-number: "", statement-date: "",
+  item-taxes: (), global-taxes: (),
+  total-global-taxes: "", total-items-taxes: "", total-general: "", situation-of-payment: "", amount-for-situation-of-payment: "",
 ) = {
   show table.cell: set text(
     font: sad-table-font,
@@ -1637,7 +1637,7 @@
   let code = "CUO00-0000-AA-00"
 
   if customs-office-code != "" {
-    code = customs-office-code + "-" + declaration-year + "-" + declaration-type + "-" + declaration-number
+    code = customs-office-code + "-" + registration-year + "-" + registration-serial + "-" + registration-number
   }
 
   if customs-office-code == "" {
@@ -1646,68 +1646,68 @@
   if customs-office-name == "" {
     customs-office-name = gray-out-text("(2)")
   }
-  if trade-flow-code == "" {
-    trade-flow-code = gray-out-text("(3)")
+  if model-of-declaration == "" {
+    model-of-declaration = gray-out-text("(3)")
   }
-  if trade-flow-number == "" {
-    trade-flow-number = gray-out-text("(4)")
+  if general-regime == "" {
+    general-regime = gray-out-text("(4)")
   }
-  if declaration-year == "" {
-    declaration-year = gray-out-text("(5)")
+  if registration-year == "" {
+    registration-year = gray-out-text("(5)")
   }
-  if declaration-type == "" {
-    declaration-type = gray-out-text("(6)")
+  if registration-serial == "" {
+    registration-serial = gray-out-text("(6)")
   }
-  if declaration-number == "" {
-    declaration-number = gray-out-text("(7)")
+  if registration-number == "" {
+    registration-number = gray-out-text("(7)")
   }
-  if declaration-date == "" {
-    declaration-date = gray-out-text("(8)")
+  if registration-date == "" {
+    registration-date = gray-out-text("(8)")
   }
-  if reference-year == "" {
-    reference-year = gray-out-text("(9)")
+  if declarant-reference-year == "" {
+    declarant-reference-year = gray-out-text("(9)")
   }
-  if reference-number == "" {
-    reference-number = gray-out-text("(10)")
+  if declarant-reference-number == "" {
+    declarant-reference-number = gray-out-text("(10)")
   }
   if assessment-year == "" {
     assessment-year = gray-out-text("(11)")
   }
-  if assessment-code == "" {
-    assessment-code = gray-out-text("(12)")
+  if assessment-serial == "" {
+    assessment-serial = gray-out-text("(12)")
   }
   if assessment-number == "" {
     assessment-number = gray-out-text("(13)")
   }
-  if assessment-code-2 == "" {
-    assessment-code-2 = gray-out-text("(14)")
+  if post-entry-number == "" {
+    post-entry-number = gray-out-text("(14)")
   }
   if assessment-date == "" {
     assessment-date = gray-out-text("(15)")
   }
-  if nbr-of-items == "" {
-    nbr-of-items = gray-out-text("(16)")
+  if number-of-items == "" {
+    number-of-items = gray-out-text("(16)")
   }
   if declarant-code == "" {
     declarant-code = gray-out-text("(17)")
   }
-  if declarant-info == "" {
-    declarant-info = gray-out-text("(18)")
+  if declarant-name == "" {
+    declarant-name = gray-out-text("(18)")
   }
   if company-code == "" {
     company-code = gray-out-text("(19)")
   }
-  if company-info == "" {
-    company-info = gray-out-text("(20)")
+  if company-name == "" {
+    company-name = gray-out-text("(20)")
   }
   if mode-of-payment == "" {
     mode-of-payment = gray-out-text("(21)")
   }
-  if account-number == "" {
-    account-number = gray-out-text("(22)")
+  if accounting-code == "" {
+    accounting-code = gray-out-text("(22)")
   }
-  if receipt-code == "" {
-    receipt-code = gray-out-text("(23)")
+  if receipt-serial == "" {
+    receipt-serial = gray-out-text("(23)")
   }
   if receipt-number == "" {
     receipt-number = gray-out-text("(24)")
@@ -1715,8 +1715,8 @@
   if receipt-date == "" {
     receipt-date = gray-out-text("(25)")
   }
-  if statement-code == "" {
-    statement-code = gray-out-text("(26)")
+  if statement-serial == "" {
+    statement-serial = gray-out-text("(26)")
   }
   if statement-number == "" {
     statement-number = gray-out-text("(27)")
@@ -1724,18 +1724,18 @@
   if statement-date == "" {
     statement-date = gray-out-text("(28)")
   }
-  if item-tax.len() == 0 and global-tax.len() == 0 and total-global-tax == "" {
-    item-tax = (
+  if item-taxes.len() == 0 and global-taxes.len() == 0 and total-global-taxes == "" {
+    item-taxes = (
       (gray-out-text("(29)"), gray-out-text("(30)"), gray-out-text("(31)")),
     )
-    global-tax = (
+    global-taxes = (
       (gray-out-text("(32)"), gray-out-text("(33)"), gray-out-text("(34)")),
     )
-    total-global-tax = gray-out-text("(35)")
-    total-items-tax = gray-out-text("(36)")
-    total-assessed-amount = gray-out-text("(37)")
-    amount-currently-status = gray-out-text("(38)")
-    amount-currently = gray-out-text("(39)")
+    total-global-taxes = gray-out-text("(35)")
+    total-items-taxes = gray-out-text("(36)")
+    total-general = gray-out-text("(37)")
+    situation-of-payment = gray-out-text("(38)")
+    amount-for-situation-of-payment = gray-out-text("(39)")
   }
 
 
@@ -1904,7 +1904,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(trade-flow-code, 100%)],
+        )[#filling-area(model-of-declaration, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1913,7 +1913,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(trade-flow-number, 100%)],
+        )[#filling-area(general-regime, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1922,7 +1922,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-year, 100%)],
+        )[#filling-area(registration-year, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1931,7 +1931,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-type, 100%)],
+        )[#filling-area(registration-serial, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1940,7 +1940,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-number, 100%)],
+        )[#filling-area(registration-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1949,7 +1949,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-date, 100%)],
+        )[#filling-area(registration-date, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1958,7 +1958,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(reference-year, 100%)],
+        )[#filling-area(declarant-reference-year, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1967,7 +1967,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(reference-number, 100%)],
+        )[#filling-area(declarant-reference-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -1985,7 +1985,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(assessment-code, 100%)],
+        )[#filling-area(assessment-serial, 100%)],
         cell(
           stroke: (
               top: none,
@@ -2012,7 +2012,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(assessment-code-2, 100%)],
+        )[#filling-area(post-entry-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -2030,7 +2030,7 @@
               right: table-border-size + primary-color,
           ),
           align: left + horizon,
-        )[#filling-area(nbr-of-items, 100%)],
+        )[#filling-area(number-of-items, 100%)],
 
         // Fifth Row
         cell(
@@ -2106,7 +2106,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declarant-info, 100%)],
+        )[#filling-area(declarant-name, 100%)],
         cell(
           colspan: 8,
           stroke: (
@@ -2116,7 +2116,7 @@
               right: table-border-size + primary-color,
           ),
           align: left + horizon,
-        )[#filling-area(company-info, 100%)],
+        )[#filling-area(company-name, 100%)],
       )
 
       #table(
@@ -2187,7 +2187,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(account-number, 100%)],
+        )[#filling-area(accounting-code, 100%)],
         cell(
           stroke: (
               top: none,
@@ -2196,7 +2196,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(receipt-code, 100%)],
+        )[#filling-area(receipt-serial, 100%)],
         cell(
           colspan: 2,
           stroke: (
@@ -2224,7 +2224,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(statement-code, 100%)],
+        )[#filling-area(statement-serial, 100%)],
         cell(
           stroke: (
               top: none,
@@ -2282,13 +2282,13 @@
             columns: (14%, 3%, 45%, 3%, 35%),
             rows: cell-height-3-quarter-x,
             ..for i in range(0, 14) {
-              if item-tax.len() > i {
+              if item-taxes.len() > i {
                 (
-                  cell(stroke: (bottom: table-border-size + secondary-color))[#item-tax.at(i).at(0)],
+                  cell(stroke: (bottom: table-border-size + secondary-color))[#item-taxes.at(i).at(0)],
                   cell[], 
-                  cell(stroke: (bottom: table-border-size + secondary-color))[#item-tax.at(i).at(1)],
+                  cell(stroke: (bottom: table-border-size + secondary-color))[#item-taxes.at(i).at(1)],
                   cell[], 
-                  cell(stroke: (bottom: table-border-size + secondary-color))[#item-tax.at(i).at(2)])
+                  cell(stroke: (bottom: table-border-size + secondary-color))[#item-taxes.at(i).at(2)])
               }
               else{
                 (
@@ -2317,13 +2317,13 @@
             columns: (14%, 3%, 45%, 3%, 35%),
             rows: cell-height-3-quarter-x,
             ..for i in range(0, 8) {
-              if global-tax.len() > i {
+              if global-taxes.len() > i {
                 (
-                  cell(stroke: (bottom: table-border-size + secondary-color))[#global-tax.at(i).at(0)],
+                  cell(stroke: (bottom: table-border-size + secondary-color))[#global-taxes.at(i).at(0)],
                   cell[], 
-                  cell(stroke: (bottom: table-border-size + secondary-color))[#global-tax.at(i).at(1)],
+                  cell(stroke: (bottom: table-border-size + secondary-color))[#global-taxes.at(i).at(1)],
                   cell[], 
-                  cell(stroke: (bottom: table-border-size + secondary-color))[#global-tax.at(i).at(2)])
+                  cell(stroke: (bottom: table-border-size + secondary-color))[#global-taxes.at(i).at(2)])
               }
               else{
                 (
@@ -2370,7 +2370,7 @@
                   right: table-border-size + primary-color,
               ),
               align: right + horizon,
-            )[#filling-area(total-global-tax, 100%)],
+            )[#filling-area(total-global-taxes, 100%)],
 
 
             cell(
@@ -2400,7 +2400,7 @@
                   right: table-border-size + primary-color,
               ),
               align: right + horizon,
-            )[#filling-area(total-items-tax, 100%)],
+            )[#filling-area(total-items-taxes, 100%)],
 
 
             cell(
@@ -2430,7 +2430,7 @@
                   right: table-border-size + primary-color,
               ),
               align: right + horizon,
-            )[#filling-area(total-assessed-amount, 100%)],
+            )[#filling-area(total-general, 100%)],
 
 
             cell(
@@ -2450,7 +2450,7 @@
                   right: none,
               ),
               align: left + horizon,
-            )[#filling-area(amount-currently-status, 100%)],
+            )[#filling-area(situation-of-payment, 100%)],
             cell(
               stroke: (
                   top: none,
@@ -2468,7 +2468,7 @@
                   right: table-border-size + primary-color,
               ),
               align: right + horizon,
-            )[#filling-area(amount-currently, 100%)]
+            )[#filling-area(amount-for-situation-of-payment, 100%)]
           )
         ],
       )
@@ -2479,12 +2479,12 @@
 
 #let sad-information-page-ui(
   customs-office-code: "", customs-office-name: "",
-  trade-flow-code: "", trade-flow-number: "",
-  declaration-year: "", declaration-type: "", declaration-number: "", declaration-date: "",
-  reference-year: "", reference-number: "",
-  assessment-year: "", assessment-code: "", assessment-number: "", assessment-code-2: "", assessment-date: "",
-  nbr-of-items: "",
-  declarant-code: "", declarant-info: "",
+  model-of-declaration: "", general-regime: "",
+  registration-year: "", registration-serial: "", registration-number: "", registration-date: "",
+  declarant-reference-year: "", declarant-reference-number: "",
+  assessment-year: "", assessment-serial: "", assessment-number: "", post-entry-number: "", assessment-date: "",
+  number-of-items: "",
+  declarant-code: "", declarant-name: "",
   comment: ""
 ) = {
   show table.cell: set text(
@@ -2506,53 +2506,53 @@
   if customs-office-name == "" {
     customs-office-name = gray-out-text("(2)")
   }
-  if trade-flow-code == "" {
-    trade-flow-code = gray-out-text("(3)")
+  if model-of-declaration == "" {
+    model-of-declaration = gray-out-text("(3)")
   }
-  if trade-flow-number == "" {
-    trade-flow-number = gray-out-text("(4)")
+  if general-regime == "" {
+    general-regime = gray-out-text("(4)")
   }
-  if declaration-year == "" {
-    declaration-year = gray-out-text("(5)")
+  if registration-year == "" {
+    registration-year = gray-out-text("(5)")
   }
-  if declaration-type == "" {
-    declaration-type = gray-out-text("(6)")
+  if registration-serial == "" {
+    registration-serial = gray-out-text("(6)")
   }
-  if declaration-number == "" {
-    declaration-number = gray-out-text("(7)")
+  if registration-number == "" {
+    registration-number = gray-out-text("(7)")
   }
-  if declaration-date == "" {
-    declaration-date = gray-out-text("(8)")
+  if registration-date == "" {
+    registration-date = gray-out-text("(8)")
   }
-  if reference-year == "" {
-    reference-year = gray-out-text("(9)")
+  if declarant-reference-year == "" {
+    declarant-reference-year = gray-out-text("(9)")
   }
-  if reference-number == "" {
-    reference-number = gray-out-text("(10)")
+  if declarant-reference-number == "" {
+    declarant-reference-number = gray-out-text("(10)")
   }
   if assessment-year == "" {
     assessment-year = gray-out-text("(11)")
   }
-  if assessment-code == "" {
-    assessment-code = gray-out-text("(12)")
+  if assessment-serial == "" {
+    assessment-serial = gray-out-text("(12)")
   }
   if assessment-number == "" {
     assessment-number = gray-out-text("(13)")
   }
-  if assessment-code-2 == "" {
-    assessment-code-2 = gray-out-text("(14)")
+  if post-entry-number == "" {
+    post-entry-number = gray-out-text("(14)")
   }
   if assessment-date == "" {
     assessment-date = gray-out-text("(15)")
   }
-  if nbr-of-items == "" {
-    nbr-of-items = gray-out-text("(16)")
+  if number-of-items == "" {
+    number-of-items = gray-out-text("(16)")
   }
   if declarant-code == "" {
     declarant-code = gray-out-text("(17)")
   }
-  if declarant-info == "" {
-    declarant-info = gray-out-text("(18)")
+  if declarant-name == "" {
+    declarant-name = gray-out-text("(18)")
   }
   if comment == "" {
     comment = gray-out-text("(19)")
@@ -2724,7 +2724,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(trade-flow-code, 100%)],
+        )[#filling-area(model-of-declaration, 100%)],
         cell(
           stroke: (
               top: none,
@@ -2733,7 +2733,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(trade-flow-number, 100%)],
+        )[#filling-area(general-regime, 100%)],
         cell(
           stroke: (
               top: none,
@@ -2742,7 +2742,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-year, 100%)],
+        )[#filling-area(registration-year, 100%)],
         cell(
           stroke: (
               top: none,
@@ -2751,7 +2751,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-type, 100%)],
+        )[#filling-area(registration-serial, 100%)],
         cell(
           stroke: (
               top: none,
@@ -2760,7 +2760,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-number, 100%)],
+        )[#filling-area(registration-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -2769,7 +2769,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-date, 100%)],
+        )[#filling-area(registration-date, 100%)],
         cell(
           stroke: (
               top: none,
@@ -2778,7 +2778,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(reference-year, 100%)],
+        )[#filling-area(declarant-reference-year, 100%)],
         cell(
           stroke: (
               top: none,
@@ -2787,7 +2787,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(reference-number, 100%)],
+        )[#filling-area(declarant-reference-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -2805,7 +2805,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(assessment-code, 100%)],
+        )[#filling-area(assessment-serial, 100%)],
         cell(
           stroke: (
               top: none,
@@ -2832,7 +2832,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(assessment-code-2, 100%)],
+        )[#filling-area(post-entry-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -2850,7 +2850,7 @@
               right: table-border-size + primary-color,
           ),
           align: left + horizon,
-        )[#filling-area(nbr-of-items, 100%)],
+        )[#filling-area(number-of-items, 100%)],
 
         // Fifth Row
         cell(
@@ -2926,7 +2926,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declarant-info, 100%)],
+        )[#filling-area(declarant-name, 100%)],
         cell(
           colspan: 8,
           stroke: (
@@ -2973,13 +2973,13 @@
 
 #let sad-attached-document-ui(
   customs-office-code: "", customs-office-name: "",
-  trade-flow-code: "", trade-flow-number: "",
-  declaration-year: "", declaration-type: "", declaration-number: "", declaration-date: "",
-  reference-year: "", reference-number: "",
-  assessment-year: "", assessment-code: "", assessment-number: "", assessment-code-2: "", assessment-date: "",
-  nbr-of-items: "",
-  declarant-code: "", declarant-info: "",
-  item: "", item-code: "", item-description: "", item-reference: "", item-date: "", item-nsw: "", item-nsw-name: "", written-off-amount: "", uom: "",
+  model-of-declaration: "", general-regime: "",
+  registration-year: "", registration-serial: "", registration-number: "", registration-date: "",
+  declarant-reference-year: "", declarant-reference-number: "",
+  assessment-year: "", assessment-serial: "", assessment-number: "", post-entry-number: "", assessment-date: "",
+  number-of-items: "",
+  declarant-code: "", declarant-name: "",
+  item-number: "", attached-document-code: "", attached-document-description: "", attached-document-reference: "", attached-document-date: "", attached-document-license-item: "", attached-document-license-item-name: "", attached-document-written-off-amount: "", attached-document-written-off-uom: "",
   attachment-list: (),
 ) = {
   show table.cell: set text(
@@ -2992,7 +2992,7 @@
   let code = "CUO00-0000-AA-00"
 
   if customs-office-code != "" {
-    code = customs-office-code + "-" + declaration-year + "-" + declaration-type + "-" + declaration-number
+    code = customs-office-code + "-" + registration-year + "-" + registration-serial + "-" + registration-number
   }
 
   if customs-office-code == "" {
@@ -3001,80 +3001,80 @@
   if customs-office-name == "" {
     customs-office-name = gray-out-text("(2)")
   }
-  if trade-flow-code == "" {
-    trade-flow-code = gray-out-text("(3)")
+  if model-of-declaration == "" {
+    model-of-declaration = gray-out-text("(3)")
   }
-  if trade-flow-number == "" {
-    trade-flow-number = gray-out-text("(4)")
+  if general-regime == "" {
+    general-regime = gray-out-text("(4)")
   }
-  if declaration-year == "" {
-    declaration-year = gray-out-text("(5)")
+  if registration-year == "" {
+    registration-year = gray-out-text("(5)")
   }
-  if declaration-type == "" {
-    declaration-type = gray-out-text("(6)")
+  if registration-serial == "" {
+    registration-serial = gray-out-text("(6)")
   }
-  if declaration-number == "" {
-    declaration-number = gray-out-text("(7)")
+  if registration-number == "" {
+    registration-number = gray-out-text("(7)")
   }
-  if declaration-date == "" {
-    declaration-date = gray-out-text("(8)")
+  if registration-date == "" {
+    registration-date = gray-out-text("(8)")
   }
-  if reference-year == "" {
-    reference-year = gray-out-text("(9)")
+  if declarant-reference-year == "" {
+    declarant-reference-year = gray-out-text("(9)")
   }
-  if reference-number == "" {
-    reference-number = gray-out-text("(10)")
+  if declarant-reference-number == "" {
+    declarant-reference-number = gray-out-text("(10)")
   }
   if assessment-year == "" {
     assessment-year = gray-out-text("(11)")
   }
-  if assessment-code == "" {
-    assessment-code = gray-out-text("(12)")
+  if assessment-serial == "" {
+    assessment-serial = gray-out-text("(12)")
   }
   if assessment-number == "" {
     assessment-number = gray-out-text("(13)")
   }
-  if assessment-code-2 == "" {
-    assessment-code-2 = gray-out-text("(14)")
+  if post-entry-number == "" {
+    post-entry-number = gray-out-text("(14)")
   }
   if assessment-date == "" {
     assessment-date = gray-out-text("(15)")
   }
-  if nbr-of-items == "" {
-    nbr-of-items = gray-out-text("(16)")
+  if number-of-items == "" {
+    number-of-items = gray-out-text("(16)")
   }
   if declarant-code == "" {
     declarant-code = gray-out-text("(17)")
   }
-  if declarant-info == "" {
-    declarant-info = gray-out-text("(18)")
+  if declarant-name == "" {
+    declarant-name = gray-out-text("(18)")
   }
-  if item == "" {
-    item = gray-out-text("(19)")
+  if item-number == "" {
+    item-number = gray-out-text("(19)")
   }
-  if item-code == "" {
-    item-code = gray-out-text("(20)")
+  if attached-document-code == "" {
+    attached-document-code = gray-out-text("(20)")
   }
-  if item-description == "" {
-    item-description = gray-out-text("(21)")
+  if attached-document-description == "" {
+    attached-document-description = gray-out-text("(21)")
   }
-  if item-reference == "" {
-    item-reference = gray-out-text("(22)")
+  if attached-document-reference == "" {
+    attached-document-reference = gray-out-text("(22)")
   }
-  if item-date == "" {
-    item-date = gray-out-text("(23)")
+  if attached-document-date == "" {
+    attached-document-date = gray-out-text("(23)")
   }
-  if item-nsw == "" {
-    item-nsw = gray-out-text("(24)")
+  if attached-document-license-item == "" {
+    attached-document-license-item = gray-out-text("(24)")
   }
-  if item-nsw-name == "" {
-    item-nsw-name = gray-out-text("(25)")
+  if attached-document-license-item-name == "" {
+    attached-document-license-item-name = gray-out-text("(25)")
   }
-  if written-off-amount == "" {
-    written-off-amount = gray-out-text("(26)")
+  if attached-document-written-off-amount == "" {
+    attached-document-written-off-amount = gray-out-text("(26)")
   }
-  if uom == "" {
-    uom = gray-out-text("(27)")
+  if attached-document-written-off-uom == "" {
+    attached-document-written-off-uom = gray-out-text("(27)")
   }
   if attachment-list.len() == 0 {
     attachment-list = (
@@ -3098,7 +3098,7 @@
     cell(
       fill: primary-color,
       align: left + horizon,
-    )[#text(fill: white-color)[SAD - Assessment Notice]],
+    )[#text(fill: white-color)[SAD - Attached Document Page]],
     cell(
       align: center + horizon,
     )[
@@ -3248,7 +3248,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(trade-flow-code, 100%)],
+        )[#filling-area(model-of-declaration, 100%)],
         cell(
           stroke: (
               top: none,
@@ -3257,7 +3257,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(trade-flow-number, 100%)],
+        )[#filling-area(general-regime, 100%)],
         cell(
           stroke: (
               top: none,
@@ -3266,7 +3266,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-year, 100%)],
+        )[#filling-area(registration-year, 100%)],
         cell(
           stroke: (
               top: none,
@@ -3275,7 +3275,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-type, 100%)],
+        )[#filling-area(registration-serial, 100%)],
         cell(
           stroke: (
               top: none,
@@ -3284,7 +3284,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-number, 100%)],
+        )[#filling-area(registration-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -3293,7 +3293,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-date, 100%)],
+        )[#filling-area(registration-date, 100%)],
         cell(
           stroke: (
               top: none,
@@ -3302,7 +3302,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(reference-year, 100%)],
+        )[#filling-area(declarant-reference-year, 100%)],
         cell(
           stroke: (
               top: none,
@@ -3311,7 +3311,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(reference-number, 100%)],
+        )[#filling-area(declarant-reference-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -3329,7 +3329,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(assessment-code, 100%)],
+        )[#filling-area(assessment-serial, 100%)],
         cell(
           stroke: (
               top: none,
@@ -3356,7 +3356,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(assessment-code-2, 100%)],
+        )[#filling-area(post-entry-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -3374,7 +3374,7 @@
               right: table-border-size + primary-color,
           ),
           align: left + horizon,
-        )[#filling-area(nbr-of-items, 100%)],
+        )[#filling-area(number-of-items, 100%)],
 
         // Fifth Row
         cell(
@@ -3450,7 +3450,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declarant-info, 100%)],
+        )[#filling-area(declarant-name, 100%)],
         cell(
           colspan: 8,
           stroke: (
@@ -3546,7 +3546,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(item, 100%)],
+        )[#filling-area(item-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -3555,7 +3555,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(item-code, 100%)],
+        )[#filling-area(attached-document-code, 100%)],
         cell(
           stroke: (
               top: none,
@@ -3564,7 +3564,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(item-description, 100%)],
+        )[#filling-area(attached-document-description, 100%)],
         cell(
           colspan: 3,
           stroke: (
@@ -3574,7 +3574,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(item-reference, 100%)],
+        )[#filling-area(attached-document-reference, 100%)],
         cell(
           colspan: 2,
           stroke: (
@@ -3584,7 +3584,7 @@
               right: table-border-size + primary-color,
           ),
           align: left + horizon,
-        )[#filling-area(item-date, 100%)],
+        )[#filling-area(attached-document-date, 100%)],
 
         // Third Row
         cell(
@@ -3637,7 +3637,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(item-nsw, 100%)],
+        )[#filling-area(attached-document-license-item, 100%)],
         cell(
           stroke: (
               top: none,
@@ -3646,7 +3646,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(item-nsw-name, 100%)],
+        )[#filling-area(attached-document-license-item-name, 100%)],
         cell(
           colspan: 2,
           stroke: (
@@ -3656,7 +3656,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(written-off-amount, 100%)],
+        )[#filling-area(attached-document-written-off-amount, 100%)],
         cell(
           stroke: (
               top: none,
@@ -3665,7 +3665,7 @@
               right: table-border-size + primary-color,
           ),
           align: left + horizon,
-        )[#filling-area(uom, 100%)],
+        )[#filling-area(attached-document-written-off-uom, 100%)],
         
         // Fifth Row
         cell(
@@ -3732,12 +3732,12 @@
 
 #let sad-scanned-document-ui(
   customs-office-code: "", customs-office-name: "",
-  trade-flow-code: "", trade-flow-number: "",
-  declaration-year: "", declaration-type: "", declaration-number: "", declaration-date: "",
-  reference-year: "", reference-number: "",
-  assessment-year: "", assessment-code: "", assessment-number: "", assessment-code-2: "", assessment-date: "",
-  nbr-of-items: "",
-  declarant-info: "",
+  model-of-declaration: "", general-regime: "",
+  registration-year: "", registration-serial: "", registration-number: "", registration-date: "",
+  declarant-reference-year: "", declarant-reference-number: "",
+  assessment-year: "", assessment-serial: "", assessment-number: "", post-entry-number: "", assessment-date: "",
+  number-of-items: "",
+  declarant-name: "",
   declarant-code: "", company-code: "",
   attachment-list: (),
 ) = {
@@ -3751,7 +3751,7 @@
   let code = "CUO00-0000-AA-00"
 
   if customs-office-code != "" {
-    code = customs-office-code + "-" + declaration-year + "-" + declaration-type + "-" + declaration-number
+    code = customs-office-code + "-" + registration-year + "-" + model-of-declaration + "-" + registration-number
   }
 
   if customs-office-code == "" {
@@ -3760,50 +3760,50 @@
   if customs-office-name == "" {
     customs-office-name = gray-out-text("(2)")
   }
-  if trade-flow-code == "" {
-    trade-flow-code = gray-out-text("(3)")
+  if model-of-declaration == "" {
+    model-of-declaration = gray-out-text("(3)")
   }
-  if trade-flow-number == "" {
-    trade-flow-number = gray-out-text("(4)")
+  if general-regime == "" {
+    general-regime = gray-out-text("(4)")
   }
-  if declaration-year == "" {
-    declaration-year = gray-out-text("(5)")
+  if registration-year == "" {
+    registration-year = gray-out-text("(5)")
   }
-  if declaration-type == "" {
-    declaration-type = gray-out-text("(6)")
+  if registration-serial == "" {
+    registration-serial = gray-out-text("(6)")
   }
-  if declaration-number == "" {
-    declaration-number = gray-out-text("(7)")
+  if registration-number == "" {
+    registration-number = gray-out-text("(7)")
   }
-  if declaration-date == "" {
-    declaration-date = gray-out-text("(8)")
+  if registration-date == "" {
+    registration-date = gray-out-text("(8)")
   }
-  if reference-year == "" {
-    reference-year = gray-out-text("(9)")
+  if declarant-reference-year == "" {
+    declarant-reference-year = gray-out-text("(9)")
   }
-  if reference-number == "" {
-    reference-number = gray-out-text("(10)")
+  if declarant-reference-number == "" {
+    declarant-reference-number = gray-out-text("(10)")
   }
   if assessment-year == "" {
     assessment-year = gray-out-text("(11)")
   }
-  if assessment-code == "" {
-    assessment-code = gray-out-text("(12)")
+  if assessment-serial == "" {
+    assessment-serial = gray-out-text("(12)")
   }
   if assessment-number == "" {
     assessment-number = gray-out-text("(13)")
   }
-  if assessment-code-2 == "" {
-    assessment-code-2 = gray-out-text("(14)")
+  if post-entry-number == "" {
+    post-entry-number = gray-out-text("(14)")
   }
   if assessment-date == "" {
     assessment-date = gray-out-text("(15)")
   }
-  if nbr-of-items == "" {
-    nbr-of-items = gray-out-text("(16)")
+  if number-of-items == "" {
+    number-of-items = gray-out-text("(16)")
   }
-  if declarant-info == "" {
-    declarant-info = gray-out-text("(17)")
+  if declarant-name == "" {
+    declarant-name = gray-out-text("(17)")
   }
   if declarant-code == "" {
     declarant-code = gray-out-text("(18)")
@@ -3833,7 +3833,7 @@
     cell(
       fill: primary-color,
       align: left + horizon,
-    )[#text(fill: white-color)[SAD - Assessment Notice]],
+    )[#text(fill: white-color)[SAD - Scanned Document]],
     cell(
       align: center + horizon,
     )[
@@ -3983,7 +3983,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(trade-flow-code, 100%)],
+        )[#filling-area(model-of-declaration, 100%)],
         cell(
           stroke: (
               top: none,
@@ -3992,7 +3992,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(trade-flow-number, 100%)],
+        )[#filling-area(general-regime, 100%)],
         cell(
           stroke: (
               top: none,
@@ -4001,7 +4001,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-year, 100%)],
+        )[#filling-area(registration-year, 100%)],
         cell(
           stroke: (
               top: none,
@@ -4010,7 +4010,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-type, 100%)],
+        )[#filling-area(registration-serial, 100%)],
         cell(
           stroke: (
               top: none,
@@ -4019,7 +4019,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-number, 100%)],
+        )[#filling-area(registration-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -4028,7 +4028,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-date, 100%)],
+        )[#filling-area(registration-date, 100%)],
         cell(
           stroke: (
               top: none,
@@ -4037,7 +4037,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(reference-year, 100%)],
+        )[#filling-area(declarant-reference-year, 100%)],
         cell(
           stroke: (
               top: none,
@@ -4046,7 +4046,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(reference-number, 100%)],
+        )[#filling-area(declarant-reference-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -4064,7 +4064,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(assessment-code, 100%)],
+        )[#filling-area(assessment-serial, 100%)],
         cell(
           stroke: (
               top: none,
@@ -4091,7 +4091,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(assessment-code-2, 100%)],
+        )[#filling-area(post-entry-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -4109,7 +4109,7 @@
               right: table-border-size + primary-color,
           ),
           align: left + horizon,
-        )[#filling-area(nbr-of-items, 100%)],
+        )[#filling-area(number-of-items, 100%)],
 
         // Fifth Row
         cell(
@@ -4143,7 +4143,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declarant-info, 100%)],
+        )[#filling-area(declarant-name, 100%)],
         cell(
           colspan: 8,
           stroke: (
@@ -4340,7 +4340,7 @@
 
 
 #let sad-asw-scanned-document-general-segment-ui(
- doc-ref-date: "", doc-reference: "",
+ document-reference-date: "", document-reference: "",
   attachment-list: (),
 ) = {
   show table.cell: set text(
@@ -4350,11 +4350,11 @@
     fill: sad-table-font-color,
   )
 
-  if doc-ref-date == "" {
-    doc-ref-date = gray-out-text("(1)")
+  if document-reference-date == "" {
+    document-reference-date = gray-out-text("(1)")
   }
-  if doc-reference == "" {
-    doc-reference = gray-out-text("(2)")
+  if document-reference == "" {
+    document-reference = gray-out-text("(2)")
   }
   if attachment-list.len() == 0 {
     attachment-list = (
@@ -4437,7 +4437,7 @@
           right: none,
       ),
       align: center + horizon,
-    )[#filling-area(doc-ref-date, 100%)],
+    )[#filling-area(document-reference-date, 100%)],
     cell(
       stroke: (
           top: none,
@@ -4455,7 +4455,7 @@
           right: none,
       ),
       align: left + horizon,
-    )[#filling-area(doc-reference, 100%)],
+    )[#filling-area(document-reference, 100%)],
     cell(
       stroke: (
           top: none,
@@ -4532,7 +4532,7 @@
 
 
 #let sad-asw-scanned-document-item-ui(
- itm: "", doc-ref-date: "", doc-reference: "",
+ item-number: "", document-reference-date: "", document-reference: "",
  attachment-list: (),
 ) = {
   show table.cell: set text(
@@ -4542,14 +4542,14 @@
     fill: sad-table-font-color,
   )
 
-  if itm == "" {
-    itm = gray-out-text("(1)")
+  if item-number == "" {
+    item-number = gray-out-text("(1)")
   }
-  if doc-ref-date == "" {
-    doc-ref-date = gray-out-text("(2)")
+  if document-reference-date == "" {
+    document-reference-date = gray-out-text("(2)")
   }
-  if doc-reference == "" {
-    doc-reference = gray-out-text("(3)")
+  if document-reference == "" {
+    document-reference = gray-out-text("(3)")
   }
   if attachment-list.len() == 0 {
     attachment-list = (
@@ -4632,7 +4632,7 @@
           right: none,
       ),
       align: center + horizon,
-    )[#filling-area(itm, 100%)],
+    )[#filling-area(item-number, 100%)],
     cell(
       stroke: (
           top: none,
@@ -4641,7 +4641,7 @@
           right: none,
       ),
       align: left + horizon,
-    )[#filling-area(doc-ref-date, 100%)],
+    )[#filling-area(document-reference-date, 100%)],
     cell(
       stroke: (
           top: none,
@@ -4650,7 +4650,7 @@
           right: none,
       ),
       align: left + horizon,
-    )[#filling-area(doc-reference, 100%)],
+    )[#filling-area(document-reference, 100%)],
     cell(
       stroke: (
           top: none,
@@ -4731,13 +4731,13 @@
 
 #let sad-containers-ui(
   customs-office-code: "", customs-office-name: "",
-  trade-flow-code: "", trade-flow-number: "",
-  declaration-year: "", declaration-type: "", declaration-number: "", declaration-date: "",
-  reference-year: "", reference-number: "",
-  assessment-year: "", assessment-code: "", assessment-number: "", assessment-code-2: "", assessment-date: "",
-  nbr-of-items: "",
-  declarant-code: "", declarant-info: "",
-  item: "", container-no: "", nbr-of-pck: "", package-type: "", container-type: "", ef: "", goods: "", empty-weight: "", goods-weight: "",
+  model-of-declaration: "", general-regime: "",
+  registration-year: "", registration-serial: "", registration-number: "", registration-date: "",
+  declarant-reference-year: "", declarant-reference-number: "",
+  assessment-year: "", assessment-serial: "", assessment-number: "", post-entry-number: "", assessment-date: "",
+  number-of-items: "",
+  declarant-code: "", declarant-name: "",
+  item-number: "", container-no: "", numbers-of-packages: "", package-type: "", container-type: "", empty-full-indicator: "", goods: "", empty-weight: "", gross-weight: "",
   container-list: (),
 ) = {
   show table.cell: set text(
@@ -4750,7 +4750,7 @@
   let code = "CUO00-0000-AA-00"
 
   if customs-office-code != "" {
-    code = customs-office-code + "-" + declaration-year + "-" + declaration-type + "-" + declaration-number
+    code = customs-office-code + "-" + registration-year + "-" + registration-serial + "-" + registration-number
   }
 
   if customs-office-code == "" {
@@ -4759,62 +4759,62 @@
   if customs-office-name == "" {
     customs-office-name = gray-out-text("(2)")
   }
-  if trade-flow-code == "" {
-    trade-flow-code = gray-out-text("(3)")
+  if model-of-declaration == "" {
+    model-of-declaration = gray-out-text("(3)")
   }
-  if trade-flow-number == "" {
-    trade-flow-number = gray-out-text("(4)")
+  if general-regime == "" {
+    general-regime = gray-out-text("(4)")
   }
-  if declaration-year == "" {
-    declaration-year = gray-out-text("(5)")
+  if registration-year == "" {
+    registration-year = gray-out-text("(5)")
   }
-  if declaration-type == "" {
-    declaration-type = gray-out-text("(6)")
+  if registration-serial == "" {
+    registration-serial = gray-out-text("(6)")
   }
-  if declaration-number == "" {
-    declaration-number = gray-out-text("(7)")
+  if registration-number == "" {
+    registration-number = gray-out-text("(7)")
   }
-  if declaration-date == "" {
-    declaration-date = gray-out-text("(8)")
+  if registration-date == "" {
+    registration-date = gray-out-text("(8)")
   }
-  if reference-year == "" {
-    reference-year = gray-out-text("(9)")
+  if declarant-reference-year == "" {
+    declarant-reference-year = gray-out-text("(9)")
   }
-  if reference-number == "" {
-    reference-number = gray-out-text("(10)")
+  if declarant-reference-number == "" {
+    declarant-reference-number = gray-out-text("(10)")
   }
   if assessment-year == "" {
     assessment-year = gray-out-text("(11)")
   }
-  if assessment-code == "" {
-    assessment-code = gray-out-text("(12)")
+  if assessment-serial == "" {
+    assessment-serial = gray-out-text("(12)")
   }
   if assessment-number == "" {
     assessment-number = gray-out-text("(13)")
   }
-  if assessment-code-2 == "" {
-    assessment-code-2 = gray-out-text("(14)")
+  if post-entry-number == "" {
+    post-entry-number = gray-out-text("(14)")
   }
   if assessment-date == "" {
     assessment-date = gray-out-text("(15)")
   }
-  if nbr-of-items == "" {
-    nbr-of-items = gray-out-text("(16)")
+  if number-of-items == "" {
+    number-of-items = gray-out-text("(16)")
   }
   if declarant-code == "" {
     declarant-code = gray-out-text("(17)")
   }
-  if declarant-info == "" {
-    declarant-info = gray-out-text("(18)")
+  if declarant-name == "" {
+    declarant-name = gray-out-text("(18)")
   }
-  if item == "" {
-    item = gray-out-text("(19)")
+  if item-number == "" {
+    item-number = gray-out-text("(19)")
   }
   if container-no == "" {
     container-no = gray-out-text("(20)")
   }
-  if nbr-of-pck == "" {
-    nbr-of-pck = gray-out-text("(21)")
+  if numbers-of-packages == "" {
+    numbers-of-packages = gray-out-text("(21)")
   }
   if package-type == "" {
     package-type = gray-out-text("(22)")
@@ -4822,8 +4822,8 @@
   if container-type == "" {
     container-type = gray-out-text("(23)")
   }
-  if ef == "" {
-    ef = gray-out-text("(24)")
+  if empty-full-indicator == "" {
+    empty-full-indicator = gray-out-text("(24)")
   }
   if goods == "" {
     goods = gray-out-text("(25)")
@@ -4831,8 +4831,8 @@
   if empty-weight == "" {
     empty-weight = gray-out-text("(26)")
   }
-  if goods-weight == "" {
-    goods-weight = gray-out-text("(27)")
+  if gross-weight == "" {
+    gross-weight = gray-out-text("(27)")
   }
   if container-list.len() == 0 {
     container-list = (
@@ -5006,7 +5006,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(trade-flow-code, 100%)],
+        )[#filling-area(model-of-declaration, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5015,7 +5015,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(trade-flow-number, 100%)],
+        )[#filling-area(general-regime, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5024,7 +5024,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-year, 100%)],
+        )[#filling-area(registration-year, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5033,7 +5033,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-type, 100%)],
+        )[#filling-area(registration-serial, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5042,7 +5042,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-number, 100%)],
+        )[#filling-area(registration-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5051,7 +5051,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-date, 100%)],
+        )[#filling-area(registration-date, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5060,7 +5060,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(reference-year, 100%)],
+        )[#filling-area(declarant-reference-year, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5069,7 +5069,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(reference-number, 100%)],
+        )[#filling-area(declarant-reference-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5087,7 +5087,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(assessment-code, 100%)],
+        )[#filling-area(assessment-serial, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5114,7 +5114,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(assessment-code-2, 100%)],
+        )[#filling-area(post-entry-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5132,7 +5132,7 @@
               right: table-border-size + primary-color,
           ),
           align: left + horizon,
-        )[#filling-area(nbr-of-items, 100%)],
+        )[#filling-area(number-of-items, 100%)],
 
         // Fifth Row
         cell(
@@ -5208,7 +5208,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declarant-info, 100%)],
+        )[#filling-area(declarant-name, 100%)],
         cell(
           colspan: 8,
           stroke: (
@@ -5338,7 +5338,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(item, 100%)],
+        )[#filling-area(item-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5356,7 +5356,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(nbr-of-pck, 100%)],
+        )[#filling-area(numbers-of-packages, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5383,7 +5383,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(ef, 100%)],
+        )[#filling-area(empty-full-indicator, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5410,7 +5410,7 @@
               right: table-border-size + primary-color,
           ),
           align: left + horizon,
-        )[#filling-area(goods-weight, 100%)],
+        )[#filling-area(gross-weight, 100%)],
 
         // Third Row
         cell(
@@ -5477,12 +5477,12 @@
 
 #let sad-write-off-ui(
   customs-office-code: "", customs-office-name: "",
-  trade-flow-code: "", trade-flow-number: "",
-  declaration-year: "", declaration-type: "", declaration-number: "", declaration-date: "",
-  reference-year: "", reference-number: "",
-  assessment-year: "", assessment-code: "", assessment-number: "", assessment-code-2: "", assessment-date: "",
-  nbr-of-items: "",
-  declarant-code: "", declarant-info: "",
+  model-of-declaration: "", general-regime: "",
+  registration-year: "", registration-serial: "", registration-number: "", registration-date: "",
+  declarant-reference-year: "", declarant-reference-number: "",
+  assessment-year: "", assessment-serial: "", assessment-number: "", post-entry-number: "", assessment-date: "",
+  number-of-items: "",
+  declarant-code: "", declarant-name: "",
   write-off-list: (),
 ) = {
   show table.cell: set text(
@@ -5495,7 +5495,7 @@
   let code = "CUO00-0000-AA-00"
 
   if customs-office-code != "" {
-    code = customs-office-code + "-" + declaration-year + "-" + declaration-type + "-" + declaration-number
+    code = customs-office-code + "-" + registration-year + "-" + registration-serial + "-" + registration-number
   }
 
   if customs-office-code == "" {
@@ -5504,53 +5504,53 @@
   if customs-office-name == "" {
     customs-office-name = gray-out-text("(2)")
   }
-  if trade-flow-code == "" {
-    trade-flow-code = gray-out-text("(3)")
+  if model-of-declaration == "" {
+    model-of-declaration = gray-out-text("(3)")
   }
-  if trade-flow-number == "" {
-    trade-flow-number = gray-out-text("(4)")
+  if general-regime == "" {
+    general-regime = gray-out-text("(4)")
   }
-  if declaration-year == "" {
-    declaration-year = gray-out-text("(5)")
+  if registration-year == "" {
+    registration-year = gray-out-text("(5)")
   }
-  if declaration-type == "" {
-    declaration-type = gray-out-text("(6)")
+  if registration-serial == "" {
+    registration-serial = gray-out-text("(6)")
   }
-  if declaration-number == "" {
-    declaration-number = gray-out-text("(7)")
+  if registration-number == "" {
+    registration-number = gray-out-text("(7)")
   }
-  if declaration-date == "" {
-    declaration-date = gray-out-text("(8)")
+  if registration-date == "" {
+    registration-date = gray-out-text("(8)")
   }
-  if reference-year == "" {
-    reference-year = gray-out-text("(9)")
+  if declarant-reference-year == "" {
+    declarant-reference-year = gray-out-text("(9)")
   }
-  if reference-number == "" {
-    reference-number = gray-out-text("(10)")
+  if declarant-reference-number == "" {
+    declarant-reference-number = gray-out-text("(10)")
   }
   if assessment-year == "" {
     assessment-year = gray-out-text("(11)")
   }
-  if assessment-code == "" {
-    assessment-code = gray-out-text("(12)")
+  if assessment-serial == "" {
+    assessment-serial = gray-out-text("(12)")
   }
   if assessment-number == "" {
     assessment-number = gray-out-text("(13)")
   }
-  if assessment-code-2 == "" {
-    assessment-code-2 = gray-out-text("(14)")
+  if post-entry-number == "" {
+    post-entry-number = gray-out-text("(14)")
   }
   if assessment-date == "" {
     assessment-date = gray-out-text("(15)")
   }
-  if nbr-of-items == "" {
-    nbr-of-items = gray-out-text("(16)")
+  if number-of-items == "" {
+    number-of-items = gray-out-text("(16)")
   }
   if declarant-code == "" {
     declarant-code = gray-out-text("(17)")
   }
-  if declarant-info == "" {
-    declarant-info = gray-out-text("(18)")
+  if declarant-name == "" {
+    declarant-name = gray-out-text("(18)")
   }
   if write-off-list.len() == 0 {
     write-off-list = (
@@ -5724,7 +5724,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(trade-flow-code, 100%)],
+        )[#filling-area(model-of-declaration, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5733,7 +5733,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(trade-flow-number, 100%)],
+        )[#filling-area(general-regime, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5742,7 +5742,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-year, 100%)],
+        )[#filling-area(registration-year, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5751,7 +5751,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-type, 100%)],
+        )[#filling-area(registration-serial, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5760,7 +5760,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-number, 100%)],
+        )[#filling-area(registration-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5769,7 +5769,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-date, 100%)],
+        )[#filling-area(registration-date, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5778,7 +5778,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(reference-year, 100%)],
+        )[#filling-area(declarant-reference-year, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5787,7 +5787,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(reference-number, 100%)],
+        )[#filling-area(declarant-reference-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5805,7 +5805,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(assessment-code, 100%)],
+        )[#filling-area(assessment-serial, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5832,7 +5832,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(assessment-code-2, 100%)],
+        )[#filling-area(post-entry-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -5850,7 +5850,7 @@
               right: table-border-size + primary-color,
           ),
           align: left + horizon,
-        )[#filling-area(nbr-of-items, 100%)],
+        )[#filling-area(number-of-items, 100%)],
 
         // Fifth Row
         cell(
@@ -5926,7 +5926,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declarant-info, 100%)],
+        )[#filling-area(declarant-name, 100%)],
         cell(
           colspan: 8,
           stroke: (
@@ -5999,12 +5999,12 @@
 
 #let sad-upload-file-ui(
   customs-office-code: "", customs-office-name: "",
-  trade-flow-code: "", trade-flow-number: "",
-  declaration-year: "", declaration-type: "", declaration-number: "", declaration-date: "",
-  reference-year: "", reference-number: "",
-  assessment-year: "", assessment-code: "", assessment-number: "", assessment-code-2: "", assessment-date: "",
-  nbr-of-items: "",
-  declarant-code: "", declarant-info: "",
+  model-of-declaration: "", general-regime: "",
+  registration-year: "", registration-serial: "", registration-number: "", registration-date: "",
+  declarant-reference-year: "", declarant-reference-number: "",
+  assessment-year: "", assessment-serial: "", assessment-number: "", post-entry-number: "", assessment-date: "",
+  number-of-items: "",
+  declarant-name: "",
 ) = {
   show table.cell: set text(
     font: sad-table-font,
@@ -6016,7 +6016,7 @@
   let code = "CUO00-0000-AA-00"
 
   if customs-office-code != "" {
-    code = customs-office-code + "-" + declaration-year + "-" + declaration-type + "-" + declaration-number
+    code = customs-office-code + "-" + registration-year + "-" + registration-serial + "-" + registration-number
   }
 
   if customs-office-code == "" {
@@ -6025,53 +6025,50 @@
   if customs-office-name == "" {
     customs-office-name = gray-out-text("(2)")
   }
-  if trade-flow-code == "" {
-    trade-flow-code = gray-out-text("(3)")
+  if model-of-declaration == "" {
+    model-of-declaration = gray-out-text("(3)")
   }
-  if trade-flow-number == "" {
-    trade-flow-number = gray-out-text("(4)")
+  if general-regime == "" {
+    general-regime = gray-out-text("(4)")
   }
-  if declaration-year == "" {
-    declaration-year = gray-out-text("(5)")
+  if registration-year == "" {
+    registration-year = gray-out-text("(5)")
   }
-  if declaration-type == "" {
-    declaration-type = gray-out-text("(6)")
+  if registration-serial == "" {
+    registration-serial = gray-out-text("(6)")
   }
-  if declaration-number == "" {
-    declaration-number = gray-out-text("(7)")
+  if registration-number == "" {
+    registration-number = gray-out-text("(7)")
   }
-  if declaration-date == "" {
-    declaration-date = gray-out-text("(8)")
+  if registration-date == "" {
+    registration-date = gray-out-text("(8)")
   }
-  if reference-year == "" {
-    reference-year = gray-out-text("(9)")
+  if declarant-reference-year == "" {
+    declarant-reference-year = gray-out-text("(9)")
   }
-  if reference-number == "" {
-    reference-number = gray-out-text("(10)")
+  if declarant-reference-number == "" {
+    declarant-reference-number = gray-out-text("(10)")
   }
   if assessment-year == "" {
     assessment-year = gray-out-text("(11)")
   }
-  if assessment-code == "" {
-    assessment-code = gray-out-text("(12)")
+  if assessment-serial == "" {
+    assessment-serial = gray-out-text("(12)")
   }
   if assessment-number == "" {
     assessment-number = gray-out-text("(13)")
   }
-  if assessment-code-2 == "" {
-    assessment-code-2 = gray-out-text("(14)")
+  if post-entry-number == "" {
+    post-entry-number = gray-out-text("(14)")
   }
   if assessment-date == "" {
     assessment-date = gray-out-text("(15)")
   }
-  if nbr-of-items == "" {
-    nbr-of-items = gray-out-text("(16)")
+  if number-of-items == "" {
+    number-of-items = gray-out-text("(16)")
   }
-  if declarant-code == "" {
-    declarant-code = gray-out-text("(17)")
-  }
-  if declarant-info == "" {
-    declarant-info = gray-out-text("(18)")
+  if declarant-name == "" {
+    declarant-name = gray-out-text("(17)")
   }
 
 
@@ -6240,7 +6237,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(trade-flow-code, 100%)],
+        )[#filling-area(model-of-declaration, 100%)],
         cell(
           stroke: (
               top: none,
@@ -6249,7 +6246,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(trade-flow-number, 100%)],
+        )[#filling-area(general-regime, 100%)],
         cell(
           stroke: (
               top: none,
@@ -6258,7 +6255,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-year, 100%)],
+        )[#filling-area(registration-year, 100%)],
         cell(
           stroke: (
               top: none,
@@ -6267,7 +6264,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-type, 100%)],
+        )[#filling-area(registration-serial, 100%)],
         cell(
           stroke: (
               top: none,
@@ -6276,7 +6273,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-number, 100%)],
+        )[#filling-area(registration-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -6285,7 +6282,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-date, 100%)],
+        )[#filling-area(registration-date, 100%)],
         cell(
           stroke: (
               top: none,
@@ -6294,7 +6291,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(reference-year, 100%)],
+        )[#filling-area(declarant-reference-year, 100%)],
         cell(
           stroke: (
               top: none,
@@ -6303,7 +6300,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(reference-number, 100%)],
+        )[#filling-area(declarant-reference-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -6321,7 +6318,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(assessment-code, 100%)],
+        )[#filling-area(assessment-serial, 100%)],
         cell(
           stroke: (
               top: none,
@@ -6348,7 +6345,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(assessment-code-2, 100%)],
+        )[#filling-area(post-entry-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -6366,7 +6363,7 @@
               right: table-border-size + primary-color,
           ),
           align: left + horizon,
-        )[#filling-area(nbr-of-items, 100%)],
+        )[#filling-area(number-of-items, 100%)],
 
         // Fifth Row
         cell(
@@ -6400,7 +6397,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declarant-code, 100%)],
+        )[#filling-area(declarant-name, 100%)],
         cell(
           colspan: 3,
           stroke: (
@@ -6447,7 +6444,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declarant-info, 100%)],
+        )[#filling-area(declarant-name, 100%)],
         cell(
           colspan: 3,
           stroke: (
@@ -6467,13 +6464,13 @@
 
 #let sad-selectivity-control-ui(
   customs-office-code: "", customs-office-name: "",
-  trade-flow-code: "", trade-flow-number: "",
-  declaration-year: "", declaration-type: "", declaration-number: "", declaration-date: "",
-  reference-year: "", reference-number: "",
-  assessment-year: "", assessment-code: "", assessment-number: "", assessment-code-2: "", assessment-date: "",
-  nbr-of-items: "",
-  reason-of-re-routing: "",
-  declarant-code: "", declarant-info: "",
+  model-of-declaration: "", general-regime: "",
+  registration-year: "", registration-serial: "", registration-number: "", registration-date: "",
+  declarant-reference-year: "", declarant-reference-number: "",
+  assessment-year: "", assessment-serial: "", assessment-number: "", post-entry-number: "", assessment-date: "",
+  number-of-items: "",
+  re-routing-reason: "",
+  declarant-code: "", declarant-name: "",
   selected-color: "",
   control-list: (),
 ) = {
@@ -6487,7 +6484,7 @@
   let code = "CUO00-0000-AA-00"
 
   if customs-office-code != "" {
-    code = customs-office-code + "-" + declaration-year + "-" + declaration-type + "-" + declaration-number
+    code = customs-office-code + "-" + registration-year + "-" + registration-serial + "-" + registration-number
   }
 
   if customs-office-code == "" {
@@ -6496,56 +6493,56 @@
   if customs-office-name == "" {
     customs-office-name = gray-out-text("(2)")
   }
-  if trade-flow-code == "" {
-    trade-flow-code = gray-out-text("(3)")
+  if model-of-declaration == "" {
+    model-of-declaration = gray-out-text("(3)")
   }
-  if trade-flow-number == "" {
-    trade-flow-number = gray-out-text("(4)")
+  if general-regime == "" {
+    general-regime = gray-out-text("(4)")
   }
-  if declaration-year == "" {
-    declaration-year = gray-out-text("(5)")
+  if registration-year == "" {
+    registration-year = gray-out-text("(5)")
   }
-  if declaration-type == "" {
-    declaration-type = gray-out-text("(6)")
+  if registration-serial == "" {
+    registration-serial = gray-out-text("(6)")
   }
-  if declaration-number == "" {
-    declaration-number = gray-out-text("(7)")
+  if registration-number == "" {
+    registration-number = gray-out-text("(7)")
   }
-  if declaration-date == "" {
-    declaration-date = gray-out-text("(8)")
+  if registration-date == "" {
+    registration-date = gray-out-text("(8)")
   }
-  if reference-year == "" {
-    reference-year = gray-out-text("(9)")
+  if declarant-reference-year == "" {
+    declarant-reference-year = gray-out-text("(9)")
   }
-  if reference-number == "" {
-    reference-number = gray-out-text("(10)")
+  if declarant-reference-number == "" {
+    declarant-reference-number = gray-out-text("(10)")
   }
   if assessment-year == "" {
     assessment-year = gray-out-text("(11)")
   }
-  if assessment-code == "" {
-    assessment-code = gray-out-text("(12)")
+  if assessment-serial == "" {
+    assessment-serial = gray-out-text("(12)")
   }
   if assessment-number == "" {
     assessment-number = gray-out-text("(13)")
   }
-  if assessment-code-2 == "" {
-    assessment-code-2 = gray-out-text("(14)")
+  if post-entry-number == "" {
+    post-entry-number = gray-out-text("(14)")
   }
   if assessment-date == "" {
     assessment-date = gray-out-text("(15)")
   }
-  if nbr-of-items == "" {
-    nbr-of-items = gray-out-text("(16)")
+  if number-of-items == "" {
+    number-of-items = gray-out-text("(16)")
   }
-  if reason-of-re-routing == "" {
-    reason-of-re-routing = gray-out-text("(17)")
+  if re-routing-reason == "" {
+    re-routing-reason = gray-out-text("(17)")
   }
   if declarant-code == "" {
     declarant-code = gray-out-text("(18)")
   }
-  if declarant-info == "" {
-    declarant-info = gray-out-text("(19)")
+  if declarant-name == "" {
+    declarant-name = gray-out-text("(19)")
   }
   if selected-color == "" {
     selected-color = gray-out-text("(20)")
@@ -6669,7 +6666,7 @@
               right: table-border-size + primary-color,
           ),
           align: left + horizon,
-        )[#filling-area(reason-of-re-routing, 100%)],
+        )[#filling-area(re-routing-reason, 100%)],
 
         // Third Row
         cell(
@@ -6731,7 +6728,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(trade-flow-code, 100%)],
+        )[#filling-area(model-of-declaration, 100%)],
         cell(
           stroke: (
               top: none,
@@ -6740,7 +6737,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(trade-flow-number, 100%)],
+        )[#filling-area(general-regime, 100%)],
         cell(
           stroke: (
               top: none,
@@ -6749,7 +6746,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-year, 100%)],
+        )[#filling-area(registration-year, 100%)],
         cell(
           stroke: (
               top: none,
@@ -6758,7 +6755,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-type, 100%)],
+        )[#filling-area(registration-serial, 100%)],
         cell(
           stroke: (
               top: none,
@@ -6767,7 +6764,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-number, 100%)],
+        )[#filling-area(registration-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -6776,7 +6773,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-date, 100%)],
+        )[#filling-area(registration-date, 100%)],
         cell(
           stroke: (
               top: none,
@@ -6785,7 +6782,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(reference-year, 100%)],
+        )[#filling-area(declarant-reference-year, 100%)],
         cell(
           stroke: (
               top: none,
@@ -6794,7 +6791,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(reference-number, 100%)],
+        )[#filling-area(declarant-reference-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -6812,7 +6809,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(assessment-code, 100%)],
+        )[#filling-area(assessment-serial, 100%)],
         cell(
           stroke: (
               top: none,
@@ -6839,7 +6836,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(assessment-code-2, 100%)],
+        )[#filling-area(post-entry-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -6857,7 +6854,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(nbr-of-items, 100%)],
+        )[#filling-area(number-of-items, 100%)],
 
         // Fifth Row
         cell(
@@ -6977,7 +6974,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declarant-info, 100%)],
+        )[#filling-area(declarant-name, 100%)],
         cell(
           colspan: 10,
           stroke: (
@@ -7055,13 +7052,13 @@
 
 #let sad-vehicles-ui(
   customs-office-code: "", customs-office-name: "",
-  trade-flow-code: "", trade-flow-number: "",
-  declaration-year: "", declaration-type: "", declaration-number: "", declaration-date: "",
-  reference-year: "", reference-number: "",
-  assessment-year: "", assessment-code: "", assessment-number: "", assessment-code-2: "", assessment-date: "",
-  nbr-of-items: "",
-  declarant-code: "", declarant-info: "",
-  item: "", vehicle-type: "", brand: "", model: "", manufacturing-year: "", condition: "", steering: "", engine-power: "", power-unit: "",
+  model-of-declaration: "", general-regime: "",
+  registration-year: "", registration-serial: "", registration-number: "", registration-date: "",
+  declarant-reference-year: "", declarant-reference-number: "",
+  assessment-year: "", assessment-serial: "", assessment-number: "", post-entry-number: "", assessment-date: "",
+  number-of-items: "",
+  declarant-code: "", declarant-name: "",
+  item-number: "", vehicle-type: "", brand: "", model: "", model-year: "", condition: "", steering: "", engine-power: "", power-unit: "",
   gross-vehicle-weight: "", vin-chassis: "", engine-number: "", color: "", fuel-type: "", max-speed: "", additional-info: "",
   vehicle-list: (),
 ) = {
@@ -7075,7 +7072,7 @@
   let code = "CUO00-0000-AA-00"
 
   if customs-office-code != "" {
-    code = customs-office-code + "-" + declaration-year + "-" + declaration-type + "-" + declaration-number
+    code = customs-office-code + "-" + registration-year + "-" + registration-serial + "-" + registration-number
   }
 
   if customs-office-code == "" {
@@ -7084,56 +7081,56 @@
   if customs-office-name == "" {
     customs-office-name = gray-out-text("(2)")
   }
-  if trade-flow-code == "" {
-    trade-flow-code = gray-out-text("(3)")
+  if model-of-declaration == "" {
+    model-of-declaration = gray-out-text("(3)")
   }
-  if trade-flow-number == "" {
-    trade-flow-number = gray-out-text("(4)")
+  if general-regime == "" {
+    general-regime = gray-out-text("(4)")
   }
-  if declaration-year == "" {
-    declaration-year = gray-out-text("(5)")
+  if registration-year == "" {
+    registration-year = gray-out-text("(5)")
   }
-  if declaration-type == "" {
-    declaration-type = gray-out-text("(6)")
+  if registration-serial == "" {
+    registration-serial = gray-out-text("(6)")
   }
-  if declaration-number == "" {
-    declaration-number = gray-out-text("(7)")
+  if registration-number == "" {
+    registration-number = gray-out-text("(7)")
   }
-  if declaration-date == "" {
-    declaration-date = gray-out-text("(8)")
+  if registration-date == "" {
+    registration-date = gray-out-text("(8)")
   }
-  if reference-year == "" {
-    reference-year = gray-out-text("(9)")
+  if declarant-reference-year == "" {
+    declarant-reference-year = gray-out-text("(9)")
   }
-  if reference-number == "" {
-    reference-number = gray-out-text("(10)")
+  if declarant-reference-number == "" {
+    declarant-reference-number = gray-out-text("(10)")
   }
   if assessment-year == "" {
     assessment-year = gray-out-text("(11)")
   }
-  if assessment-code == "" {
-    assessment-code = gray-out-text("(12)")
+  if assessment-serial == "" {
+    assessment-serial = gray-out-text("(12)")
   }
   if assessment-number == "" {
     assessment-number = gray-out-text("(13)")
   }
-  if assessment-code-2 == "" {
-    assessment-code-2 = gray-out-text("(14)")
+  if post-entry-number == "" {
+    post-entry-number = gray-out-text("(14)")
   }
   if assessment-date == "" {
     assessment-date = gray-out-text("(15)")
   }
-  if nbr-of-items == "" {
-    nbr-of-items = gray-out-text("(16)")
+  if number-of-items == "" {
+    number-of-items = gray-out-text("(16)")
   }
   if declarant-code == "" {
     declarant-code = gray-out-text("(17)")
   }
-  if declarant-info == "" {
-    declarant-info = gray-out-text("(18)")
+  if declarant-name == "" {
+    declarant-name = gray-out-text("(18)")
   }
-  if item == "" {
-    item = gray-out-text("(19)")
+  if item-number == "" {
+    item-number  = gray-out-text("(19)")
   }
   if vehicle-type == "" {
     vehicle-type = gray-out-text("(20)")
@@ -7144,8 +7141,8 @@
   if model == "" {
     model = gray-out-text("(22)")
   }
-  if manufacturing-year == "" {
-    manufacturing-year = gray-out-text("(23)")
+  if model-year == "" {
+    model-year = gray-out-text("(23)")
   }
   if condition == "" {
     condition = gray-out-text("(24)")
@@ -7361,7 +7358,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(trade-flow-code, 100%)],
+        )[#filling-area(model-of-declaration, 100%)],
         cell(
           stroke: (
               top: none,
@@ -7370,7 +7367,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(trade-flow-number, 100%)],
+        )[#filling-area(general-regime, 100%)],
         cell(
           stroke: (
               top: none,
@@ -7379,7 +7376,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-year, 100%)],
+        )[#filling-area(registration-year, 100%)],
         cell(
           stroke: (
               top: none,
@@ -7388,7 +7385,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-type, 100%)],
+        )[#filling-area(registration-serial, 100%)],
         cell(
           stroke: (
               top: none,
@@ -7397,7 +7394,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-number, 100%)],
+        )[#filling-area(registration-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -7406,7 +7403,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declaration-date, 100%)],
+        )[#filling-area(registration-date, 100%)],
         cell(
           stroke: (
               top: none,
@@ -7415,7 +7412,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(reference-year, 100%)],
+        )[#filling-area(declarant-reference-year, 100%)],
         cell(
           stroke: (
               top: none,
@@ -7424,7 +7421,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(reference-number, 100%)],
+        )[#filling-area(declarant-reference-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -7442,7 +7439,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(assessment-code, 100%)],
+        )[#filling-area(assessment-serial, 100%)],
         cell(
           stroke: (
               top: none,
@@ -7469,7 +7466,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(assessment-code-2, 100%)],
+        )[#filling-area(post-entry-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -7487,7 +7484,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(nbr-of-items, 100%)],
+        )[#filling-area(number-of-items, 100%)],
 
         // Fifth Row
         cell(
@@ -7583,7 +7580,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(declarant-info, 100%)],
+        )[#filling-area(declarant-name, 100%)],
         cell(
           colspan: 10,
           stroke: (
@@ -7713,7 +7710,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(item, 100%)],
+        )[#filling-area(item-number, 100%)],
         cell(
           stroke: (
               top: none,
@@ -7749,7 +7746,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(manufacturing-year, 100%)],
+        )[#filling-area(model-year, 100%)],
         cell(
           stroke: (
               top: none,
@@ -8043,9 +8040,9 @@
 #let sad-cvds-ui(
   customs-office-code: "", customs-office-name: "",
   declaration-type: "", approval-number: "", approval-date: "",
-  declaration-number: "", declaration-date: "", clearance-office-code: "", clearance-office-name: "",
-  importer-code: "", importer-info: "",
-  exporter-code: "", exporter-info: "",
+  declaration-number: "", declaration-date: "", customs-clearance-office-code: "", customs-clearance-office-name: "",
+  importer-code: "", importer-name: "",
+  exporter-code: "", exporter-name: "",
   supporting-document-list: (),
 ) = {
   show table.cell: set text(
@@ -8076,23 +8073,23 @@
   if declaration-date == "" {
     declaration-date = gray-out-text("(7)")
   }
-  if clearance-office-code == "" {
-    clearance-office-code = gray-out-text("(8)")
+  if customs-clearance-office-code == "" {
+    customs-clearance-office-code = gray-out-text("(8)")
   }
-  if clearance-office-name == "" {
-    clearance-office-name = gray-out-text("(9)")
+  if customs-clearance-office-name == "" {
+    customs-clearance-office-name = gray-out-text("(9)")
   }
   if importer-code == "" {
     importer-code = gray-out-text("(10)")
   }
-  if importer-info == "" {
-    importer-info = gray-out-text("(11)")
+  if importer-name == "" {
+    importer-name = gray-out-text("(11)")
   }
   if exporter-code == "" {
     exporter-code = gray-out-text("(12)")
   }
-  if exporter-info == "" {
-    exporter-info = gray-out-text("(13)")
+  if exporter-name == "" {
+    exporter-name = gray-out-text("(13)")
   }
   if supporting-document-list.len() == 0 {
     supporting-document-list = (
@@ -8273,7 +8270,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(clearance-office-code, 100%)],
+        )[#filling-area(customs-clearance-office-code, 100%)],
         cell(
           stroke: (
               top: none,
@@ -8282,7 +8279,7 @@
               right: table-border-size + primary-color,
           ),
           align: left + horizon,
-        )[#filling-area(clearance-office-name, 100%)],
+        )[#filling-area(customs-clearance-office-name, 100%)],
 
         // Fifth Row
         cell(
@@ -8374,7 +8371,7 @@
               right: none,
           ),
           align: left + horizon,
-        )[#filling-area(importer-info, 100%)],
+        )[#filling-area(importer-name, 100%)],
         cell(
           stroke: (
               top: none,
@@ -8393,7 +8390,7 @@
               right: table-border-size + primary-color,
           ),
           align: left + horizon,
-        )[#filling-area(exporter-info, 100%)],
+        )[#filling-area(exporter-name, 100%)],
       )
 
       #table(
