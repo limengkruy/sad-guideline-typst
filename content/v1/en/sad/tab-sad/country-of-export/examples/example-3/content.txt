@@ -1,0 +1,3 @@
+Example 3: Intentional Validation Error - Invalid 3-Letter Code and Unrecognized Region Code
+
+In this invalid scenario, the declarant enters a three-letter code ("CHN") instead of the required two-letter ISO 3166-1 alpha-2 code ("CN") in Country of Export Code (15a), leaves Country of Export Name empty (""), and enters an unrecognized value ("REG-999") in Export Region Code. ASYCUDA World rejects the declaration because "CHN" violates the 2-character ISO country code format, Country of Export Name is not populated, and "REG-999" does not exist in the regional reference table.

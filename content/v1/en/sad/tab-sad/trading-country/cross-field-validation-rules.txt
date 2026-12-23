@@ -1,0 +1,7 @@
+11 - Trading Country relates closely to the origin, dispatch/destination, preference, and financial fields of the SAD:
+
+1. Distinction and Alignment with Box 15 (15 - Country of Export), Box 16 (16 - Country of Origin), and Box 17 (17 - Country of Destination):
+   - In a direct two-country transaction, Trading Country Code equals 15 - Country of Export (and 16 - Country of Origin) for imports, or 17 - Country of Destination for exports.
+   - In a third-country invoicing transaction, Trading Country Code intentionally differs from 15 - Country of Export and 16 - Country of Origin. For example, goods originating and shipped from Thailand (TH in Boxes 15 and 16) but invoiced by a trading company in Singapore will have SG in Trading Country Code.
+2. Consistency with Box 36 (36 - Preference), Box 44 (tab-attached-document), and ASW (tab-asw-scanned-document): When claiming preferential tariff treatment (such as ATIGA Form D or ASEAN-China Form E) where Trading Country Code in Box 11 differs from the Country of Origin in 34 - Country of Origin Code, the attached Certificate of Origin must have the Third-Country / Third-Party Invoicing indicator endorsed, and the third-country invoice issuer details must match the Commercial Invoice.
+3. Consistency with Box 22 (22 - Currency and Total Amount Invoiced) and Box 28 (28 - Financial and Banking Data): The trading country declared in Trading Country Code should align with the commercial seller/buyer domicile on the invoice declared in Box 22 and the financial settlement documentation in Box 28.

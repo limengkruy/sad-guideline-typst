@@ -1,0 +1,52 @@
+{
+  "component": "component-sad-tab-containers-containers",
+  "data": {
+    "goods": "Canned fish products",
+    "item-number": 1,
+    "container-no": "TCNU 123456-7",
+    "empty-weight": 2200,
+    "gross-weight": 4175,
+    "package-type": "CT",
+    "container-list": [
+      {
+        "status": "Full",
+        "iso-type": "22G1",
+        "packages": 250,
+        "seal-number": "SEAL 0418213",
+        "tare-weight": 2200,
+        "container-no": "TCNU 123456-7",
+        "gross-weight": 4175
+      },
+      {
+        "status": "Full",
+        "iso-type": "22G1",
+        "packages": 250,
+        "seal-number": "SEAL 0418214",
+        "tare-weight": 2200,
+        "container-no": "MSCU 765432-1",
+        "gross-weight": 4175
+      }
+    ],
+    "container-type": "20 GP",
+    "declarant-code": "K00123456789",
+    "declarant-name": "Kamimex Cambodia Ltd.",
+    "general-regime": "4",
+    "assessment-date": "25/03/2025",
+    "assessment-year": 2025,
+    "number-of-items": 2,
+    "assessment-number": 784,
+    "assessment-serial": "C",
+    "post-entry-number": 0,
+    "registration-date": "19/03/2025",
+    "registration-year": 2025,
+    "customs-office-code": "KHKOS",
+    "customs-office-name": "Sihanoukville Autonomous Port Customs and Excise Office",
+    "numbers-of-packages": 250,
+    "registration-number": 15420,
+    "registration-serial": "C",
+    "empty-full-indicator": "Full",
+    "model-of-declaration": "IM",
+    "declarant-reference-year": 2025,
+    "declarant-reference-number": "JOB-2025-0442"
+  }
+}

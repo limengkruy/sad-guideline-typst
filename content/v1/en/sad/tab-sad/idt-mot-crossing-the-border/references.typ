@@ -1,0 +1,4 @@
++ #strong[Law on Customs of the Kingdom of Cambodia (2007):] Promulgated by Royal Kram No. NS/RKM/0707/017 dated 20 July 2007 --- Articles 6--9 and 29--34 governing border entry/exit of means of transport, cargo manifests, and customs declarations.
++ #strong[Prakas No. 1447 MEF.BK (dated 26 December 2007):] Issued by the Ministry of Economy and Finance (MEF) on #emph[Provisions and Procedures on Customs Declaration], Appendix A, Box 21 (#emph[Identity and Nationality of Active Means of Transport Crossing the Border]) completion instructions.
++ #strong[Instruction No. 1308 GDCE (dated 24 November 2009):] Issued by the General Department of Customs and Excise of Cambodia (GDCE) on #emph[Detailed Procedures and Responsibilities in Functioning Customs Declarations (SAD) through Electronic Means].
++ #strong[ISO 3166-1 Alpha-2 Country Code Standard:] Official two-letter country code reference table used for transport nationality in Sub-box 2.

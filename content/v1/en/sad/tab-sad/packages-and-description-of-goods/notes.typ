@@ -1,0 +1,6 @@
+#strong[Handling Multiple Items Packed in the Same Outer Package:] When a single wooden crate or carton contains several different spare parts classified under separate 8-digit AHTN codes (requiring separate item segments in #strong[32 - Item No.]), ASYCUDA World requires that the sum of #strong[Number of Packages] across all items equal #strong[6 - Total Packages]. To prevent double-counting the crate:
+
++ On the first item line (`Item 1`), enter `1` in #strong[Number of Packages] and `"CR"` in #strong[Kind of Packages Code].
++ On the subsequent item lines (`Item 2`, `Item 3`, etc.) packed inside that same crate, enter `0` in #strong[Number of Packages], select the same #strong[Kind of Packages Code] (`"CR"`), and note `"PACKED IN THE SAME CRATE AS ITEM 1"` in #strong[Marks and Numbers of Packages (Line 1)] or #strong[Commercial Description of Goods].
+
+#strong[Alignment with QIP Master Lists and CNSW Permits:] For Qualified Investment Projects (`QIP`) importing production inputs or machinery under Council for the Development of Cambodia (`CDC`) incentives via the Cambodia National Single Window (`CNSW`), the wording in #strong[Commercial Description of Goods] should clearly reflect the approved item description and Master List line reference so customs officers can verify duty exemption eligibility without delay.

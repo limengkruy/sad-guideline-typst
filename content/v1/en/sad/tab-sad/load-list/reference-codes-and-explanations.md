@@ -1,0 +1,1 @@
+**4 - Loading Lists** does not use a reference code list or lookup table. The field **Number of Loading Lists** accepts only a plain integer count (`1`, `2`, `3`, etc.) representing the total number of attached loading list sheets, or remains empty (`null` / omitted) when no loading lists are used.

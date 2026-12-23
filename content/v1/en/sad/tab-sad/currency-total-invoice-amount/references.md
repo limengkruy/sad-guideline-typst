@@ -1,0 +1,5 @@
+1. **Law on Customs of the Kingdom of Cambodia (2007):** Promulgated by Royal Kram No. NS/RKM/0707/017 dated 20 July 2007 - Article 21 (Customs Valuation based on Transaction Value) and Article 22 (Currency conversion into Cambodian Riel using official customs exchange rates).
+2. **Prakas No. 387 MEF.CD (dated 22 May 2008) & Prakas No. 776 MEF.CD:** Issued by the Ministry of Economy and Finance (MEF) on *Customs Valuation on Imported Goods*.
+3. **Prakas No. 1447 MEF.BK (dated 26 December 2007):** Issued by the Ministry of Economy and Finance (MEF) on *Provisions and Procedures on Customs Declaration*, Appendix A, Box 22 (*Currency and Total Amount Invoiced*) completion rules.
+4. **Instruction No. 1308 GDCE (dated 24 November 2009):** Issued by the General Department of Customs and Excise of Cambodia (GDCE) on *Detailed Procedures and Responsibilities in Functioning Customs Declarations (SAD) through Electronic Means*.
+5. **ISO 4217 Currency Code Standard:** Official three-letter international currency code table maintained in ASYCUDA World.

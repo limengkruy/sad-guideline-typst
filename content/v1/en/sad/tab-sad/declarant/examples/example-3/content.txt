@@ -1,0 +1,3 @@
+Example 3: Intentional Validation Error - Unregistered Declarant Code and Unpaired ACR Type
+
+In this invalid scenario, the user enters an unrecognized code ("UNLICENSED-999") in Declarant/Broker Code, leaves Declarant Name & Address blank (""), and selects "BTIM" in Representative / ACR Type while leaving Representative / ACR Code empty (""). ASYCUDA World rejects the declaration because "UNLICENSED-999" is not a registered declarant or licensed customs broker in the GDCE master file, Declarant Name & Address is missing, and Representative / ACR Type cannot be submitted without its corresponding Representative / ACR Code.

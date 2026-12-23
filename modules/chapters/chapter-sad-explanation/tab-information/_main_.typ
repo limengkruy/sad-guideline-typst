@@ -2,8 +2,10 @@
 
 #import "part/segment-01.typ": content as segment-01
 
-#let title = "ផ្នែកព័ត៌មាន"
-#let body = []
+#let node = "sad/tab-information"
+#let meta = node-meta(node)
+#let title = meta.title
+#let body = node-md(node, "introduction")
 #let content = [
   == #{title}
   #body

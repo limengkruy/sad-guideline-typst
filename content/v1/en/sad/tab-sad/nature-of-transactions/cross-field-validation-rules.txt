@@ -1,0 +1,9 @@
+The transaction classification in 24 - Nature of Transaction must align logically with the customs procedure, valuation method, and financial fields of the SAD:
+
+1. Alignment with Box 43 (43 - Valuation Method): Under Article 21 of the Law on Customs (2007) and Prakas No. 387 MEF.CD, Valuation Method 1 (Transaction Value of Imported Goods) requires an actual sale for export to Cambodia (Primary Transaction Code (Sub-box 1) = 1). If Primary Transaction Code (Sub-box 1) indicates a non-sale transaction—such as 2 (return/replacement), 3 (free-of-charge aid/gift/sample), 4 (contract processing without ownership transfer), or 6 (rental/lease)—the consignment was not sold for export, and 43 - Valuation Method should reflect the applicable alternative WTO valuation method (2 to 6).
+2. Consistency with Box 1 (1 - Declaration) and Box 37 (37 - Procedure):
+   - Standard commercial imports for home consumption (IM 4 / 4000) and outright exports (EX 1 / 1000) typically correspond to Primary Transaction Code (Sub-box 1) = 1 (Outright purchase/sale).
+   - Re-imports (IM 6) or re-exports of defective goods (EX 3) typically correspond to Primary Transaction Code (Sub-box 1) = 2 (Return of goods).
+   - Humanitarian aid, diplomatic donations, or free samples correspond to Primary Transaction Code (Sub-box 1) = 3.
+   - Temporary admission (IM 5) of leased equipment or goods for repair/processing corresponds to Primary Transaction Code (Sub-box 1) = 4, 5, or 6.
+3. Consistency with Box 28 (28 - Financial and Banking Data) and Supporting Documents (tab-attached-document): When Primary Transaction Code (Sub-box 1) is 1, a commercial sales invoice and payment terms are expected. When Primary Transaction Code (Sub-box 1) is 3 (free of charge), the attached invoice or donation certificate (No Commercial Value / Value for Customs Purposes Only) must corroborate the non-payment status.

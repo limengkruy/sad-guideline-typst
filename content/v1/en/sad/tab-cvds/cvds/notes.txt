@@ -1,0 +1,7 @@
+1. Hierarchy of WTO Customs Valuation Methods in Cambodia
+- Under Article 21 of the Law on Customs (2007) and Prakas No. 387 MEF on Customs Valuation, the primary basis for customs value in Cambodia is Method 1 (Transaction Value)—the price actually paid or payable for the goods when sold for export to Cambodia, adjusted in accordance with WTO Article 8 (freight, insurance, royalties, assists, and commissions).
+- The CVDS Database is a risk assessment and verification tool, not an arbitrary minimum price list. When a declared price is significantly lower than CVDS historical records for identical or similar goods, the system flags the declaration so the importer can present objective commercial evidence (contracts, bank T/T or L/C records, price catalogs) recorded in the CVDS Supporting Documents Grid. Only when Method 1 cannot be substantiated or is legally inapplicable does customs proceed sequentially through Methods 2, 3, 4, 5, and 6.
+
+2. Benefits of Advance Rulings on Customs Valuation & BTIG Status
+- Importers who regularly import standardized branded goods, raw materials, or equipment—or who have complex royalty/transfer-pricing arrangements—may apply to GDCE for a formal Advance Ruling on Customs Valuation prior to importation.
+- Entering the approved CVDS Valuation Approval Ruling Number in the CVDS Tab expedites customs clearance and prevents repetitive valuation queries at the port of entry, particularly for members of the Best Trader Incentive Group (BTIG) and Authorized Economic Operators (AEO).

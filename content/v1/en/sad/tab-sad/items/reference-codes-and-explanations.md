@@ -1,0 +1,1 @@
+**5 - Items** does not use an external reference code list or classification table. The field **Total Number of Items** is a plain positive integer count (`1`, `2`, `3`, etc.) representing the total number of commodity item segments declared in the Single Administrative Document.

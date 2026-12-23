@@ -1,0 +1,7 @@
+{
+  "component": "component-sad-tab-sad-currency-total-invoice-amount",
+  "data": {
+    "invoice currency-code": "",
+    "total amount invoiced": ""
+  }
+}

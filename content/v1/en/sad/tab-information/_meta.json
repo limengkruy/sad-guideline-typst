@@ -1,0 +1,18 @@
+{
+  "code": "tab-information",
+  "title": "Information",
+  "type": "tab",
+  "parent": "sad",
+  "order": 3,
+  "children": [
+    "sad/tab-information/information-page"
+  ],
+  "path": "sad/tab-information",
+  "files": {
+    "introduction": [
+      "introduction.md",
+      "introduction.txt",
+      "introduction.typ"
+    ]
+  }
+}

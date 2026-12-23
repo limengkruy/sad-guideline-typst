@@ -1,0 +1,18 @@
+{
+  "code": "incoterms",
+  "title": "Incoterms Table",
+  "type": "tab",
+  "parent": "annexes",
+  "order": 1,
+  "children": [
+    "annexes/incoterms/incoterms-reference-codes"
+  ],
+  "path": "annexes/incoterms",
+  "files": {
+    "introduction": [
+      "introduction.md",
+      "introduction.txt",
+      "introduction.typ"
+    ]
+  }
+}

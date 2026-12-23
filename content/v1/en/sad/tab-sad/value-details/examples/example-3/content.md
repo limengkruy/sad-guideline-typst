@@ -1,0 +1,3 @@
+### Example 3: Intentional Validation Error - Currency Mismatch Inflating Adjustment
+
+In this error scenario, the declarant intends to enter a local port/inland adjustment of `2,000,000 KHR` in the **Valuation Note**, but mistakenly leaves the adjustment currency code set to `USD` at an exchange rate of `4,100 KHR/USD`. The system multiplies `2,000,000 × 4,100`, populating **Total Value Adjustments (KHR)** with an erroneous figure of `8200000000` (`8,200,000,000 KHR`). Inspecting **Total Value Adjustments (KHR)** in Box `12 - Value Details` before registration immediately reveals this four-thousand-fold currency error so the declarant can correct the currency code in the **Valuation Note**.

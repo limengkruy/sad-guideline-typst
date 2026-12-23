@@ -1,0 +1,3 @@
++ Law on Customs of the Kingdom of Cambodia (2007): - Article 29 & Article 30: Submission of customs declarations and supporting documents in electronic form. - Article 59: Obligation of importers, exporters, and customs brokers to retain and present supporting records for five (5) years for Post-Clearance Audit (PCA).
++ Prakas No. 106 MEF on the Management of Customs Brokers: - Responsibilities of licensed customs brokers regarding the accuracy and authenticity of electronic files uploaded into ASYCUDA World.
++ GDCE ASYCUDA World User Manual (Paperless Customs Clearance & Electronic Document Attachment): - Technical specifications for uploading PDF and structured files in the Upload File and Scanned Document modules.

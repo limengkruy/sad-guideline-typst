@@ -1,0 +1,6 @@
+Users should avoid the following frequent mistakes when completing **7 - Declarant's Reference**:
+
+- **Duplicate Declarant Reference Number Within the Same Year:** Attempting to register a new declaration using a **Declarant Reference Number** that has already been stored or registered under the same declarant code (**14 - Declarant/Representative**) and **Declarant Reference Year** will be rejected by ASYCUDA World. Maintain a sequential job register to ensure every declaration receives a unique reference.
+- **Overwriting a Stored Draft Declaration by Reusing Its Reference:** When multiple staff members in a brokerage firm share the same declarant account, reusing a generic reference (such as `"TEST"`, `"1"`, or `"DRAFT"`) can accidentally overwrite or conflict with another colleague's stored draft declaration.
+- **Invalid Year Format in `Declarant Reference Year`:** Entering a 2-digit year (such as `26` instead of `2026`) or an out-of-range year in an offline XML upload will fail format validation.
+- **Unstructured or Meaningless Reference Strings:** Entering random characters that do not correspond to any physical or electronic client job file makes it difficult to retrieve supporting documents during a Post-Clearance Audit (PCA) under Article 51 of the Law on Customs.

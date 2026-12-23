@@ -1,30 +1,19 @@
 #import "../../../../../lib/ui.typ": *
 
-#let title = [ផ្នែកឯកសារភ្ជាប់]
-#let overview = [
-  #text(tracking:0.02em)[
-    សេចក្ដីពន្យល់
-  ]
-]
-#let filling-condition = [#filling-condition-option.optional]
-#let filling-method = [
-  របៀបនៃការបំពេញ
-]
-#let cross-field = []
-#let reference-code = [កូដយោង #text(weight: "bold")[ឧបសម្ព័ន្ធ]]
-#let example = [
-  ឧទាហរណ៍
-]
-#let common-error = [
-  កំហុសដែលកើតមានជាចំបង
-]
-#let note = [
-  កំណត់ចំណាំ
-]
-#let reference-document = [
-  - ឯកសារយោងទី១
-  - ឯកសារយោងទី២
-]
+#let node = "sad/tab-attached-document/attached-document"
+#let meta = node-meta(node)
+#let title = meta.title
+#let overview = node-md(node, "description-and-introduction")
+#let filling-condition = node-md(node, "filling-condition")
+#let filling-method = node-md(node, "filling-method-and-data-validation")
+#let cross-field = node-md(node, "cross-field-validation-rules")
+#let reference-code = node-md(node, "reference-codes-and-explanations")
+#let example = node-examples(node, draw: sad-attached-document-ui, columns: (
+  attachment-list: ("item-no", "attachment-code", "attachment-description", "attachment-reference", "attachment-date", "attachment-item-name", "attachment-written-off-amount", "attachment-written-off-uom", "attachment-lpco-item-no"),
+))
+#let common-error = node-md(node, "common-errors")
+#let note = node-md(node, "notes")
+#let reference-document = node-md(node, "references")
 
 // ============ Content Generation ============
 

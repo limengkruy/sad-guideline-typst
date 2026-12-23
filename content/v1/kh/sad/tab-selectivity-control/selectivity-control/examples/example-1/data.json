@@ -1,0 +1,72 @@
+{
+  "component": "component-sad-tab-selectivity-control-selectivity-control",
+  "data": {
+    "control-list": [
+      {
+        "phase": "Post-arrival",
+        "result": "A2",
+        "container": "MSCU5285725",
+        "officer-type": "Officer",
+        "work-completed": "2026-03-25 09:45:00.0",
+        "inspection-plan": "RL004",
+        "assigned-officer": "sereybopha",
+        "assigned-section": "EXAMINATION-1",
+        "release-indicator": "2",
+        "begin-control-date": "2026-03-25 09:10:00.0",
+        "selection-criteria": "CIGARETTES",
+        "pck-for-examination": "1/700",
+        "customs-intervention": "GPCOC"
+      },
+      {
+        "phase": "Post-arrival",
+        "result": "A2",
+        "container": "MSCU5285725",
+        "officer-type": "Officer",
+        "work-completed": "2026-03-25 09:35:00.0",
+        "inspection-plan": "RL004",
+        "assigned-officer": "soksopheak",
+        "assigned-section": "EXAMINATION-2",
+        "release-indicator": "2",
+        "begin-control-date": "2026-03-25 09:15:00.0",
+        "selection-criteria": "CIGARETTES",
+        "pck-for-examination": "1/700",
+        "customs-intervention": "GPCOC"
+      },
+      {
+        "phase": "Post-arrival",
+        "result": "A2",
+        "container": "MSCU5285725",
+        "officer-type": "Officer",
+        "work-completed": "2026-03-25 09:30:00.0",
+        "inspection-plan": "RL004",
+        "assigned-officer": "neangsotheary",
+        "assigned-section": "EXAMINATION-DC",
+        "release-indicator": "2",
+        "begin-control-date": "2026-03-25 09:05:00.0",
+        "selection-criteria": "CIGARETTES",
+        "pck-for-examination": "1/700",
+        "customs-intervention": "DC000"
+      }
+    ],
+    "declarant-code": "K00523456789",
+    "declarant-name": "Cambodia International Import Export Co., Ltd.\n#123E0, St.210, Phum 16, Sangkat Phsar Deumkor, Khan Toul Kork, Phnom Penh",
+    "general-regime": "4",
+    "selected-color": "Green",
+    "assessment-date": "25/03/2026",
+    "assessment-year": 2026,
+    "number-of-items": 2,
+    "assessment-number": 784,
+    "assessment-serial": "A",
+    "post-entry-number": "",
+    "re-routing-reason": "",
+    "registration-date": "19/03/2026",
+    "registration-year": 2026,
+    "customs-office-code": "SVR11",
+    "customs-office-name": "Bavet CEO",
+    "registration-number": 1540,
+    "registration-serial": "I",
+    "model-of-declaration": "IM",
+    "declarant-reference-year": 2026,
+    "declarant-reference-number": "IE062/2026"
+  }
+}

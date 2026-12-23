@@ -1,0 +1,70 @@
+{
+  "component": "component-sad-tab-assessment-notice-assessment-notice",
+  "data": {
+    "item-taxes": [
+      {
+        "cop": 3240000.0,
+        "vop": 2916000.0,
+        "tax-base": 25920000.0,
+        "duty-rate": "12.50",
+        "item-number": 1,
+        "commodity-code": "1604.14.19"
+      },
+      {
+        "cop": 3240000.0,
+        "vop": 2916000.0,
+        "tax-base": 25920000.0,
+        "duty-rate": "12.50",
+        "item-number": 2,
+        "commodity-code": "2106.90.98"
+      }
+    ],
+    "company-code": "K012988233",
+    "company-name": "Kamimex Cambodia Ltd.",
+    "global-taxes": [
+      {
+        "tax-base": 51840000.0,
+        "tax-type": "FEE",
+        "duty-rate": "0.15",
+        "tax-amount": 77760.0
+      },
+      {
+        "tax-base": 0.0,
+        "tax-type": "PF",
+        "duty-rate": "0.00",
+        "tax-amount": 0.0
+      }
+    ],
+    "receipt-date": "25/03/2027",
+    "total-general": 12389762.0,
+    "declarant-code": "K00123456791",
+    "declarant-name": "Kamimex Cambodia Ltd.",
+    "general-regime": "6",
+    "receipt-number": 622,
+    "receipt-serial": "S",
+    "statement-date": "25/03/2027",
+    "accounting-code": "SU/03",
+    "assessment-date": "25/03/2027",
+    "assessment-year": 2027,
+    "mode-of-payment": "Cash (CBS)",
+    "number-of-items": 4,
+    "statement-number": 622,
+    "statement-serial": "R",
+    "assessment-number": 786,
+    "assessment-serial": "C",
+    "post-entry-number": 2,
+    "registration-date": "19/03/2027",
+    "registration-year": 2027,
+    "total-items-taxes": 12312002.0,
+    "total-global-taxes": 77762.0,
+    "customs-office-code": "KHKOS",
+    "customs-office-name": "Sihanoukville Autonomous Port Customs and Excise Office",
+    "registration-number": 15422,
+    "registration-serial": "C",
+    "model-of-declaration": "IM",
+    "situation-of-payment": "Full payment on registration (cash)",
+    "declarant-reference-year": 2027,
+    "declarant-reference-number": "JOB-2025-0444",
+    "amount-for-situation-of-payment": 12389762.0
+  }
+}

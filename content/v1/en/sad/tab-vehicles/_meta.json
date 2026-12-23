@@ -1,0 +1,18 @@
+{
+  "code": "tab-vehicles",
+  "title": "Vehicles",
+  "type": "tab",
+  "parent": "sad",
+  "order": 9,
+  "children": [
+    "sad/tab-vehicles/vehicles"
+  ],
+  "path": "sad/tab-vehicles",
+  "files": {
+    "introduction": [
+      "introduction.md",
+      "introduction.txt",
+      "introduction.typ"
+    ]
+  }
+}

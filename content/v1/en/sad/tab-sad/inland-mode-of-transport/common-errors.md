@@ -1,0 +1,5 @@
+Declarants should avoid the following common mistakes when completing **26 - Inland Mode of Transport**:
+
+- **Swapping Box 25 (`Border Mode`) and Box 26 (`Inland Mode`):** When a container arrives by sea (`1`) at Sihanoukville (`KHKOS`) and is trucked (`3`) to an inland dry port in Phnom Penh, entering `3` in **25 - Mode of Transport at Border** and `1` in **26 - Inland Mode of Transport** reverses the actual journey and causes validation errors. Box 25 must be `1` (Sea) and Box 26 must be `3` (Road).
+- **Entering Maritime Transport (`1`) as an Inland Transport Mode for Landlocked Dry Ports:** Selecting `1` (Sea transport) in **Inland Mode of Transport Code** for cargo moving to an inland dry port or Special Economic Zone in Phnom Penh or Bavet is physically invalid. Domestic inland movements in Cambodia occur primarily by road (`3`), rail (`2`), or inland waterway (`8`).
+- **Entering Out-of-Range or Negative Integers in Offline XML Uploads:** Supplying `0`, `-1`, or a multi-digit integer such as `33` in **Inland Mode of Transport Code** violates the single-digit UN/CEFACT code table. When no inland transport mode applies, leave the field blank (`null`).

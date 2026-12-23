@@ -1,0 +1,3 @@
+Example 3: Intentional Validation Error - Unregistered TIN and Unpaired Accreditation
+
+In this invalid scenario, the declarant enters an improperly formatted, non-existent TIN ("INVALID-TIN-999") in Exporter/Consignor Code (TIN) while leaving Exporter Name & Address completely empty (""), and selects "BTIM" in Accreditation / ACR Type without providing the corresponding Accreditation / ACR Code (""). ASYCUDA World rejects the declaration because the TIN does not exist in the GDCE trader master file, Exporter Name & Address cannot be blank, and an accreditation type cannot be declared without a valid accreditation code linked to the exporter's TIN.

@@ -1,0 +1,38 @@
+{
+  "component": "component-sad-tab-cvds-cvds",
+  "data": {
+    "approval-date": "19/03/2026",
+    "exporter-code": "",
+    "exporter-name": "INDOCHINA BEVERAGE PACKAGING JSC\nPlot D8, VSIP Bac Ninh Industrial Park, Tu Son City, Bac Ninh Province, Vietnam",
+    "importer-code": "K00123456789",
+    "importer-name": "SOUTHEAST BEVERAGE CO., LTD.\n#123E0, St.210, Phum 16, Sangkat Phsar Deumkor, Khan Toul Kork, Phnom Penh",
+    "approval-number": "3353",
+    "declaration-date": "19/03/2026",
+    "declaration-type": "IM",
+    "declaration-number": 15420,
+    "customs-office-code": "PNH20",
+    "customs-office-name": "Dry Port Teng Lay CEO",
+    "supporting-document-list": [
+      {
+        "document-date": "12/03/2026",
+        "document-name": "CO",
+        "document-type": "CO",
+        "document-reference": "VN-KH26/03/032695"
+      },
+      {
+        "document-date": "16/03/2026",
+        "document-name": "INV and PKL",
+        "document-type": "Inv/Pkl",
+        "document-reference": "260000123"
+      },
+      {
+        "document-date": "17/03/2026",
+        "document-name": "Truck Bill",
+        "document-type": "T/B",
+        "document-reference": "TBV26345"
+      }
+    ],
+    "customs-clearance-office-code": "PNH20",
+    "customs-clearance-office-name": "Dry Port Teng Lay CEO"
+  }
+}

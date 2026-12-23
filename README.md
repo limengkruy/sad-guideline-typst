@@ -126,6 +126,7 @@ This structure supports reuse, clear separation of concerns, and easy extension 
 - **Templates:** Modify `layout/template.typ` for page structure and margins.
 - **Modules:** Update files in `modules/` to adjust sections, fields, and content.
 - **Data:** Pass data via Typst’s command-line arguments or update data files for dynamic generation.
+- **Content:** The guideline text is read from `content/` (generated from the content export). See the [content handbook](docs/content-handbook.md) for updating, editing and switching between md, typ and txt.
 
 Example: Changing the primary font in `layout/theme.typ`:
 

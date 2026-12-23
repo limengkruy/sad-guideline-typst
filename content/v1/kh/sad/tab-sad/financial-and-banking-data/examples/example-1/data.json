@@ -1,0 +1,11 @@
+{
+  "component": "component-sad-tab-sad-financial-and-banking-data",
+  "data": {
+    "bank-code": "ACLBKHPP",
+    "bank-name": "ACLEDA BANK PLC.",
+    "bank-branch-code": "001",
+    "bank-file-number": "TT-ACLD-202609412",
+    "term-of-payment-code": 2,
+    "term-of-payment-description": "Telegraphic Transfer"
+  }
+}

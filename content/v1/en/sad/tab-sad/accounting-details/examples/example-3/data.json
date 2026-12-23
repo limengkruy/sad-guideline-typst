@@ -1,0 +1,18 @@
+{
+  "component": "component-sad-tab-sad-accounting-details",
+  "data": {
+    "receipt-date": "25/03/2027",
+    "guarantee-date": "",
+    "receipt-number": 622,
+    "receipt-serial": "S",
+    "assessment-date": "25/03/2027",
+    "guarantee-amount": 2.0,
+    "assessment-number": 786,
+    "assessment-serial": "C",
+    "post-entry-number": 2,
+    "mode-of-payment-name": "Cash (CBS)",
+    "amount-of-global-taxes": 77762.0,
+    "total-amount-of-duty-and-tax": 12389762.0,
+    "total-taxes-amount-manual-input": 2.0
+  }
+}

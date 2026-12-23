@@ -1,0 +1,18 @@
+{
+  "code": "tab-upload-file",
+  "title": "ផ្ទាំងបញ្ចូល/ភ្ជាប់ឯកសារ (Upload File)",
+  "type": "tab",
+  "parent": "sad",
+  "order": 12,
+  "children": [
+    "sad/tab-upload-file/upload-file"
+  ],
+  "path": "sad/tab-upload-file",
+  "files": {
+    "introduction": [
+      "introduction.md",
+      "introduction.txt",
+      "introduction.typ"
+    ]
+  }
+}

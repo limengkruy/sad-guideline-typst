@@ -1,0 +1,18 @@
+{
+  "code": "selection-criteria",
+  "title": "លក្ខណៈវិនិច្ឆ័យជ្រើសរើសសម្រាប់ការត្រួតពនិត្យ",
+  "type": "tab",
+  "parent": "annexes",
+  "order": 0,
+  "children": [
+    "annexes/selection-criteria/selection-criteria-reference-codes"
+  ],
+  "path": "annexes/selection-criteria",
+  "files": {
+    "introduction": [
+      "introduction.md",
+      "introduction.txt",
+      "introduction.typ"
+    ]
+  }
+}

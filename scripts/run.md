@@ -1,0 +1,1 @@
+python scripts/chunk_content.py scripts/exported-data/content.json content/v1 --template scripts/exported-data/template.json

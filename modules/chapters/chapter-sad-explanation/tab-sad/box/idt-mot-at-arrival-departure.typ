@@ -1,41 +1,17 @@
 #import "../../../../../lib/sad-box.typ": *
 
-#let title = [ប្រអប់ទី១៨ - អត្តសញ្ញាណមធ្យោបាយដឹកជញ្ជូនទៅ/មក]
-#let overview = [
-  #text(tracking:0.02em)[
-    អត្តសញ្ញាណមធ្យោបាយដឹកជញ្ជូន គឺជាព័ត៌មានជាក់លាក់ និងសញ្ជាតិ របស់មធ្យោបាយដឹកជញ្ជូនដែលទំនិញត្រូវបានផ្ទុក។ ក្នុងប្រអប់នេះសំដៅលើអត្តសញ្ញាណមធ្យោបាយដឹកជញ្ជូននៅត្រឹមមាត់ច្រកព្រំដែន ដែលព័ត៌មាននេះត្រូវបានប្រើសម្រាប់ការត្រួតពិនិត្យ និងការតាមដានការចូលចតនៃទំនិញ ដូចនេះការបំពេញព័ត៌មានត្រូវស្របទៅនឹងព័ត៌មាននៅក្នុងនិវេទនប័ណ្ណ។
-  ]
-]
-#let filling-condition = [#filling-condition-option.conditional]
-#let filling-method = [
-  ការបំពេញព័ត៌មានត្រូវបានបែងចែកជា២ករណី៖
-  - ករណីទី១៖ ទំនិញត្រូវបានដឹកតាមផ្លូវទឹក ឬផ្លូវគោក ឬផ្លូវអាកាស
-    - ប្រអប់លេខ១ សម្រាប់បំពេញព័ត៌មានមធ្យោបាយដឹកជញ្ជូនទៅតាមប្រភេទនៃការដឹកជញ្ជូន៖
-      - ផ្លូវសមុទ្រ/ផ្លូវទឹក៖ តម្រូវឱ្យបំពេញឈ្មោះនាវាដឹកទំនិញ និងលេខជើងធ្វើដំណើរ
-      - ផ្លូវអាកាស៖ តម្រូវឱ្យបំពេញលេខជើងហោះហើរ
-      - ផ្លូវគោក៖ តម្រូវឱ្យបំពេញស្លាកលេខក្បាលឡាន ឬរ៉ឺមកកុតឺន័រ
-      - ផ្លូវដែក៖ តម្រូវឱ្យបំពេញលេខរថភ្លើង និងលេខទូរថភ្លើងដែលផ្ទុកទំនិញ
-    - ប្រអប់លេខ២ សម្រាប់បំពេញសញ្ជាតិមធ្យោបាយដឹកជញ្ជូន ដោយប្រើប្រាស់ជាកូដប្រទេស
-  - ករណីទី២៖ ទំនិញត្រូវបានបញ្ជូនតាមថបនកម្មដឹកជញ្ជូនថេរ (ការដឹកជញ្ជូនតាមបំពង់បង្ហូរ ឬខ្សែបណ្តាញ) ដែលមិនមានអត្តសញ្ញាណ នោះមិនតម្រូវឱ្យបំពេញទេ
-]
-#let cross-field = []
-#let reference-code = text(tracking:-0.03em)[កូដប្រទេសសញ្ជាតិមធ្យោបាយដឹកជញ្ជូនត្រូវបានប្រើប្រាស់កូដស្តង់ដារ២តួអក្សរ #text(font: body-font-no-auto)[(ISO 3166-1 alpha-2)]]
-#let example = [
-  - ឧទាហរណ៍ទី១៖ ក្រុមហ៊ុនផលិតស្បែកជើងនាំចេញទំនិញពីប្រទេសកម្ពុជា ដោយដឹកជញ្ជូនពីខេត្តកំពង់ស្ពឺតាមរយៈឡានមានស្លាកលេខក្បាលឡាន ភ្នំពេញ #text(font: body-font-no-auto)[3A-1234] ភ្ជាប់ជាមួយរ៉ឺម៉កមានស្លាកលេខ ភ្នំពេញ #text(font: body-font-no-auto)[4A-5678] និងដឹកជញ្ជូនចេញពីកំពង់ផែអន្តរជាតិក្រុងព្រះសីហនុតាមរយៈនាវាឈ្មោះ OCEAN PIONEER ដែលមានលេខ #text(font: body-font-no-auto)[IMO 9074729] និងសញ្ជាតិសិង្ហបុរី
-  #align(center)[#idt-mot-at-arrival-departure-box(identity: "OCEAN PIONEER/IMO 9074729", nationality-code: "SG")]
-  - ឧទាហរណ៍ទី២៖ ក្រុមហ៊ុនផលិតខ្សែក្រវ៉ាត់នាំចូលវត្ថធាតុដើមពីប្រទេសចិនចំនួន២កុងតឺន័រ ទំនិញទាំងនោះត្រូវបានដឹកឆ្លងកាត់តាមប្រទេសវៀតណាមមកប្រទេសកម្ពុជាដោយប្រើប្រាស់ឡានដែលមានសញ្ជាតិវៀតណាម ដោយឡានទី១មានស្លាកលេខ #text(font: body-font-no-auto)[16M-1234] ភ្ជាប់នឹងរ៉ឺមកមានស្លាកលេខ #text(font: body-font-no-auto)[15RM-2468] និងឡានទី២មានស្លាកលេខ #text(font: body-font-no-auto)[16M-5678] ភ្ជាប់នឹងរ៉ឺមកមានស្លាកលេខ #text(font: body-font-no-auto)[15RM-1357]
-  #align(center)[#idt-mot-at-arrival-departure-box(identity: "16M-1234/15RM-2468, 16M-5678/15RM-1357", nationality-code: "VN")]
-]
-#let common-error = [
-  កំហុសដែលកើតមានជាចំបង
-]
-#let note = [
-  កំណត់ចំណាំ
-]
-#let reference-document = [
-  - ឯកសារយោងទី១
-  - ឯកសារយោងទី២
-]
+#let node = "sad/tab-sad/idt-mot-at-arrival-departure"
+#let meta = node-meta(node)
+#let title = meta.title
+#let overview = node-md(node, "description-and-introduction")
+#let filling-condition = node-md(node, "filling-condition")
+#let filling-method = node-md(node, "filling-method-and-data-validation")
+#let cross-field = node-md(node, "cross-field-validation-rules")
+#let reference-code = node-md(node, "reference-codes-and-explanations")
+#let example = node-examples(node, draw: idt-mot-at-arrival-departure-box)
+#let common-error = node-md(node, "common-errors")
+#let note = node-md(node, "notes")
+#let reference-document = node-md(node, "references")
 
 // ============ Content Generation ============
 

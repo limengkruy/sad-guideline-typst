@@ -1,0 +1,18 @@
+{
+  "code": "attached-document",
+  "title": "Attached Document Table",
+  "type": "tab",
+  "parent": "annexes",
+  "order": 2,
+  "children": [
+    "annexes/attached-document/attached-document-reference-codes"
+  ],
+  "path": "annexes/attached-document",
+  "files": {
+    "introduction": [
+      "introduction.md",
+      "introduction.txt",
+      "introduction.typ"
+    ]
+  }
+}

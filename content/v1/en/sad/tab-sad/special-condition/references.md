@@ -1,0 +1,4 @@
+1. **Law on Customs of the Kingdom of Cambodia (2007):** Promulgated by Royal Kram No. NS/RKM/0707/017 dated 20 July 2007 - Articles 15–16 (Temporary Admission and Temporary Exportation conditions and time limits) and Articles 29–34 (customs declaration requirements).
+2. **Prakas No. 1447 MEF.BK (dated 26 December 2007):** Issued by the Ministry of Economy and Finance (MEF) on *Provisions and Procedures on Customs Declaration*, Appendix A, Box 13completion instructions.
+3. **Instruction No. 1308 GDCE (dated 24 November 2009):** Issued by the General Department of Customs and Excise of Cambodia (GDCE) on *Detailed Procedures and Responsibilities in Functioning Customs Declarations (SAD) through Electronic Means*.
+4. **GDCE ASYCUDA World Reference Tables:** Special Clearance Condition Codes and Temporary Admission/Export Deadline Validation Rules.

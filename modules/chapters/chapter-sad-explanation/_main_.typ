@@ -27,8 +27,8 @@
   #tab-assessment-notice
   #tab-information
   #tab-attached-document
-  #tab-scanned-document
-  #tab-asw-scanned-document
+  // #tab-scanned-document
+  // #tab-asw-scanned-document
   #tab-containers
   #tab-selectivity-control
   #tab-vehicles

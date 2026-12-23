@@ -148,7 +148,7 @@
           align: left + horizon,
         )[
           Working mode
-          #filling-area(calculation-working-mode, 30%)
+          #filling-area(calculation-working-mode, 35%)
         ],
 
         // Header

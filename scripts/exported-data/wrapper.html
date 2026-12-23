@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SAD Index</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <style>
+      :root{
+        --primary-color: #1B5875;
+        --accent-color: #215E99;
+        --accent-light-color: #1B5875;
+        --accent-background-light: rgba(58, 174, 228, 0.2);
+        --secondary-color: #9c9c9c;
+        
+        --standard-size: 6mm;
+        --compact-size: 3mm;
+
+        --default-font-size: 14px;
+        --compact-font-size: 10px;
+
+        --spacing-size: 0.2em;
+
+        --thin-border-size: 0.5px;
+        --thick-border-size: 2px;
+        --secondary-border: 1px solid var(--secondary-color);
+        --default-border: 1px solid var(--primary-color);
+        --thick-border: var(--thick-border-size) solid var(--primary-color);
+        --thin-border: var(--thin-border-size) solid var(--primary-color);
+      }
+
+      body{
+          font-size: 14px;
+          font-family: "Kantumruy Pro", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+      }
+
+      /* Width and Height with Calculation using --standard-size 1x to 20x*/
+      .w-auto{
+          width: auto !important;
+      }
+      .w-fill{
+        width: 100% !important;
+      }
+      .w-half-x{
+        width: calc(var(--standard-size) * 0.5) !important;
+      }
+      .w-1x{
+          width: calc(var(--standard-size) * 1) !important;
+      }
+      .w-1-n-half-x{
+        width: calc(var(--standard-size) * 1.5) !important;
+      }
+      .w-2x{
+          width: calc(var(--standard-size) * 2) !important;
+      }
+      .w-2-n-half-x{
+        width: calc(var(--standard-size) * 2.5) !important;
+      }
+      .w-3x{
+          width: calc(var(--standard-size) * 3) !important;
+      }
+      .w-3-n-half-x{
+        width: calc(var(--standard-size) * 3.5) !important;
+      }
+      .w-4x{
+          width: calc(var(--standard-size) * 4) !important;
+      }
+      .w-4-n-half-x{
+        width: calc(var(--standard-size) * 4.5) !important;
+      }
+      .w-5x{
+          width: calc(var(--standard-size) * 5) !important;
+      }
+      .w-5-n-half-x{
+        width: calc(var(--standard-size) * 5.5) !important;
+      }
+      .w-6x{
+          width: calc(var(--standard-size) * 6) !important;
+      }
+      .w-6-n-half-x{
+        width: calc(var(--standard-size) * 6.5) !important;
+      }
+      .w-7x{
+          width: calc(var(--standard-size) * 7) !important;
+      }
+      .w-7-n-half-x{
+        width: calc(var(--standard-size) * 7.5) !important;
+      }
+      .w-8x{
+          width: calc(var(--standard-size) * 8) !important;
+      }
+      .w-8-n-half-x{
+        width: calc(var(--standard-size) * 8.5) !important;
+      }
+      .w-9x{
+          width: calc(var(--standard-size) * 9) !important;
+      }
+      .w-9-n-half-x{
+        width: calc(var(--standard-size) * 9.5) !important;
+      }
+      .w-10x{
+          width: calc(var(--standard-size) * 10) !important;
+      }
+      .w-10-n-half-x{
+        width: calc(var(--standard-size) * 10.5) !important;
+      }
+      .w-11x{
+          width: calc(var(--standard-size) * 11) !important;
+      }
+      .w-11-n-half-x{
+        width: calc(var(--standard-size) * 11.5) !important;
+      }
+      .w-12x{
+          width: calc(var(--standard-size) * 12) !important;
+      }
+      .w-12-n-half-x{
+        width: calc(var(--standard-size) * 12.5) !important;
+      }
+      .w-13x{
+          width: calc(var(--standard-size) * 13) !important;
+      }
+      .w-13-n-half-x{
+        width: calc(var(--standard-size) * 13.5) !important;
+      }
+      .w-14x{
+          width: calc(var(--standard-size) * 14) !important;
+      }
+      .w-14-n-half-x{
+        width: calc(var(--standard-size) * 14.5) !important;
+      }
+      .w-15x{
+          width: calc(var(--standard-size) * 15) !important;
+      }
+      .w-15-n-half-x{
+        width: calc(var(--standard-size) * 15.5) !important;
+      }
+      .w-16x{
+          width: calc(var(--standard-size) * 16) !important;
+      }
+      .w-16-n-half-x{
+        width: calc(var(--standard-size) * 16.5) !important;
+      }
+      .w-17x{
+          width: calc(var(--standard-size) * 17) !important;
+      }
+      .w-17-n-half-x{
+        width: calc(var(--standard-size) * 17.5) !important;
+      }
+      .w-18x{
+          width: calc(var(--standard-size) * 18) !important;
+      }
+      .w-18-n-half-x{
+        width: calc(var(--standard-size) * 18.5) !important;
+      }
+      .w-19x{
+          width: calc(var(--standard-size) * 19) !important;
+      }
+      .w-19-n-half-x{
+        width: calc(var(--standard-size) * 19.5) !important;
+      }
+      .w-20x{
+          width: calc(var(--standard-size) * 20) !important;
+      }
+
+      .h-half-x{
+          height: calc(var(--standard-size) * 0.5) !important;
+      }
+      .h-1x{
+          height: calc(var(--standard-size) * 1) !important;
+      }
+      .h-1-n-half-x{
+        height: calc(var(--standard-size) * 1.5) !important;
+      }
+      .h-2x{
+          height: calc(var(--standard-size) * 2) !important;
+      }
+      .h-2-n-half-x{
+        height: calc(var(--standard-size) * 2.5) !important;
+      }
+      .h-3x{
+          height: calc(var(--standard-size) * 3) !important;
+      }
+      .h-3-n-half-x{
+        height: calc(var(--standard-size) * 3.5) !important;
+      }
+      .h-4x{
+          height: calc(var(--standard-size) * 4) !important;
+      }
+      .h-4-n-half-x{
+        height: calc(var(--standard-size) * 4.5) !important;
+      }
+      .h-5x{
+          height: calc(var(--standard-size) * 5) !important;
+      }
+      .h-5-n-half-x{
+        height: calc(var(--standard-size) * 5.5) !important;
+      }
+      .h-6x{
+          height: calc(var(--standard-size) * 6) !important;
+      }
+      .h-6-n-half-x{
+        height: calc(var(--standard-size) * 6.5) !important;
+      }
+      .h-7x{
+          height: calc(var(--standard-size) * 7) !important;
+      }
+      .h-7-n-half-x{
+        height: calc(var(--standard-size) * 7.5) !important;
+      }
+      .h-8x{
+          height: calc(var(--standard-size) * 8) !important;
+      }
+      .h-8-n-half-x{
+        height: calc(var(--standard-size) * 8.5) !important;
+      }
+      .h-9x{
+          height: calc(var(--standard-size) * 9) !important;
+      }
+      .h-9-n-half-x{
+        height: calc(var(--standard-size) * 9.5) !important;
+      }
+      .h-10x{
+          height: calc(var(--standard-size) * 10) !important;
+      }
+      .h-10-n-half-x{
+        height: calc(var(--standard-size) * 10.5) !important;
+      }
+      .h-11x{
+          height: calc(var(--standard-size) * 11) !important;
+      }
+      .h-11-n-half-x{
+        height: calc(var(--standard-size) * 11.5) !important;
+      }
+      .h-12x{
+          height: calc(var(--standard-size) * 12) !important;
+      }
+      .h-12-n-half-x{
+        height: calc(var(--standard-size) * 12.5) !important;
+      }
+      .h-13x{
+          height: calc(var(--standard-size) * 13) !important;
+      }
+      .h-13-n-half-x{
+        height: calc(var(--standard-size) * 13.5) !important;
+      }
+      .h-14x{
+          height: calc(var(--standard-size) * 14) !important;
+      }
+      .h-14-n-half-x{
+        height: calc(var(--standard-size) * 14.5) !important;
+      }
+      .h-15x{
+          height: calc(var(--standard-size) * 15) !important;
+      }
+      .h-15-n-half-x{
+        height: calc(var(--standard-size) * 15.5) !important;
+      }
+      .h-16x{
+          height: calc(var(--standard-size) * 16) !important;
+      }
+      .h-16-n-half-x{
+        height: calc(var(--standard-size) * 16.5) !important;
+      }
+      .h-17x{
+          height: calc(var(--standard-size) * 17) !important;
+      }
+      .h-17-n-half-x{
+        height: calc(var(--standard-size) * 17.5) !important;
+      }
+      .h-18x{
+          height: calc(var(--standard-size) * 18) !important;
+      }
+      .h-18-n-half-x{
+        height: calc(var(--standard-size) * 18.5) !important;
+      }
+      .h-19x{
+          height: calc(var(--standard-size) * 19) !important;
+      }
+      .h-19-n-half-x{
+        height: calc(var(--standard-size) * 19.5) !important;
+      }
+      .h-20x{
+          height: calc(var(--standard-size) * 20) !important;
+      }
+
+      /* Padding and Margin from 1 to 10 calculated by --spacing-size */
+      .p-1{
+        padding: calc(var(--spacing-size) * 1) !important;
+      }
+      .px-1{
+        padding-left: calc(var(--spacing-size) * 1) !important;
+        padding-right: calc(var(--spacing-size) * 1) !important;
+      }
+      .py-1{
+        padding-top: calc(var(--spacing-size) * 1) !important;
+        padding-bottom: calc(var(--spacing-size) * 1) !important;
+      }
+      .p-2{
+        padding: calc(var(--spacing-size) * 2) !important;
+      }
+      .px-2{
+        padding-left: calc(var(--spacing-size) * 2) !important;
+        padding-right: calc(var(--spacing-size) * 2) !important;
+      }
+      .py-2{
+        padding-top: calc(var(--spacing-size) * 2) !important;
+        padding-bottom: calc(var(--spacing-size) * 2) !important;
+      }
+      .p-3{
+        padding: calc(var(--spacing-size) * 3) !important;
+      }
+      .px-3{
+        padding-left: calc(var(--spacing-size) * 3) !important;
+        padding-right: calc(var(--spacing-size) * 3) !important;
+      }
+      .py-3{
+        padding-top: calc(var(--spacing-size) * 3) !important;
+        padding-bottom: calc(var(--spacing-size) * 3) !important;
+      }
+      .p-4{
+        padding: calc(var(--spacing-size) * 4) !important;
+      }
+      .px-4{
+        padding-left: calc(var(--spacing-size) * 4) !important;
+        padding-right: calc(var(--spacing-size) * 4) !important;
+      }
+      .py-4{
+        padding-top: calc(var(--spacing-size) * 4) !important;
+        padding-bottom: calc(var(--spacing-size) * 4) !important;
+      }
+      .p-5{
+        padding: calc(var(--spacing-size) * 5) !important;
+      }
+      .px-5{
+        padding-left: calc(var(--spacing-size) * 5) !important;
+        padding-right: calc(var(--spacing-size) * 5) !important;
+      }
+      .py-5{
+        padding-top: calc(var(--spacing-size) * 5) !important;
+        padding-bottom: calc(var(--spacing-size) * 5) !important;
+      }
+      .p-6{
+        padding: calc(var(--spacing-size) * 6) !important;
+      }
+      .px-6{
+        padding-left: calc(var(--spacing-size) * 6) !important;
+        padding-right: calc(var(--spacing-size) * 6) !important;
+      }
+      .py-6{
+        padding-top: calc(var(--spacing-size) * 6) !important;
+        padding-bottom: calc(var(--spacing-size) * 6) !important;
+      }
+      .p-7{
+        padding: calc(var(--spacing-size) * 7) !important;
+      }
+      .px-7{
+        padding-left: calc(var(--spacing-size) * 7) !important;
+        padding-right: calc(var(--spacing-size) * 7) !important;
+      }
+      .py-7{
+        padding-top: calc(var(--spacing-size) * 7) !important;
+        padding-bottom: calc(var(--spacing-size) * 7) !important;
+      }
+      .p-8{
+        padding: calc(var(--spacing-size) * 8) !important;
+      }
+      .px-8{
+        padding-left: calc(var(--spacing-size) * 8) !important;
+        padding-right: calc(var(--spacing-size) * 8) !important;
+      }
+      .py-8{
+        padding-top: calc(var(--spacing-size) * 8) !important;
+        padding-bottom: calc(var(--spacing-size) * 8) !important;
+      }
+      .p-9{
+        padding: calc(var(--spacing-size) * 9) !important;
+      }
+      .px-9{
+        padding-left: calc(var(--spacing-size) * 9) !important;
+        padding-right: calc(var(--spacing-size) * 9) !important;
+      }
+      .py-9{
+        padding-top: calc(var(--spacing-size) * 9) !important;
+        padding-bottom: calc(var(--spacing-size) * 9) !important;
+      }
+      .p-10{
+        padding: calc(var(--spacing-size) * 10) !important;
+      }
+      .px-10{
+        padding-left: calc(var(--spacing-size) * 10) !important;
+        padding-right: calc(var(--spacing-size) * 10) !important;
+      }
+      .py-10{
+        padding-top: calc(var(--spacing-size) * 10) !important;
+        padding-bottom: calc(var(--spacing-size) * 10) !important;
+      }
+      .m-1{
+        margin: calc(var(--spacing-size) * 1) !important;
+      }
+      .mx-1{
+        margin-left: calc(var(--spacing-size) * 1) !important;
+        margin-right: calc(var(--spacing-size) * 1) !important;
+      }
+      .my-1{
+        margin-top: calc(var(--spacing-size) * 1) !important;
+        margin-bottom: calc(var(--spacing-size) * 1) !important;
+      }
+      .m-2{
+        margin: calc(var(--spacing-size) * 2) !important;
+      }
+      .mx-2{
+        margin-left: calc(var(--spacing-size) * 2) !important;
+        margin-right: calc(var(--spacing-size) * 2) !important;
+      }
+      .my-2{
+        margin-top: calc(var(--spacing-size) * 2) !important;
+        margin-bottom: calc(var(--spacing-size) * 2) !important;
+      }
+      .m-3{
+        margin: calc(var(--spacing-size) * 3) !important;
+      }
+      .mx-3{
+        margin-left: calc(var(--spacing-size) * 3) !important;
+        margin-right: calc(var(--spacing-size) * 3) !important;
+      }
+      .my-3{
+        margin-top: calc(var(--spacing-size) * 3) !important;
+        margin-bottom: calc(var(--spacing-size) * 3) !important;
+      }
+      .m-4{
+        margin: calc(var(--spacing-size) * 4) !important;
+      }
+      .mx-4{
+        margin-left: calc(var(--spacing-size) * 4) !important;
+        margin-right: calc(var(--spacing-size) * 4) !important;
+      }
+      .my-4{
+        margin-top: calc(var(--spacing-size) * 4) !important;
+        margin-bottom: calc(var(--spacing-size) * 4) !important;
+      }
+      .m-5{
+        margin: calc(var(--spacing-size) * 5) !important;
+      }
+      .mx-5{
+        margin-left: calc(var(--spacing-size) * 5) !important;
+        margin-right: calc(var(--spacing-size) * 5) !important;
+      }
+      .my-5{
+        margin-top: calc(var(--spacing-size) * 5) !important;
+        margin-bottom: calc(var(--spacing-size) * 5) !important;
+      }
+      .m-6{
+        margin: calc(var(--spacing-size) * 6) !important;
+      }
+      .mx-6{
+        margin-left: calc(var(--spacing-size) * 6) !important;
+        margin-right: calc(var(--spacing-size) * 6) !important;
+      }
+      .my-6{
+        margin-top: calc(var(--spacing-size) * 6) !important;
+        margin-bottom: calc(var(--spacing-size) * 6) !important;
+      }
+      .m-7{
+        margin: calc(var(--spacing-size) * 7) !important;
+      }
+      .mx-7{
+        margin-left: calc(var(--spacing-size) * 7) !important;
+        margin-right: calc(var(--spacing-size) * 7) !important;
+      }
+      .my-7{
+        margin-top: calc(var(--spacing-size) * 7) !important;
+        margin-bottom: calc(var(--spacing-size) * 7) !important;
+      }
+      .m-8{
+        margin: calc(var(--spacing-size) * 8) !important;
+      }
+      .mx-8{
+        margin-left: calc(var(--spacing-size) * 8) !important;
+        margin-right: calc(var(--spacing-size) * 8) !important;
+      }
+      .my-8{
+        margin-top: calc(var(--spacing-size) * 8) !important;
+        margin-bottom: calc(var(--spacing-size) * 8) !important;
+      }
+      .m-9{
+        margin: calc(var(--spacing-size) * 9) !important;
+      }
+      .mx-9{
+        margin-left: calc(var(--spacing-size) * 9) !important;
+        margin-right: calc(var(--spacing-size) * 9) !important;
+      }
+      .my-9{
+        margin-top: calc(var(--spacing-size) * 9) !important;
+        margin-bottom: calc(var(--spacing-size) * 9) !important;
+      }
+      .m-10{
+        margin: calc(var(--spacing-size) * 10) !important;
+      }
+      .mx-10{
+        margin-left: calc(var(--spacing-size) * 10) !important;
+        margin-right: calc(var(--spacing-size) * 10) !important;
+      }
+      .my-10{
+        margin-top: calc(var(--spacing-size) * 10) !important;
+        margin-bottom: calc(var(--spacing-size) * 10) !important;
+      }
+
+      /* General Style */
+      .align-top{
+        vertical-align: top;
+      }
+      .align-bottom{
+        vertical-align: bottom;
+      }
+      .align-middle{
+        vertical-align: middle;
+      }
+      
+      .text-center{
+        text-align: center !important;
+      }
+      .text-right{
+        text-align: right !important;
+      }
+      .text-left{
+        text-align: left !important;
+      }
+      .float-right{
+        float: right !important;
+      }
+      .text-top{
+        vertical-align: top !important;
+      }
+      .text-mid{
+        vertical-align: middle !important;
+      }
+      .text-bottom{
+        vertical-align: bottom !important;
+      }
+      .m-0-auto{
+        margin: 0 auto !important;
+      }
+
+      .d-none{
+        display: none !important;
+        visibility: hidden !important;
+      }
+      .bs-thin{
+        border-width: var(--thin-border-size) !important;
+      }
+      .bs-thick{
+        border-width: var(--thick-border-size) !important;
+      }
+
+      .size-50pc{
+        width: 50% !important;
+        height: 50% !important;
+      }
+
+      /* Flat tooltip using data-tooltip only */
+      [data-tooltip] {
+        position: relative;
+      }
+
+      /* Tooltip bubble */
+      [data-tooltip]::after {
+        content: attr(data-tooltip);
+        position: absolute;
+        bottom: calc(100% - 8px);
+        left: 50%;
+        transform: translateX(-50%);
+
+        min-width: max-content;
+        max-width: 240px;
+        padding: 6px 10px;
+
+        background-color: #1B5875;
+        color: #ffffff;
+        font-size: 12px;
+        line-height: 1.4;
+        text-align: center;
+        white-space: normal;
+
+        border-radius: 4px;
+
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transition: opacity 0.12s ease;
+        z-index: 9999;
+      }
+
+      /* Flat arrow */
+      [data-tooltip]::before {
+        content: "";
+        position: absolute;
+        bottom: calc(100% - 12px);
+        left: 50%;
+        transform: translateX(-50%);
+
+        width: 0;
+        height: 0;
+        border-left: 5px solid transparent;
+        border-right: 5px solid transparent;
+        border-top: 5px solid #1B5875;
+
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transition: opacity 0.12s ease;
+        z-index: 9999;
+      }
+
+      /* Show only on hover */
+      [data-tooltip]:hover::after,
+      [data-tooltip]:hover::before {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      /* SAD Box */
+      .sad-box-title{
+        font-weight: 500;
+        font-size: var(--default-font-size);
+      }
+      .sad-box-text{
+        font-weight: 400;
+        font-size: var(--default-font-size);
+      }
+
+      .sad-box{
+        border: var(--thick-border);
+        /* padding: var(--spacing-size); */
+        margin: var(--spacing-size); /* Temporary spacing for layout */
+      }
+      .sad-box.no-border{
+        border: none;
+      }.sad-box.thin-border{
+        border: var(--thin-border);
+      }
+      .placeholder.no-border{
+        border: none !important;
+      }
+
+      table.sad-box > tbody > tr > td{
+        /* padding: var(--spacing-size); */
+        height: var(--standard-size);
+        vertical-align: bottom;
+      }
+      table.sad-box > tbody > tr > td > *{
+        margin: var(--spacing-size);
+      }
+      table.sad-box{
+        border-collapse: collapse;
+      }
+      .sad-box .placeholder{
+        border-bottom: var(--secondary-border);
+        padding: var(--spacing-size);
+        text-align: center;
+      }
+      .sad-box .placeholder-checkbox{
+        border: var(--default-border);
+        padding: var(--spacing-size);
+        width: var(--compact-size);
+        height: var(--compact-size);
+        vertical-align: middle;
+        text-align: center;
+        font-size: var(--compact-font-size);
+        float: right;
+      }
+      .sad-box .placeholder-free-box{
+        border: var(--default-border);
+        padding: var(--spacing-size);
+        vertical-align: middle;
+        text-align: center;
+        float: right;
+      }
+      .placeholder.left:has(> span) {
+        text-align: left;
+      }
+      .placeholder.right:has(> span) {
+        text-align: right;
+      }
+      .placeholder-checkbox.center{
+        float: none;
+        margin: 0 auto;
+      }
+      .sad-box > tbody > tr > td.color{
+        background-color: var(--accent-background-light);
+      }
+      .sad-box > tbody > tr > td.b-left{
+        border-left: var(--thick-border);
+      }
+      .sad-box > tbody > tr > td.b-right{
+        border-right: var(--thick-border);
+      }
+      .sad-box > tbody > tr > td.b-top{
+        border-top: var(--thick-border);
+      }
+      .sad-box > tbody > tr > td.b-bottom{
+        border-bottom: var(--thick-border);
+      }
+      .button-svg {
+        width: 20px;
+        height: 20px;
+        padding: var(--spacing-size);
+        background: var(--accent-background-light);
+        border: var(--thin-border);
+        border-radius: 4px;
+      }
+
+    </style>
+  </head>
+  <body class="">
+    <!-- CONTENT -->
+  </body>
+</html>

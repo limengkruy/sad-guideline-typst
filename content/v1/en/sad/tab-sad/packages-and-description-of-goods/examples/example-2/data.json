@@ -1,0 +1,12 @@
+{
+  "component": "component-sad-tab-sad-packages-and-description-of-goods",
+  "data": {
+    "package-code": "CT",
+    "package-name": "Cartons",
+    "number-of-package": 200,
+    "description-of-goods": "Fortified powdered milk drink mix, 20 x 400 g per carton",
+    "mark-and-number-package-1": "THAF/PPN",
+    "mark-and-number-package-2": "CT-0301..CT-0500",
+    "commercial-description-of-goods": "Folokid brand, packaged for direct retail sale"
+  }
+}

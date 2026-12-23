@@ -1,0 +1,3 @@
+### Example 3: Intentional Validation Error - Incompatible Export Model and Import Procedure
+
+In this invalid scenario, the declarant selects `EX` (Export) in **Declaration Model (Sub-box 1)**, pairs it with `4` (Entry for Home Use, which is strictly an import procedure) in **General Procedure Code (Sub-box 2)**, and also enters `T1` in **Transit/Sub-Model Code (Sub-box 3)**. ASYCUDA World rejects this entry immediately because export declarations (`EX`) only permit general procedure codes `1`, `2`, or `3` and do not allow a transit sub-model code in Sub-box 3. To correct an outright export declaration, the declarant must change **General Procedure Code (Sub-box 2)** to `1` and clear **Transit/Sub-Model Code (Sub-box 3)** (`""`).

@@ -1,0 +1,62 @@
+{
+  "component": "component-sad-tab-assessment-notice-assessment-notice",
+  "data": {
+    "item-taxes": [
+      {
+        "tax-code": "COP",
+        "tax-amount": 1000000,
+        "tax-description": "Customs duty on Other Products"
+      },
+      {
+        "tax-code": "SOP",
+        "tax-amount": 1800000,
+        "tax-description": "Special tax on Other Products"
+      },
+      {
+        "tax-code": "VOP",
+        "tax-amount": 900000,
+        "tax-description": "VAT on Other Products"
+      }
+    ],
+    "company-code": "K00523456789",
+    "company-name": "Cambodia International Import Export Co., Ltd.\n#123E0, St.210, Phum 16, Sangkat Phsar Deumkor, Khan Toul Kork, Phnom Penh",
+    "global-taxes": [
+      {
+        "tax-code": "CDO",
+        "tax-amount": 15000,
+        "tax-description": "Customs Declaration Fee (>=1000USD)"
+      }
+    ],
+    "receipt-date": "25/03/2026",
+    "total-general": 3715000,
+    "declarant-code": "K00523456789",
+    "declarant-name": "Cambodia International Import Export Co., Ltd.\n#123E0, St.210, Phum 16, Sangkat Phsar Deumkor, Khan Toul Kork, Phnom Penh",
+    "general-regime": "4",
+    "receipt-number": 852,
+    "receipt-serial": "R",
+    "statement-date": "",
+    "accounting-code": "",
+    "assessment-date": "25/03/2026",
+    "assessment-year": 2026,
+    "mode-of-payment": "E-PAYMENT",
+    "number-of-items": 2,
+    "statement-number": "",
+    "statement-serial": "",
+    "assessment-number": 784,
+    "assessment-serial": "A",
+    "post-entry-number": 0,
+    "registration-date": "19/03/2026",
+    "registration-year": 2026,
+    "total-items-taxes": 3700000,
+    "total-global-taxes": 15000,
+    "customs-office-code": "SVR11",
+    "customs-office-name": "Bavet CEO",
+    "registration-number": 1540,
+    "registration-serial": "I",
+    "model-of-declaration": "IM",
+    "situation-of-payment": "paid:",
+    "declarant-reference-year": 2026,
+    "declarant-reference-number": "IE062/2026",
+    "amount-for-situation-of-payment": 3715000
+  }
+}

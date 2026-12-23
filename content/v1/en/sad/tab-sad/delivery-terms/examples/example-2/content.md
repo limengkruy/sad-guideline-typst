@@ -1,0 +1,3 @@
+### Example 2: `FOB` Import from a Foreign Port Requiring Freight and Insurance Additions
+
+A Cambodian importer buys raw materials priced on `FOB Shenzhen` terms, where the buyer arranges and pays separately for ocean freight from Shenzhen to Sihanoukville and cargo insurance. The declarant selects `"FOB"` in **Incoterms Code (Sub-box 1)**, enters `"Shenzhen"` in **Named Place of Delivery (Sub-box 2)**, and selects `2` (Place outside Cambodia) in **Situation Code (Sub-box 3)**. ASYCUDA World transfers `"FOB"` to the `Valuation Note` tab and requires the declarant to enter the external freight and insurance charges so that the full CIF customs value is calculated in Box 46.

@@ -1,1 +1,5 @@
 /*.pdf
+__pycache__/
+/content/_conv-test/
+scripts/exported-data/*
+/scripts/exported-data

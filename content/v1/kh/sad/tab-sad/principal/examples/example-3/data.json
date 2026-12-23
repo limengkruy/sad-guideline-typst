@@ -1,0 +1,10 @@
+{
+  "component": "component-sad-tab-sad-principal",
+  "data": {
+    "principal-transit-code": "",
+    "principal-transit-name": "",
+    "date-of-signature-of-transit": "",
+    "place-of-signature-of-transit": "",
+    "representative-of-principal-for-transit": ""
+  }
+}

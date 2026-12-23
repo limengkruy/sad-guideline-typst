@@ -1,0 +1,17 @@
+{
+  "component": "component-sad-tab-sad-office-of-lodgement-destination",
+  "data": {
+    "manifest": "2025 KHKOS 1043",
+    "office-code": "KHKOS",
+    "office-name": "Sihanoukville Autonomous Port Customs and Excise Office",
+    "arrival-date": "19/03/2026",
+    "register-date": "19/03/2026",
+    "pre-lodged-date": "",
+    "pre-lodged-flag": false,
+    "register-number": 15421,
+    "register-serial": "C",
+    "pre-lodged-number": 1,
+    "pre-lodged-serial": "",
+    "arrival-departure-flag": true
+  }
+}

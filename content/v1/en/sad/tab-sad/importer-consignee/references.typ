@@ -1,0 +1,5 @@
++ #strong[Law on Customs of the Kingdom of Cambodia (2007):] Promulgated by Royal Kram No. NS/RKM/0707/017 dated 20 July 2007 --- Articles 29--34 (responsibilities of the importer and declarant) and Articles 51--58 (10-year recordkeeping obligation for Post-Clearance Audit).
++ #strong[Prakas No. 1447 MEF.BK (dated 26 December 2007):] Issued by the Ministry of Economy and Finance (MEF) on #emph[Provisions and Procedures on Customs Declaration], Appendix A, Box 8 (#emph[Importer/Consignee]) completion rules.
++ #strong[Instruction No. 1308 GDCE (dated 24 November 2009):] Issued by the General Department of Customs and Excise of Cambodia (GDCE) on #emph[Detailed Procedures and Responsibilities in Functioning Customs Declarations (SAD) through Electronic Means].
++ #strong[Prakas No. 452 MEF.GDCE (dated 24 April 2013) & Subsequent AEO Directives:] Governing the #emph[Best Trader Incentive Mechanism (BTIM)] and #emph[Authorized Economic Operator (AEO)] accreditation codes (`ACR Type` and `ACR Code`).
++ #strong[GDCE / GDT Taxpayer Identification Number (TIN) Registry:] Official trader master file linked to ASYCUDA World and the Cambodia National Single Window (CNSW).

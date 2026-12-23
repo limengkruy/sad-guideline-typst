@@ -2,8 +2,10 @@
 
 #import "part/segment-01.typ": content as segment-01
 
-#let title = "ផ្នែកត្រួតពិនិត្យ"
-#let body = []
+#let node = "sad/tab-selectivity-control"
+#let meta = node-meta(node)
+#let title = meta.title
+#let body = node-md(node, "introduction")
 #let content = [
   == #{title}
   #body

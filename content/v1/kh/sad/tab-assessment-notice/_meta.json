@@ -1,0 +1,18 @@
+{
+  "code": "tab-assessment-notice",
+  "title": "ផ្ទាំងសេចក្តីជូនដំណឹងពីការកំណត់ពន្ធនិងអាករ",
+  "type": "tab",
+  "parent": "sad",
+  "order": 2,
+  "children": [
+    "sad/tab-assessment-notice/assessment-notice"
+  ],
+  "path": "sad/tab-assessment-notice",
+  "files": {
+    "introduction": [
+      "introduction.md",
+      "introduction.txt",
+      "introduction.typ"
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+Example 1: Standard Importation for Home Consumption
+
+A Cambodian trading company imports electronics for domestic sale in the local market. The declarant selects IM in Declaration Model (Sub-box 1) and 4 in General Procedure Code (Sub-box 2), forming the standard IM 4 (Entry for Home Use) declaration model. Because the goods are being cleared directly into domestic circulation rather than moving under customs transit, Transit/Sub-Model Code (Sub-box 3) is left empty (""). This configuration enables standard CIF valuation and full duty and tax calculation in Box 47, and requires a 4xxx extended procedure code (such as 4000) in Box 37.
