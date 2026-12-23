@@ -1,0 +1,3 @@
+Example 1: Standard Commercial Import for Home Consumption (IM 4) Settled via Electronic Payment (PAID)
+
+Scenario: An importer (K001-901234567, CAMBODIA GLOBAL TRADING CO., LTD.) lodges an IM 4 declaration at Sihanoukville Autonomous Port Customs Branch (KHKOS) for 2 commodity items (ceramic tiles and steel fittings). The declaration is registered as C-45812 and assessed as A-45790 on 15/10/2026. Item duties and taxes total 32,794,200 KHR and global fees (CPF + SCF) total 188,000 KHR, yielding a grand total of 32,982,200 KHR, which is paid via E-PAYMENT (Receipt R-88310).

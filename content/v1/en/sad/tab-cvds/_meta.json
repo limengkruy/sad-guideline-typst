@@ -1,0 +1,18 @@
+{
+  "code": "tab-cvds",
+  "title": "CVDS",
+  "type": "tab",
+  "parent": "sad",
+  "order": 10,
+  "children": [
+    "sad/tab-cvds/cvds"
+  ],
+  "path": "sad/tab-cvds",
+  "files": {
+    "introduction": [
+      "introduction.md",
+      "introduction.txt",
+      "introduction.typ"
+    ]
+  }
+}

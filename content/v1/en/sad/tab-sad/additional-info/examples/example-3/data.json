@@ -1,0 +1,14 @@
+{
+  "component": "component-sad-tab-sad-additional-info",
+  "data": {
+    "free-text": "Original commercial invoice attached.",
+    "deducted-value": 2.0,
+    "reserved-field": "",
+    "deducted-quantity": 2.0,
+    "value-detail-item": "",
+    "attached-document-code": "INV",
+    "license-reference-number": "",
+    "additional-warehouse-code": "",
+    "previous-document-reference": "INV-2025-004184"
+  }
+}

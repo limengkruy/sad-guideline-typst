@@ -1,0 +1,1 @@
+Box `32 - Item Number` uses standard sequential positive integers (`1`, `2`, `3`, ...) rather than an external reference code list. Each integer uniquely identifies one commodity item block (`Boxes 31–49`) within the declaration and serves as the line reference key across all supporting tabs in ASYCUDA World.

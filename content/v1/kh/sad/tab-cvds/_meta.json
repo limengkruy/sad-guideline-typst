@@ -1,0 +1,18 @@
+{
+  "code": "tab-cvds",
+  "title": "ផ្ទាំងប្រព័ន្ធទិន្នន័យតម្លៃគិតពន្ធ",
+  "type": "tab",
+  "parent": "sad",
+  "order": 10,
+  "children": [
+    "sad/tab-cvds/cvds"
+  ],
+  "path": "sad/tab-cvds",
+  "files": {
+    "introduction": [
+      "introduction.md",
+      "introduction.txt",
+      "introduction.typ"
+    ]
+  }
+}

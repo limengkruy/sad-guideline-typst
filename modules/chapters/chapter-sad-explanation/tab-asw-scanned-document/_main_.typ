@@ -4,8 +4,10 @@
 #import "part/general-segment.typ": content as general-segment
 #import "part/item.typ": content as item
 
-#let title = "ផ្នែកឯកសារភ្ជាប់ប្រព័ន្ធបញ្ជរតែមួយជាតិ"
-#let body = "ផ្នែកតម្លៃ"
+#let node = "sad/tab-asw-scanned-document"
+#let meta = node-meta(node)
+#let title = meta.title
+#let body = node-md(node, "introduction")
 #let content = [
   == #{title}
   #body

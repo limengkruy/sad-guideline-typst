@@ -1,0 +1,18 @@
+{
+  "code": "tab-valuation-note",
+  "title": "Valuation Note",
+  "type": "tab",
+  "parent": "sad",
+  "order": 1,
+  "children": [
+    "sad/tab-valuation-note/valuation-note-general-segment"
+  ],
+  "path": "sad/tab-valuation-note",
+  "files": {
+    "introduction": [
+      "introduction.md",
+      "introduction.txt",
+      "introduction.typ"
+    ]
+  }
+}

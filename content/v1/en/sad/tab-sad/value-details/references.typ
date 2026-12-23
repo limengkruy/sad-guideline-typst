@@ -1,0 +1,5 @@
++ #strong[Law on Customs (2007):] Preah Reach Kram No. NS/RKM/0707/017 dated 20 July 2007 --- Article 21 (Determination of Customs Value of Imported Goods on a CIF basis) and Article 29 (Customs Declaration).
++ #strong[Prakas No. 387 MEF.CD (dated 22 May 2008) & Prakas No. 776 MEF.CD:] #emph[Prakas on Customs Valuation on Imported Goods], issued by the Ministry of Economy and Finance --- Rules governing mandatory additions (freight, insurance, loading/handling, royalties, assists) and allowable deductions from the transaction value.
++ #strong[Prakas No. 1447 MEF.BK (dated 26 December 2007):] #emph[Prakas on Provisions and Procedures on Customs Declaration], Appendix A --- Box 12 (`Value Details`) and Valuation Note linkage.
++ #strong[Instruction No. 1308 GDCE (dated 24 November 2009):] #emph[Detailed Procedures and Responsibilities in Functioning Customs Declarations (SAD) through Electronic Means] --- Automated calculation of Box 12 from the ASYCUDA World Valuation Note.
++ #strong[WTO Agreement on Implementation of Article VII of the GATT 1994 (WTO Customs Valuation Agreement):] Article 8 (Adjustments to Price Actually Paid or Payable).

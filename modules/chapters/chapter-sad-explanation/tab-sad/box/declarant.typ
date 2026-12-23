@@ -1,28 +1,17 @@
 #import "../../../../../lib/sad-box.typ": *
 
-#let title = [ប្រអប់ទី១៤ - ប្រតិវេទករ/អ្នកតំណាង]
-#let overview = [
-  #text(tracking:0.02em)[
-    ប្រតិវេទករ ជាអ្នកបំពេញបែបបទ និងចុះហត្ថលេខាលើប្រតិវេទន៍គយ ក្នុងនាមខ្លួនឯង ឬតំណាងឱ្យម្ចាស់ទំនិញ ដែលនឹងត្រូវទទួលខុសត្រូវចំពោះមុខច្បាប់។ ប្រតិវេទករអាចជាជើងសារគយដែលបានទទួលការអនុញ្ញាតតាមផ្លូវច្បាប់ ដើម្បីធ្វើអាជីវកម្មបំពេញបែបបទបញ្ចេញទំនិញពីគយដោយផ្ទាល់ជាមួយរដ្ឋបាលគយក្នុងនាមម្ចាស់ទំនិញ។
-  ]
-]
-#let filling-condition = [#filling-condition-option.autocomplete]
-#let filling-method = [
-  នៅពេលប្រតិវេទករចូលប្រើប្រាស់គណនីប្រព័ន្ធស្វ័យប្រវត្តិកម្មគយ លេខ អ.ត.ប ឈ្មោះក្រុមហ៊ុន និងអាសយដ្ឋានរបស់ប្រតិវេទករ ឬជើងសារគយ នឹងត្រូវប្រព័ន្ធទាញយកមកបំពេញក្នុងប្រអប់នេះដោយស្វ័យប្រវត្តិ
-]
-#let cross-field = []
-#let reference-code = [កូដយោង #text(weight: "bold")[ឧបសម្ព័ន្ធ]]
-#let example = []
-#let common-error = [
-  កំហុសដែលកើតមានជាចំបង
-]
-#let note = [
-  ប្រតិវេទករត្រូវទទួលខុសត្រូវតាមផ្លូវច្បាប់លើភាពត្រឹមត្រូវនៃទិន្នន័យដែលបានបញ្ចូលក្នុងប្រតិវេទន៍គយ ព្រមទាំងភាពត្រឹមត្រូវនៃឯកសារភ្ជាប់ទាំងអស់។ ប្រសិនបើក្នុងលក្ខខណ្ឌជាការផ្ទេរសិទ្ទិ ឬជាតំណាង ត្រូវភ្ជាប់មកជាមួយលិខិតផ្ទេរសិទ្ធិ ដែលបានចុះហត្ថលេខាដោយម្ចាស់ទំនិញ។
-]
-#let reference-document = [
-  - ឯកសារយោងទី១
-  - ឯកសារយោងទី២
-]
+#let node = "sad/tab-sad/declarant"
+#let meta = node-meta(node)
+#let title = meta.title
+#let overview = node-md(node, "description-and-introduction")
+#let filling-condition = node-md(node, "filling-condition")
+#let filling-method = node-md(node, "filling-method-and-data-validation")
+#let cross-field = node-md(node, "cross-field-validation-rules")
+#let reference-code = node-md(node, "reference-codes-and-explanations")
+#let example = node-examples(node, draw: declarant-box)
+#let common-error = node-md(node, "common-errors")
+#let note = node-md(node, "notes")
+#let reference-document = node-md(node, "references")
 
 // ============ Content Generation ============
 

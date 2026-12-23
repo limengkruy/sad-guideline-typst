@@ -1,0 +1,56 @@
+{
+  "component": "component-sad-tab-attached-document-attached-document",
+  "data": {
+    "item-number": "",
+    "declarant-code": "L00123456789",
+    "declarant-name": "SOUTHEAST RETAIL CO., LTD.\n#123E0, St.210, Phum 16, Sangkat Phsar Deumkor, Khan Toul Kork, Phnom Penh",
+    "general-regime": "5",
+    "assessment-date": "25/03/2026",
+    "assessment-year": 2026,
+    "attachment-list": [
+      {
+        "item-no": 1,
+        "attachment-code": "CVVD",
+        "attachment-date": "17/03/2026",
+        "attachment-item-name": "",
+        "attachment-reference": "011-73829",
+        "attachment-description": "GDCE - Customs Value Verification Document",
+        "attachment-lpco-item-no": "",
+        "attachment-written-off-uom": "",
+        "attachment-written-off-amount": ""
+      },
+      {
+        "item-no": 1,
+        "attachment-code": "PER",
+        "attachment-date": "15/03/2026",
+        "attachment-item-name": "Cigarette AB",
+        "attachment-reference": "PRT20260315GDCE185644",
+        "attachment-description": "GDCE - Permit",
+        "attachment-lpco-item-no": "1",
+        "attachment-written-off-uom": "KGM",
+        "attachment-written-off-amount": 180
+      }
+    ],
+    "number-of-items": 2,
+    "assessment-number": 784,
+    "assessment-serial": "A",
+    "post-entry-number": "",
+    "registration-date": "19/03/2026",
+    "registration-year": 2026,
+    "customs-office-code": "PNH20",
+    "customs-office-name": "Dry Port Teng Lay CEO",
+    "registration-number": 15420,
+    "registration-serial": "I",
+    "model-of-declaration": "IM",
+    "attached-document-code": "",
+    "attached-document-date": "",
+    "declarant-reference-year": 2026,
+    "declarant-reference-number": "C2026042",
+    "attached-document-reference": "",
+    "attached-document-description": "",
+    "attached-document-license-item": "",
+    "attached-document-written-off-uom": "",
+    "attached-document-license-item-name": "",
+    "attached-document-written-off-amount": ""
+  }
+}

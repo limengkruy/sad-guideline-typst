@@ -1,0 +1,3 @@
+Under the international Single Administrative Document (SAD) convention and Prakas No. 1447 MEF.BK, Box 4 - Loading Lists was originally designed to allow traders to attach detailed commercial loading schedules instead of completing multiple paper SAD continuation sheets, particularly for customs transit (TT/TR / IM 8) or complex consolidated shipments.
+
+With the full implementation of ASYCUDA World across Cambodian customs offices, declarants itemize individual tariff lines electronically—often using spreadsheet or XML item import tools—which automatically populates 3 - Forms and 5 - Items. Consequently, Number of Loading Lists remains blank in the vast majority of standard import and export declarations unless a specific GDCE procedure instructs otherwise.

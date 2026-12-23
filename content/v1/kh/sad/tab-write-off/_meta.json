@@ -1,0 +1,18 @@
+{
+  "code": "tab-write-off",
+  "title": "ផ្ទាំងគ្រប់គ្រងការកាត់ចេញបរិមាណទំនិញ",
+  "type": "tab",
+  "parent": "sad",
+  "order": 11,
+  "children": [
+    "sad/tab-write-off/write-off"
+  ],
+  "path": "sad/tab-write-off",
+  "files": {
+    "introduction": [
+      "introduction.md",
+      "introduction.txt",
+      "introduction.typ"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
++ #strong[Prakas No. 1447 MEF.BK] (dated 26 December 2007) of the Ministry of Economy and Finance on the Implementation of the Single Administrative Document (SAD) --- Annex on #strong[Box D / Box I (Control by Office of Destination / Examination Results)].
++ #strong[Law on Customs] of the Kingdom of Cambodia (promulgated by Royal Kram No. NS/RKM/0707/017 dated 20 July 2007) --- #strong[Articles 43--45] (Customs Transit and Seals) and #strong[Articles 51--55] (Inspection of Goods, Examination Reports, and Release).
++ #strong[Prakas on Management of Customs Transit Procedures] issued by the Ministry of Economy and Finance / General Department of Customs and Excise of Cambodia (`GDCE`).
++ #strong[GDCE Operational Instructions on Risk Management, Selectivity Channels (Red, Yellow, Blue, Green), and Non-Intrusive X-Ray Inspection] --- General Department of Customs and Excise of Cambodia.
++ #strong[GDCE User Manual for ASYCUDA World (Selectivity Control Tab & Transit Destination Control)] --- General Department of Customs and Excise of Cambodia.

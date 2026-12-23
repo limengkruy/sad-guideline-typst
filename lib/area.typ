@@ -42,7 +42,12 @@
   [#checkmark]
 }
 
-#let gray-out-text(text_) = {
+// While true, placeholders render empty: example drawings filled from data
+// leave the fields they have no value for blank instead of showing "(n)".
+#let hide-placeholders = state("hide-placeholders", false)
+
+#let gray-out-text(text_) = context {
+  if hide-placeholders.get() { return }
   align(center)[
     #text(
       fill: luma(65%),

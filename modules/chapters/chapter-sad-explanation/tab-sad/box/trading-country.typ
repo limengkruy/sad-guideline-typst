@@ -1,35 +1,17 @@
 #import "../../../../../lib/sad-box.typ": *
 
-#let title = [ប្រអប់ទី១១ - ប្រទេសធ្វើពាណិជ្ជកម្ម]
-#let overview = [
-  #text(tracking:-0.0em)[
-    ប្រទេសធ្វើពាណិជ្ជកម្មសំដៅលើប្រទេសដែលភាគីដៃគូពាណិជ្ជកម្ម (អ្នកទិញ ឬអ្នកលក់) បានចុះបញ្ជីអាជីវកម្មស្របច្បាប់ ឬជាទីតាំងដែលវិក្កយបត្រពាណិជ្ជកម្មត្រូវបានចេញ និងធ្វើប្រតិបត្តិការទូទាត់ហិរញ្ញវត្ថុ។ ព័ត៌មាននេះមានសារៈសំខាន់ជាយុទ្ធសាស្ត្រក្នុងការជួយរដ្ឋបាលគយតាមដានខ្សែច្រវាក់ពាណិជ្ជកម្មអន្តរជាតិ ការផ្ទៀងផ្ទាត់លំហូររូបិយវត្ថុឆ្លងដែន និងការចងក្រងស្ថិតិជញ្ជីងពាណិជ្ជកម្មទ្វេភាគី ព្រមទាំងផ្តល់កិច្ចសម្រួលពាណិជ្ជកម្មដល់ធុរជនក្នុងការបំពេញអនុលោមភាពសារពើពន្ធលើប្រតិបត្តិការទិញលក់ទំនិញអន្តរជាតិ។
-  ]
-]
-#let filling-condition = [#filling-condition-option.optional]
-#let filling-method = [
-  ប្រតិវេទករត្រូវបំពេញកូដប្រទេស២តួអក្សរស្របតាមទីតាំងចុះបញ្ជីផ្លូវការរបស់ដៃគូរពាណិជ្ជកម្មដែលមានចែងលើវិក្កយបត្រពាណិជ្ជកម្ម
-]
-#let cross-field = []
-#let reference-code = text(tracking:-0.03em)[កូដប្រទេសត្រូវបានប្រើប្រាស់កូដស្តង់ដារ២តួអក្សរ #text(font: body-font-no-auto)[(ISO 3166-1 alpha-2)]]
-#let example = [
-  - ឧទាហរណ៍ទី១៖ ក្រុមហ៊ុនក្នុងប្រទេសកម្ពុជាទិញទំនិញពីក្រុមហ៊ុនក្នុងប្រទេសវៀតណាម និងដឹកជញ្ជូនចេញពីប្រទេសវៀតណាមដោយផ្ទាល់
-  #align(center)[#trading-country-box(country-code: "VN")]
-
-  - ឧទាហរណ៍ទី២៖ ក្រុមហ៊ុនក្នុងប្រទេសកម្ពុជាទិញទំនិញពីក្រុមហ៊ុនក្នុងប្រទេសចិន និងតែទំនិញត្រូវបានតំឡើងនិងដឹកជញ្ជូនចេញពីប្រទេសវៀតណាម
-  #align(center)[#trading-country-box(country-code: "CN")]
-]
-#let common-error = [
-  - ការច្រឡំរវាង ប្រទេសធ្វើពាណិជ្ជកម្ម (ប្រអប់ទី១១) និង ប្រទេសដើមកំណើតទំនិញ (ប្រអប់ទី៣៤) ឬ ប្រទេសបញ្ជូនចុងក្រោយ (ប្រអប់ទី១០)។
-  - #text(tracking:-0.04em)[ការបំពេញកូដប្រទេសតាមទីតាំងរោងចក្រផលិតទំនិញ ជំនួសឱ្យប្រទេសដែលចេញវិក្កយបត្រពាណិជ្ជកម្មពិតប្រាកដក្នុងករណីទិញលក់កាត់ភាគីទីបី]
-]
-#let note = [
-  ព័ត៌មានប្រទេសធ្វើពាណិជ្ជកម្មឆ្លុះបញ្ចាំងពីលំហូរប្រតិបត្តិការពាណិជ្ជកម្ម ខុសប្លែកពីព័ត៌មានប្រទេសមក/ទៅដល់ និងព័ត៌មានប្រទេសនាំចេញ ដែលឆ្លុះបញ្ចាំងពីលំហូរដឹកជញ្ជូនជាក់ស្តែង។
-]
-#let reference-document = [
-  - ឯកសារយោងទី១
-  - ឯកសារយោងទី២
-]
+#let node = "sad/tab-sad/trading-country"
+#let meta = node-meta(node)
+#let title = meta.title
+#let overview = node-md(node, "description-and-introduction")
+#let filling-condition = node-md(node, "filling-condition")
+#let filling-method = node-md(node, "filling-method-and-data-validation")
+#let cross-field = node-md(node, "cross-field-validation-rules")
+#let reference-code = node-md(node, "reference-codes-and-explanations")
+#let example = node-examples(node, draw: trading-country-box, rename: (region-code: "box_x"))
+#let common-error = node-md(node, "common-errors")
+#let note = node-md(node, "notes")
+#let reference-document = node-md(node, "references")
 
 // ============ Content Generation ============
 

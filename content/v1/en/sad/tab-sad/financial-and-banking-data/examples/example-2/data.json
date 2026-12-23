@@ -1,0 +1,11 @@
+{
+  "component": "component-sad-tab-sad-financial-and-banking-data",
+  "data": {
+    "bank-code": "ACLD",
+    "bank-name": "ACLEDA Bank Plc.",
+    "bank-branch-code": "0055",
+    "bank-file-number": "TT-2025-00813",
+    "term-of-payment-code": 2,
+    "term-of-payment-description": "Telegraphic transfer within 30 days of invoice"
+  }
+}

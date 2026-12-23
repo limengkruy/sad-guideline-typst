@@ -1,0 +1,3 @@
+Example 3: Intentional Validation Error - Invalid TIN and Incomplete Accreditation
+
+In this erroneous scenario for an import declaration, the declarant enters an unrecognized TIN ("INVALID-IMP-000") in Importer/Consignee Code (TIN) while leaving Importer Name & Address empty (""), and enters an Accreditation / ACR Code ("BTIM-KH-0042") without selecting the required Accreditation / ACR Type (""). ASYCUDA World rejects the submission because the TIN does not exist in the active GDCE trader database, Importer Name & Address cannot be blank, and an accreditation code cannot be validated without its corresponding accreditation type.

@@ -1,0 +1,2 @@
+=== Example 1: Standard Commercial Import by a TIN-Registered Enterprise
+When a registered Cambodian company imports commercial goods using its official TIN in Box 8 (`8 - Importer/Consignee`), #strong[9 - Occasional Consignee/Exporter] is not applicable. Accordingly, #strong[Financial Settlement Code], #strong[Nationality / Country Code], #strong[Identity Document Number], #strong[ID Validity / Expiry Date], and #strong[Occasional Trader Address & Info] are all left empty (`""`).

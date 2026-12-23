@@ -1,0 +1,13 @@
+ASYCUDA World enforces strict logical and mathematical consistency between 20 - Delivery Terms (Incoterms) and the valuation, transport, and geographical fields of the SAD:
+
+1. Internal Consistency across Sub-boxes 1, 2, and 3:
+   - Incoterms Code (Sub-box 1), Named Place of Delivery (Sub-box 2), and Situation Code (Sub-box 3) must be geographically coherent.
+   - On an import declaration (IM), if Incoterms Code (Sub-box 1) is FOB or EXW at a foreign port/factory (e.g., Named Place of Delivery (Sub-box 2) is "Shenzhen"), Situation Code (Sub-box 3) must be 2 (Place outside Cambodia). Conversely, if Incoterms Code (Sub-box 1) is CIF, CFR, CIP, or DAP at a Cambodian port/border (e.g., "Sihanoukville" or "Phnom Penh"), Situation Code (Sub-box 3) must be 1 (Place inside Cambodia).
+2. Direct Synchronization with the Valuation Note (tab-valuation-note):
+   - The Incoterms Code (Sub-box 1) and Named Place of Delivery (Sub-box 2) entered in Box 20 automatically carry over to the header of the Valuation Note (valuation-note-general-segment).
+   - Valuation Addition Logic:
+     - When Incoterms Code (Sub-box 1) on an import SAD is EXW, FCA, FAS, or FOB, the commercial invoice amount (Box 22) does not include international freight or insurance. ASYCUDA World therefore requires external freight and insurance costs to be entered in the Valuation Note to build up the statutory CIF customs value in Box 46.
+     - When Incoterms Code (Sub-box 1) is CFR or CPT (to the Cambodian border/port), international freight is already included in the invoice price, so only cargo insurance (and any applicable loading/handling adjustments) must be added in the Valuation Note.
+     - When Incoterms Code (Sub-box 1) is CIF or CIP (to the Cambodian border/port), both international freight and insurance are already included in the invoice amount in Box 22.
+3. Compatibility with Mode of Transport (Box 25 Mode of Transport at the Border): Maritime-only Incoterms (FAS, FOB, CFR, CIF) are designed for sea and inland waterway transport, whereas multimodal Incoterms (EXW, FCA, CPT, CIP, DAP, DPU, DDP) apply to air, road, rail, and multimodal shipments.
+4. Alignment with Attached Commercial Invoice (Attached Document Tab): Customs officers and the Customs Valuation Database System (CVDS) cross-verify Box 20 against the delivery term printed on the uploaded Commercial Invoice and Bill of Lading/Air Waybill (e.g., checking whether freight is marked Freight Prepaid for CIF/CFR or Freight Collect for FOB/EXW).

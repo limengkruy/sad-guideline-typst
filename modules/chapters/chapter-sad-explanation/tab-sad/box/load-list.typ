@@ -1,27 +1,17 @@
 #import "../../../../../lib/sad-box.typ": *
 
-#let title = [ប្រអប់ទី៤ - Load List]
-#let overview = [
-  #text(tracking:-0.02em)[ប្រអប់នេះប្រើប្រាស់សម្រាប់កត់ត្រាចំនួនសរុបនៃបញ្ជីផ្ទុកទំនិញ ឬសន្លឹកបញ្ជីលម្អិតទំនិញដែលត្រូវបានភ្ជាប់មកជាមួយប្រតិវេទន៍គយ ក្នុងករណីដែលទំនិញមានច្រើនមុខ និងមានការវេចខ្ចប់ស្មុគស្មាញ។] នៅក្នុងប្រព័ន្ធស្វ័យប្រវត្តកម្មទិន្នន័យគយ ព័ត៌មានក្នុងប្រអប់នេះដើរតួនាទីជាលេខយោងបច្ចេកទេសគាំទ្រដល់ការត្រួតពិនិត្យឯកសារ និងជួយរដ្ឋបាលគយផ្ទៀងផ្ទាត់រចនាសម្ព័ន្ធវេចខ្ចប់ជាក់ស្តែងជាមួយប្រព័ន្ធផ្ទុកទំនិញអេឡិចត្រូនិក ព្រមទាំងជួយធុរជនក្នុងការគ្រប់គ្រងបាច់ទំនិញធំៗឱ្យមានតម្លាភាព និងបង្កើនល្បឿននៃការផ្ទៀងផ្ទាត់ទំនិញនៅទីលាន។
-  
-]
-#let filling-condition = [#filling-condition-option.optional]
-#let filling-method = [
-  ប្រតិវេទករត្រូវវាយបញ្ចូលចំនួនសន្លឹកនៃបញ្ជីផ្ទុកទំនិញ ដែលបានភ្ជាប់មកជាមួយប្រតិវេទន៍គយនោះ
-]
-#let cross-field = []
-#let reference-code = []
-#let example = [
-  ឯកសារភ្ជាប់មានបញ្ជីផ្ទុកទំនិញលម្អិតចំនួន ២ សន្លឹកបន្ថែម។
-  #align(center)[#load-list-box(number-of-list:"2")]
-]
-#let common-error = [
-ការច្រឡំរវាងចំនួនសន្លឹកនៃបញ្ជីផ្ទុកទំនិញ ជាមួយនឹងចំនួនសន្លឹកនៃទម្រង់ប្រតិវេទន៍គយនៅក្នុងប្រអប់ទី៣
-]
-#let note = [
-  នីតិវិធីនៃការប្រកាសទំនិញតម្រូវឱ្យជើងសារគយបញ្ចូលរាល់មុខទំនិញនីមួយៗចូលទៅក្នុងផ្នែកព័ត៌មានមុខទំនិញផ្ទាល់តែម្តង ដូច្នេះប្រអប់ទី៤ នេះកម្រត្រូវបានតម្រូវឱ្យបំពេញណាស់ ហើយជាទូទៅត្រូវបានទុកឱ្យនៅទំនេរ លើកលែងតែមានការណែនាំជាក់លាក់ណាមួយសម្រាប់របបឆ្លងកាត់ ឬទំនិញគម្រោងពិសេស។
-]
-#let reference-document = []
+#let node = "sad/tab-sad/load-list"
+#let meta = node-meta(node)
+#let title = meta.title
+#let overview = node-md(node, "description-and-introduction")
+#let filling-condition = node-md(node, "filling-condition")
+#let filling-method = node-md(node, "filling-method-and-data-validation")
+#let cross-field = node-md(node, "cross-field-validation-rules")
+#let reference-code = node-md(node, "reference-codes-and-explanations")
+#let example = node-examples(node, draw: load-list-box)
+#let common-error = node-md(node, "common-errors")
+#let note = node-md(node, "notes")
+#let reference-document = node-md(node, "references")
 
 // ============ Content Generation ============
 

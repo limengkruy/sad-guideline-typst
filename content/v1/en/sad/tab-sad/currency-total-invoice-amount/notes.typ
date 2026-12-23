@@ -1,0 +1,5 @@
+Under Article 21 of the Law on Customs (2007) and Prakas No. 387 MEF.CD on Customs Valuation of Imported Goods, the primary basis for customs value is the #strong[Transaction Value]---that is, the price actually paid or payable for the goods when sold for export to Cambodia, adjusted as required in the `Valuation Note` (`tab-valuation-note`).
+
+Note that #strong[Total Commercial Invoice Amount (Sub-box 2)] in Box 22 records the total invoice price under the commercial delivery terms declared in Box 20 (`20 - Delivery Terms (Incoterms)`), whereas Box 46 (`Statistical/Customs Value`) records the final adjusted customs value converted into #strong[Cambodian Riel (`KHR`)] using the official customs exchange rate in Box 23 (`23 - Exchange Rate`).
+
+For consignments shipped without a commercial sale (such as free promotional samples, warranty replacement parts, charitable donations, or personal effects), the declarant must still declare a valid currency and positive customs valuation amount in Box 22 based on the pro-forma invoice, donor valuation certificate, or applicable WTO/GDCE valuation method (Methods 2--6).

@@ -1,0 +1,4 @@
+### Example 2: Occasional Import of Personal Household Effects by a Returning Resident
+
+A Cambodian citizen returning from overseas imports a shipment of personal household effects and a private vehicle on a one-off basis using the occasional importer code in Box 8. In **9 - Occasional Consignee/Exporter**, the declarant selects `"1"` in **Financial Settlement Code**, selects `"KH"` (Cambodia) in **Nationality / Country Code**, enters the individual's passport number `"N01548923"` in **Identity Document Number**, enters the passport expiration date `"14/08/2030"` in **ID Validity / Expiry Date**, and enters the person's full name, residential address, and phone number (`"SOK CHANTHA`\
+`House No. 45B, Street 310, Sangkat Boeung Keng Kang I, Khan Boeung Keng Kang, Phnom Penh, Tel: 012-345-678"`) in **Occasional Trader Address & Info**.

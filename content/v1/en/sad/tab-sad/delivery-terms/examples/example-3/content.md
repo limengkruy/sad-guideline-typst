@@ -1,0 +1,3 @@
+### Example 3: Intentional Validation Error - Invalid Incoterms Code, Missing Named Place, and Invalid Situation Code
+
+In this invalid scenario, the declarant enters a non-standard informal abbreviation (`"C&F"`) instead of `"CFR"` in **Incoterms Code (Sub-box 1)**, leaves **Named Place of Delivery (Sub-box 2)** empty (`""`), and enters `9` in **Situation Code (Sub-box 3)**. ASYCUDA World rejects the declaration because `"C&F"` is not a valid 3-letter ICC Incoterms code in the reference list, the named place of delivery cannot be blank when an Incoterms code is declared, and `9` is not a valid geographical situation code (`1` or `2`).

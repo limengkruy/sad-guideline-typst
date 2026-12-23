@@ -1,0 +1,4 @@
+1. **Law on Customs of the Kingdom of Cambodia (2007):** Promulgated by Royal Kram No. NS/RKM/0707/017 dated 20 July 2007 - Articles 21 (customs valuation including transport costs from the country of export) and Articles 29–34 (customs declaration requirements).
+2. **Prakas No. 1447 MEF.BK (dated 26 December 2007):** Issued by the Ministry of Economy and Finance (MEF) on *Provisions and Procedures on Customs Declaration*, Appendix A, Box 15 and Box 15a (*Country of Dispatch/Export*) completion instructions.
+3. **Instruction No. 1308 GDCE (dated 24 November 2009):** Issued by the General Department of Customs and Excise of Cambodia (GDCE) on *Detailed Procedures and Responsibilities in Functioning Customs Declarations (SAD) through Electronic Means*.
+4. **ISO 3166-1 Alpha-2 Country Code Standard:** Official two-letter country code table maintained in the GDCE ASYCUDA World system.

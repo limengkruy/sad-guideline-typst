@@ -1,0 +1,18 @@
+{
+  "code": "tab-attached-document",
+  "title": "Attached Documents",
+  "type": "tab",
+  "parent": "sad",
+  "order": 4,
+  "children": [
+    "sad/tab-attached-document/attached-document"
+  ],
+  "path": "sad/tab-attached-document",
+  "files": {
+    "introduction": [
+      "introduction.md",
+      "introduction.txt",
+      "introduction.typ"
+    ]
+  }
+}

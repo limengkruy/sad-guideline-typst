@@ -1,0 +1,30 @@
+{
+  "code": "sad",
+  "title": "Single Administrative Document (SAD)",
+  "type": "document",
+  "parent": null,
+  "order": 0,
+  "children": [
+    "sad/tab-sad",
+    "sad/tab-valuation-note",
+    "sad/tab-assessment-notice",
+    "sad/tab-information",
+    "sad/tab-attached-document",
+    "sad/tab-scanned-document",
+    "sad/tab-asw-scanned-document",
+    "sad/tab-containers",
+    "sad/tab-selectivity-control",
+    "sad/tab-vehicles",
+    "sad/tab-cvds",
+    "sad/tab-write-off",
+    "sad/tab-upload-file"
+  ],
+  "path": "sad",
+  "files": {
+    "introduction": [
+      "introduction.md",
+      "introduction.txt",
+      "introduction.typ"
+    ]
+  }
+}

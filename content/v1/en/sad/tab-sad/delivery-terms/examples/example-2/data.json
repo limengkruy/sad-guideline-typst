@@ -1,0 +1,8 @@
+{
+  "component": "component-sad-tab-sad-delivery-terms",
+  "data": {
+    "delivery-term-code": "CIF",
+    "delivery-term-place": "KHKOS",
+    "delivery-situation-code": 1
+  }
+}

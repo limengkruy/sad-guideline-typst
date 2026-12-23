@@ -1,0 +1,41 @@
+{
+  "component": "component-sad-tab-write-off-write-off",
+  "data": {
+    "declarant-code": "K00523456789",
+    "declarant-name": "Cambodia International Import Export Co., Ltd.\n#123E0, St.210, Phum 16, Sangkat Phsar Deumkor, Khan Toul Kork, Phnom Penh",
+    "general-regime": "4",
+    "write-off-list": [
+      {
+        "container": "MSCU123456",
+        "reference": "2026 X 1235",
+        "item-in-sad": "1",
+        "gross-weight": "1750",
+        "write-off-type": "ExitNote",
+        "number-of-packages": "250"
+      },
+      {
+        "container": "MSCU123456",
+        "reference": "2026 X 1240",
+        "item-in-sad": "1",
+        "gross-weight": "1750",
+        "write-off-type": "ExitNote",
+        "number-of-packages": "250"
+      }
+    ],
+    "assessment-date": "28/03/2026",
+    "assessment-year": 2026,
+    "number-of-items": 1,
+    "assessment-number": 789,
+    "assessment-serial": "A",
+    "post-entry-number": "",
+    "registration-date": "22/03/2026",
+    "registration-year": 2026,
+    "customs-office-code": "SVR11",
+    "customs-office-name": "Bavet CEO",
+    "registration-number": 1567,
+    "registration-serial": "I",
+    "model-of-declaration": "IM",
+    "declarant-reference-year": 2026,
+    "declarant-reference-number": "IE063/2026"
+  }
+}

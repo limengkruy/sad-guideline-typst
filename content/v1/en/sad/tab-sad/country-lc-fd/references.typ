@@ -1,0 +1,5 @@
++ #strong[Law on Customs of the Kingdom of Cambodia (2007):] Promulgated by Royal Kram No. NS/RKM/0707/017 dated 20 July 2007 --- Articles 29--34 governing customs declaration particulars and supporting transport documentation.
++ #strong[Prakas No. 1447 MEF.BK (dated 26 December 2007):] Issued by the Ministry of Economy and Finance (MEF) on #emph[Provisions and Procedures on Customs Declaration], Appendix A, Box 10 (#emph[Country of Last Consignment / First Destination]) completion instructions.
++ #strong[Instruction No. 1308 GDCE (dated 24 November 2009):] Issued by the General Department of Customs and Excise of Cambodia (GDCE) on #emph[Detailed Procedures and Responsibilities in Functioning Customs Declarations (SAD) through Electronic Means].
++ #strong[ISO 3166-1 Alpha-2 Country Code Standard:] Official two-letter country code table maintained in the GDCE ASYCUDA World system.
++ #strong[ASEAN Trade in Goods Agreement (ATIGA) & Bilateral/Regional FTA Operational Certification Procedures (OCP):] Rules governing Direct Consignment and transit/transshipment through third countries.

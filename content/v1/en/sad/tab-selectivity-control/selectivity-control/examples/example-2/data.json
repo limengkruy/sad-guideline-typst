@@ -1,0 +1,34 @@
+{
+  "component": "component-sad-tab-selectivity-control-selectivity-control",
+  "data": {
+    "control-list": [
+      {
+        "rule": "RSK-TH-011",
+        "channel": "Green",
+        "finding": "Documentary check passed; no physical inspection.",
+        "officer": "OFF-LONG-SA",
+        "released": "25/03/2025"
+      }
+    ],
+    "declarant-code": "K00123456790",
+    "declarant-name": "Kamimex Cambodia Ltd.",
+    "general-regime": "5",
+    "selected-color": "Green",
+    "assessment-date": "25/03/2026",
+    "assessment-year": 2026,
+    "number-of-items": 3,
+    "assessment-number": 785,
+    "assessment-serial": "C",
+    "post-entry-number": 1,
+    "re-routing-reason": "",
+    "registration-date": "19/03/2026",
+    "registration-year": 2026,
+    "customs-office-code": "KHKOS",
+    "customs-office-name": "Sihanoukville Autonomous Port Customs and Excise Office",
+    "registration-number": 15421,
+    "registration-serial": "C",
+    "model-of-declaration": "IM",
+    "declarant-reference-year": 2026,
+    "declarant-reference-number": "JOB-2025-0443"
+  }
+}

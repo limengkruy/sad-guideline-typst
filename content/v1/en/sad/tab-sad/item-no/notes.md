@@ -1,0 +1,3 @@
+When an import or export shipment is covered by an electronic Certificate of Origin (`ATIGA e-Form D` in **ASW Scanned Document**) or a Cambodia National Single Window (`CNSW`) permit / QIP Master List in **Write Off**, remember to distinguish between the SAD **Item Number** (`Box 32`) and the item line number on the external Certificate of Origin or QIP Master List. For example, SAD **Item Number** `1` in Box `32` might correspond to Line `15` on the importer's approved QIP Master List or Item `3` on the supplier's `e-Form D`.
+
+To simplify documentary verification in the Yellow and Red selectivity lanes, it is good practice to enter commodity items in the SAD Item Segment in the same order as they appear on the commercial invoice and packing list whenever practical.

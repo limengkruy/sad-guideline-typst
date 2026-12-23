@@ -1,0 +1,20 @@
+{
+  "code": "annexes",
+  "title": "ឧបសម្ព័ន្ធ",
+  "type": "document",
+  "parent": null,
+  "order": 1,
+  "children": [
+    "annexes/selection-criteria",
+    "annexes/incoterms",
+    "annexes/attached-document"
+  ],
+  "path": "annexes",
+  "files": {
+    "introduction": [
+      "introduction.md",
+      "introduction.txt",
+      "introduction.typ"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "component": "component-sad-tab-cvds-cvds",
+  "data": {
+    "approval-date": "24/03/2025",
+    "exporter-code": "TH0098765432",
+    "exporter-name": "Thai Agro Foods Co., Ltd.",
+    "importer-code": "K00123456789",
+    "importer-name": "Kamimex Cambodia Ltd.",
+    "approval-number": "CVDS/2025/0126",
+    "declaration-date": "19/03/2025",
+    "declaration-type": "IM",
+    "declaration-number": 15420,
+    "customs-office-code": "KHKOS",
+    "customs-office-name": "Sihanoukville Autonomous Port Customs and Excise Office",
+    "supporting-document-list": [
+      {
+        "amount": 26050000.0,
+        "reference": "CVDS-BM-2024-4412",
+        "description": "CVDS reference price, HS 1604.14, Q4/2024",
+        "record-type": "Benchmark"
+      },
+      {
+        "amount": 25515000.0,
+        "reference": "SC-2025-TH-077",
+        "description": "Annual supply contract Thai Agro / Kamimex",
+        "record-type": "Contract"
+      }
+    ],
+    "customs-clearance-office-code": "KHKOS",
+    "customs-clearance-office-name": "Sihanoukville Autonomous Port Customs and Excise Office"
+  }
+}

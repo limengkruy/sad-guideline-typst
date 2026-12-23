@@ -1,0 +1,16 @@
+{
+  "code": "tab-asw-scanned-document",
+  "title": "ASW Scanned Document",
+  "type": "tab",
+  "parent": "sad",
+  "order": 6,
+  "children": [],
+  "path": "sad/tab-asw-scanned-document",
+  "files": {
+    "introduction": [
+      "introduction.md",
+      "introduction.txt",
+      "introduction.typ"
+    ]
+  }
+}

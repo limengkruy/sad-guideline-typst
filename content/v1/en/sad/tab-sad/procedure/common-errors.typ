@@ -1,0 +1,14 @@
+#figure(
+  align(center)[#table(
+    columns: 5,
+    align: (left,left,left,left,left,),
+    table.header([\#], [Common Error], [Why It Happens], [System / Audit Impact], [Correct Practice],),
+    table.hline(),
+    [#strong[1]], [#strong[Using `4000` Instead of `4071` When Clearing Goods from a Bonded Warehouse]], [Declarant copies a direct import template (`4000`) for cargo that was previously placed in a customs bonded warehouse under `7100`.], [Failure to acquit the open `7100` warehouse stock record in #strong[Box 40]\; the bonded warehouse remains liable for unacquitted inventory and penalties.], [Always declare `4071` in `Extended Procedure Code (4-digit)`, populate the warehouse code in #strong[Box 49], and link the original `7100` SAD registration number in #strong[Box 40].],
+    [#strong[2]], [#strong[Mismatch Between Box 1 Declaration Model and Box 37 First Digit]], [Selecting `IM 4` in #strong[Box 1] while entering `5100` or `7100` in #strong[Box 37].], [Immediate ASYCUDA World validation error blocking registration.], [Ensure the first digit of `Extended Procedure Code (4-digit)` matches the second subdivision of #strong[Box 1] (`IM 4` -\> `4xxx`, `IM 5` -\> `5xxx`, `IM 7` -\> `7xxx`).],
+    [#strong[3]], [#strong[Using `1000` Instead of `1051` / `3051` for Export of Inward Processing Goods]], [Garment/footwear factory exports finished goods manufactured from duty-suspended raw materials imported under `5100` but declares `1000` (outright domestic export).], [Raw material suspense accounts are not properly tracked or discharged under the inward processing/QIP reconciliation audit.], [Declare the exact export/re-export CPC (`1051` or `3051` with the corresponding QIP 3-digit national code) required by GDCE for inward processing/QIP factories.],
+    [#strong[4]], [#strong[Selecting a QIP National Code (`030`/`032`) for Non-Approved Commercial Goods]], [Declarant enters `030` or `032` for office supplies or spare parts that are not listed on the importer's approved CDC/GDCE Master List.], [Rejection during CNSW Master List write-off verification or severe penalty during Post-Clearance Audit (PCA) for unlawful duty evasion.], [Split the consignment into separate SAD item lines (or separate SADs where required): declare approved Master List items under the QIP code and non-Master List items under `4000-000` (duty paid).],
+    [#strong[5]], [#strong[Confusing FTA Tariff Preference (Box 36) with National Exemption (Box 37)]], [Attempting to claim an ASEAN `ATIGA` Certificate of Origin by changing `National Procedure Code (3-digit)` instead of entering `ATIGA` in #strong[Box 36] with `4000-000` in #strong[Box 37].], [Incorrect tax assessment or system rejection.], [For standard FTA imports, keep #strong[Box 37] as `4000` + `000` and enter the FTA code (`ATIGA`, `ACFTA`, `RCEP`, etc.) in #strong[Box 36].],
+  )]
+  , kind: table
+  )

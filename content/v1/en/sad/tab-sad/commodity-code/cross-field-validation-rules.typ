@@ -1,0 +1,12 @@
+ASYCUDA World performs comprehensive cross-field validation on Box 33 (#strong[33 - Commodity Code (HS)]) against item descriptions, supplementary units, origin, tariff preferences, and regulatory permits:
+
++ #strong[Box 33 vs. Box 31 (`packages-and-description-of-goods` --- 31 - Packages and Description of Goods):]
+  - Selecting #strong[HS Commodity Code (8-digit)] and #strong[National Precision Code 2] automatically populates the official #strong[Tariff Specification / HS Description] in Box 31. Furthermore, the #strong[Commercial Description of Goods] entered by the declarant in Box 31 must accurately describe the physical product, composition, function, and technical specifications justifying the declared HS code.
++ #strong[Box 33 vs. Box 41 (`supplementary-units` --- 41 - Supplementary Units):]
+  - Each 8-digit AHTN code in the Cambodia Customs Tariff specifies a mandatory #strong[Standard Statistical / Supplementary Unit] (e.g., `KGM` for kilograms, `NMB` / `U` for number/units, `LTR` for liters, `MTK` for square meters). When the tariff line requires a supplementary unit other than pure weight (`KGM`), Box 41 must be completed with the corresponding unit code and quantity.
++ #strong[Box 33 vs. Box 34 (`country-of-origin-code`) & Box 36 (`preference` --- 36 - Tariff Preference):]
+  - When a preferential tariff agreement code (e.g., `ATIGA`, `ACFTA`, `RCEP`, `CCFTA`, `CKFTA`) is claimed in Box 36, ASYCUDA World checks whether the declared #strong[HS Commodity Code (8-digit)] in Box 33 is included in Cambodia's preferential tariff reduction schedule for the Country of Origin declared in Box 34.
++ #strong[Box 33 vs. Box 44 (`additional-information` --- 44 - Additional Information / Documents) & Attached Documents (`tab-attached-document`):]
+  - If the declared #strong[HS Commodity Code (8-digit)] is listed under the #strong[Sub-Decree on Prohibited and Restricted Goods] (e.g., pharmaceuticals, telecommunications equipment, agricultural chemicals, motor vehicles, precursors), ASYCUDA World requires the corresponding permit/license reference code from the competent ministry in Box 44 / Attached Documents.
++ #strong[Box 33 vs. Box 47 (`calculation-of-taxes` --- 47 - Calculation of Taxes):]
+  - The combination of Box 33 (#strong[HS Commodity Code (8-digit)] + #strong[National Precision Code 2]), Box 36 (#strong[36 - Tariff Preference]), and Box 37 (#strong[37 - Customs Procedure]) directly drives the tax base and tax rates (`CD`, `ST`, `VAT`, `AT`, `ED`) calculated in Box 47.

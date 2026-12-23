@@ -1,0 +1,19 @@
+{
+  "code": "tab-valuation-note",
+  "title": "ផ្ទាំងកំណត់តម្លៃគិតពន្ធ",
+  "type": "tab",
+  "parent": "sad",
+  "order": 1,
+  "children": [
+    "sad/tab-valuation-note/valuation-note-general-segment",
+    "sad/tab-valuation-note/valuation-note-item"
+  ],
+  "path": "sad/tab-valuation-note",
+  "files": {
+    "introduction": [
+      "introduction.md",
+      "introduction.txt",
+      "introduction.typ"
+    ]
+  }
+}

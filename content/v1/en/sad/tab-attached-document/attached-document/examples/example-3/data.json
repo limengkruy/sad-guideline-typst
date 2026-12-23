@@ -1,0 +1,64 @@
+{
+  "component": "component-sad-tab-attached-document-attached-document",
+  "data": {
+    "item-number": 3,
+    "declarant-code": "K00123456791",
+    "declarant-name": "Kamimex Cambodia Ltd.",
+    "general-regime": "6",
+    "assessment-date": "25/03/2027",
+    "assessment-year": 2027,
+    "attachment-list": [
+      {
+        "date": "12/03/2025",
+        "reference": "INV-2025-004182",
+        "description": "Commercial invoice",
+        "document-code": "INV"
+      },
+      {
+        "date": "05/03/2025",
+        "reference": "WHL2510-04118",
+        "description": "Bill of lading",
+        "document-code": "BL"
+      },
+      {
+        "date": "12/03/2025",
+        "reference": "PL-2025-0412",
+        "description": "Packing list",
+        "document-code": "PL"
+      },
+      {
+        "date": "13/03/2025",
+        "reference": "ATIGA-D-2025-0304",
+        "description": "Certificate of origin (Form D)",
+        "document-code": "CO"
+      },
+      {
+        "date": "14/03/2025",
+        "reference": "PHY-TH-2025-0881",
+        "description": "Phytosanitary certificate",
+        "document-code": "PHY"
+      }
+    ],
+    "number-of-items": 4,
+    "assessment-number": 786,
+    "assessment-serial": "C",
+    "post-entry-number": 2,
+    "registration-date": "19/03/2027",
+    "registration-year": 2027,
+    "customs-office-code": "KHKOS",
+    "customs-office-name": "Sihanoukville Autonomous Port Customs and Excise Office",
+    "registration-number": 15422,
+    "registration-serial": "C",
+    "model-of-declaration": "IM",
+    "attached-document-code": "INV",
+    "attached-document-date": "12/03/2027",
+    "declarant-reference-year": 2027,
+    "declarant-reference-number": "JOB-2025-0444",
+    "attached-document-reference": "INV-2025-004184",
+    "attached-document-description": "Commercial invoice INV-2025-004184",
+    "attached-document-license-item": 2,
+    "attached-document-written-off-uom": "",
+    "attached-document-license-item-name": "",
+    "attached-document-written-off-amount": 2.0
+  }
+}

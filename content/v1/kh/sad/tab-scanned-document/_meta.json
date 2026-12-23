@@ -1,0 +1,18 @@
+{
+  "code": "tab-scanned-document",
+  "title": "ផ្ទាំងឯកសារស្កេនភ្ជាប់",
+  "type": "tab",
+  "parent": "sad",
+  "order": 5,
+  "children": [
+    "sad/tab-scanned-document/scanned-document"
+  ],
+  "path": "sad/tab-scanned-document",
+  "files": {
+    "introduction": [
+      "introduction.md",
+      "introduction.txt",
+      "introduction.typ"
+    ]
+  }
+}

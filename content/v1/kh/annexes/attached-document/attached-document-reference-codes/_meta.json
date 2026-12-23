@@ -1,0 +1,22 @@
+{
+  "code": "attached-document-reference-codes",
+  "title": "កូដយោងឯកសារភ្ជាប់អមប្រតិវេទន៍គយ",
+  "type": "section",
+  "parent": "annexes/attached-document",
+  "order": 0,
+  "children": [],
+  "path": "annexes/attached-document/attached-document-reference-codes",
+  "files": {
+    "description": [
+      "description.md",
+      "description.txt",
+      "description.typ"
+    ],
+    "code-table": [
+      "code-table.json",
+      "code-table.md",
+      "code-table.txt",
+      "code-table.typ"
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+Example 1: Qualified Investment Project ( QIP ) Master List Multi-Item Quota Deduction ( IM 5 )
+
+Scenario: A garment manufacturer ( GOLDEN STAR APPAREL (CAMBODIA) CO., LTD. ) lodges an IM 5 declaration ( C-61204 / A-61188 on 22/11/2026 ) at Phnom Penh Dry Port Customs ( KHPNH ) for 2 raw material items imported under its approved CDC/GDCE QIP Master List ( CDC-ML-2026-00412 ). Item 1 deducts 15,000 KGM of dyed woven cotton fabric ( HS 52083200 ) from an initial quota of 100,000 KGM ( 40,000 KGM previously used, leaving 45,000 KGM ), and Item 2 deducts 2,500 KGM of polyester sewing thread ( HS 54011090 ).

@@ -1,0 +1,71 @@
+{
+  "code": "office-of-lodgement-destination",
+  "title": "A - OFFICE OF LODGEMENT/DESTINATION",
+  "type": "box",
+  "parent": "sad/tab-sad",
+  "order": 0,
+  "children": [],
+  "path": "sad/tab-sad/office-of-lodgement-destination",
+  "files": {
+    "description-and-introduction": [
+      "description-and-introduction.md",
+      "description-and-introduction.txt",
+      "description-and-introduction.typ"
+    ],
+    "filling-condition": [
+      "filling-condition.md",
+      "filling-condition.txt",
+      "filling-condition.typ"
+    ],
+    "filling-method-and-data-validation": [
+      "filling-method-and-data-validation.md",
+      "filling-method-and-data-validation.txt",
+      "filling-method-and-data-validation.typ"
+    ],
+    "cross-field-validation-rules": [
+      "cross-field-validation-rules.md",
+      "cross-field-validation-rules.txt",
+      "cross-field-validation-rules.typ"
+    ],
+    "reference-codes-and-explanations": [
+      "reference-codes-and-explanations.md",
+      "reference-codes-and-explanations.txt",
+      "reference-codes-and-explanations.typ"
+    ],
+    "common-errors": [
+      "common-errors.md",
+      "common-errors.txt",
+      "common-errors.typ"
+    ],
+    "examples": {
+      "example-1": [
+        "examples/example-1/content.md",
+        "examples/example-1/content.txt",
+        "examples/example-1/content.typ",
+        "examples/example-1/data.json"
+      ],
+      "example-2": [
+        "examples/example-2/content.md",
+        "examples/example-2/content.txt",
+        "examples/example-2/content.typ",
+        "examples/example-2/data.json"
+      ],
+      "example-3": [
+        "examples/example-3/content.md",
+        "examples/example-3/content.txt",
+        "examples/example-3/content.typ",
+        "examples/example-3/data.json"
+      ]
+    },
+    "notes": [
+      "notes.md",
+      "notes.txt",
+      "notes.typ"
+    ],
+    "references": [
+      "references.md",
+      "references.txt",
+      "references.typ"
+    ]
+  }
+}

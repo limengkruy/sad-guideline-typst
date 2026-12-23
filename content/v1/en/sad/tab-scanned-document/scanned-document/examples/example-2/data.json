@@ -1,0 +1,41 @@
+{
+  "component": "component-sad-tab-scanned-document-scanned-document",
+  "data": {
+    "company-code": "K012988232",
+    "declarant-code": "K00123456790",
+    "declarant-name": "Kamimex Cambodia Ltd.",
+    "general-regime": "5",
+    "assessment-date": "25/03/2026",
+    "assessment-year": 2026,
+    "attachment-list": [
+      {
+        "uploaded": "19/03/2025 09:12",
+        "file-name": "INV-2025-004182.pdf",
+        "file-type": "PDF"
+      },
+      {
+        "uploaded": "19/03/2025 09:14",
+        "file-name": "BL-WHL2510-04118.pdf",
+        "file-type": "PDF"
+      },
+      {
+        "uploaded": "19/03/2025 09:16",
+        "file-name": "packing-list-0412.jpg",
+        "file-type": "JPEG"
+      }
+    ],
+    "number-of-items": 3,
+    "assessment-number": 785,
+    "assessment-serial": "C",
+    "post-entry-number": 1,
+    "registration-date": "19/03/2026",
+    "registration-year": 2026,
+    "customs-office-code": "KHKOS",
+    "customs-office-name": "Sihanoukville Autonomous Port Customs and Excise Office",
+    "registration-number": 15421,
+    "registration-serial": "C",
+    "model-of-declaration": "IM",
+    "declarant-reference-year": 2026,
+    "declarant-reference-number": "JOB-2025-0443"
+  }
+}

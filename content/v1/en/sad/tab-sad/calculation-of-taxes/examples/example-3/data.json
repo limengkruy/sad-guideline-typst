@@ -1,0 +1,41 @@
+{
+  "component": "component-sad-tab-sad-calculation-of-taxes",
+  "data": {
+    "tax-list": [
+      {
+        "tax-base": 51840000.0,
+        "tax-type": "COP",
+        "duty-rate": "12.50",
+        "tax-amount": 6480000.0,
+        "item-number": "1-2",
+        "payment-mode": "Cash (CBS)"
+      },
+      {
+        "tax-base": 51840000.0,
+        "tax-type": "SOP",
+        "duty-rate": "0.00",
+        "tax-amount": 0.0,
+        "item-number": "1-2",
+        "payment-mode": "-"
+      },
+      {
+        "tax-base": 58320000.0,
+        "tax-type": "VOP",
+        "duty-rate": "10.00",
+        "tax-amount": 5832000.0,
+        "item-number": "1-2",
+        "payment-mode": "Cash (CBS)"
+      },
+      {
+        "tax-base": 51840000.0,
+        "tax-type": "FEE",
+        "duty-rate": "0.15",
+        "tax-amount": 77760.0,
+        "item-number": "-",
+        "payment-mode": "Cash (CBS)"
+      }
+    ],
+    "total-tax-mp": "(sign) SOK SOPHEA",
+    "total-tax-amount": 12389762.0
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "code": "selection-criteria-reference-codes",
+  "title": "កូដយោងលក្ខណៈវិនិច្ឆ័យជ្រើសរើសសម្រាប់ការត្រួតពនិត្យ",
+  "type": "section",
+  "parent": "annexes/selection-criteria",
+  "order": 0,
+  "children": [],
+  "path": "annexes/selection-criteria/selection-criteria-reference-codes",
+  "files": {
+    "description": [
+      "description.md",
+      "description.txt",
+      "description.typ"
+    ],
+    "code-table": [
+      "code-table.json",
+      "code-table.md",
+      "code-table.txt",
+      "code-table.typ"
+    ]
+  }
+}

@@ -1,33 +1,17 @@
 #import "../../../../../lib/sad-box.typ": *
 
-#let title = [ប្រអប់ទី១៧ - កូដប្រទេសគម្យដ្ឋាន]
-#let overview = [
-  #text(tracking:0.0em)[
-    ប្រទេសគម្យដ្ឋាន សំដៅលើប្រទេសដែលជាគោលដៅចុងក្រោយបង្អស់នៃការដឹកជញ្ជូនទំនិញ។ ព័ត៌មាននេះមានសារៈសំខាន់ជាយុទ្ធសាស្ត្រក្នុងការជួយរដ្ឋបាលគយតាមដានទិសដៅនៃចរន្តទំនិញអន្តរជាតិ ការចងក្រងស្ថិតិពាណិជ្ជកម្ម និងការត្រួតពិនិត្យអនុលោមភាពច្បាប់ ជាពិសេសសម្រាប់ប្រតិបត្តិការ នាំចូល នាំចេញ និងឆ្លងកាត់ ព្រមទាំងជួយធុរជនក្នុងការផ្ទៀងផ្ទាត់ឯកសារដឹកជញ្ជូន និងកិច្ចសន្យាពាណិជ្ជកម្មឱ្យស្របគ្នានឹងគោលដៅចុងក្រោយនៃទំនិញ។
-  ]
-]
-#let filling-condition = [#filling-condition-option.optional]
-#let filling-method = [
-  ប្រអប់នេះត្រូវបានបែងចែកជា៣ផ្នែក៖
-  - ប្រអប់លេខ១ សម្រាប់បង្ហាញឈ្មោះប្រទេសគម្យដ្ឋាន ស្របតាមការបំពេញកូដនៅប្រអប់លេខ២
-  - ប្រអប់លេខ២ សម្រាប់បំពេញកូដប្រទេសគម្យដ្ឋាន
-  - ប្រអប់លេខ៣ សម្រាប់បំពេញកូដតំបន់គម្យដ្ឋាន
-]
-#let cross-field = []
-#let reference-code = text(tracking:-0.03em)[កូដប្រទេសត្រូវបានប្រើប្រាស់កូដស្តង់ដារ២តួអក្សរ #text(font: body-font-no-auto)[(ISO 3166-1 alpha-2)]]
-#let example = [
-  ក្រុមហ៊ុននៅប្រទេសកម្ពុជានាំចេញទំនិញទៅសហរដ្ឋអាម៉េរិក ហើយត្រូវផ្ទេរនាវានៅប្រទេសសិង្ហបុរី ដូចនេះប្រអប់ទី១៧ ត្រូវតែបំពេញជា សហរដ្ឋអាម៉េរិក។
-  #align(center)[#country-of-destination-box(country-name: "United States", country-code: "US", region-code: " ")]
-]
-#let common-error = [ការភាន់ច្រឡំរវាង ប្រទេសគម្យដ្ឋាន ជាមួយនឹង ប្រទេសគោលដៅដំបូងនៅប្រអប់ទី១០។
-]
-#let note = [
-  ព័ត៌មានប្រទេសគោលដៅ សម្រាប់បញ្ជាក់ពីប្រទេសចុងទីដែលទំនិញនឹងធ្វើដំណើរទៅដល់។ ក្នុងករណីការដឹកជញ្ជូនត្រង់ដោយគ្មានការឆ្លងកាត់ ឬផ្ទេរទំនិញនៅប្រទេសទី៣ ប្រទេសគោលដៅចុងក្រោយនឹងត្រូវបំពេញដូចគ្នាទៅនឹងកូដក្នុងប្រអប់ទី១០។
-]
-#let reference-document = [
-  - ឯកសារយោងទី១
-  - ឯកសារយោងទី២
-]
+#let node = "sad/tab-sad/country-of-destination"
+#let meta = node-meta(node)
+#let title = meta.title
+#let overview = node-md(node, "description-and-introduction")
+#let filling-condition = node-md(node, "filling-condition")
+#let filling-method = node-md(node, "filling-method-and-data-validation")
+#let cross-field = node-md(node, "cross-field-validation-rules")
+#let reference-code = node-md(node, "reference-codes-and-explanations")
+#let example = node-examples(node, draw: country-of-destination-box)
+#let common-error = node-md(node, "common-errors")
+#let note = node-md(node, "notes")
+#let reference-document = node-md(node, "references")
 
 // ============ Content Generation ============
 

@@ -1,0 +1,4 @@
+1. Law on Customs of the Kingdom of Cambodia (2007): Promulgated by Royal Kram No. NS/RKM/0707/017 dated 20 July 2007 - Articles 10–20 and 29–34 governing import, export, transit, warehousing, and temporary admission customs regimes.
+2. Prakas No. 1447 MEF.BK (dated 26 December 2007): Issued by the Ministry of Economy and Finance (MEF) on Provisions and Procedures on Customs Declaration, Appendix A, Box 1 (Declaration) completion rules and regime codes (IM, EX, and general procedure digits).
+3. Instruction No. 1308 GDCE (dated 24 November 2009): Issued by the General Department of Customs and Excise of Cambodia (GDCE) on Detailed Procedures and Responsibilities in Functioning Customs Declarations (SAD) through Electronic Means.
+4. GDCE ASYCUDA World Regime and Procedure Code Table: Official configuration of Declaration Models (Sub-box 1), General Procedure Codes (Sub-box 2), and Transit Sub-Models (Sub-box 3) linked to Box 37 Customs Procedure Codes (CPC).

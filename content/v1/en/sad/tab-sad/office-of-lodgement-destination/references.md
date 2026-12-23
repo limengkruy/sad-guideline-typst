@@ -1,0 +1,5 @@
+1. **Law on Customs of the Kingdom of Cambodia (2007):** Promulgated by Royal Kram No. NS/RKM/0707/017 dated 20 July 2007 - specifically Articles 29–34 governing the lodgement, competent customs office, registration, and verification of customs declarations.
+2. **Prakas No. 1447 MEF.BK (dated 26 December 2007):** Issued by the Ministry of Economy and Finance (MEF) on *Provisions and Procedures on Customs Declaration*, establishing the Single Administrative Document (SAD) and Box A completion rules.
+3. **Instruction No. 1308 GDCE (dated 24 November 2009):** Issued by the General Department of Customs and Excise of Cambodia (GDCE) on *Detailed Procedures and Responsibilities in Functioning Customs Declarations (SAD) through Electronic Means*.
+4. **Prakas No. 788 MEF.BrK (dated 15 November 2021) & GDCE Instruction No. 3133/25:** Governing the *Procedure of Pre-Arrival Processing*, advance declaration lodgement (`Pre-lodged Flag`), arrival confirmation, and manifest write-off.
+5. **GDCE ASYCUDA World Reference Tables:** Official Cambodian Customs Office Code Directory and Manifest Registration Reference Format maintained in the live ASYCUDA World system.

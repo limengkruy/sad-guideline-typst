@@ -1,0 +1,18 @@
+{
+  "code": "tab-asw-scanned-document",
+  "title": "ផ្ទាំងឯកសារស្កេនបញ្ជតែមួយអាស៊ាន",
+  "type": "tab",
+  "parent": "sad",
+  "order": 6,
+  "children": [
+    "sad/tab-asw-scanned-document/asw-scanned-document"
+  ],
+  "path": "sad/tab-asw-scanned-document",
+  "files": {
+    "introduction": [
+      "introduction.md",
+      "introduction.txt",
+      "introduction.typ"
+    ]
+  }
+}

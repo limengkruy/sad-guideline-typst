@@ -1,0 +1,22 @@
+{
+  "code": "incoterms-reference-codes",
+  "title": "កូដយោងលក្ខខណ្ឌប្រគល់ទទួល",
+  "type": "section",
+  "parent": "annexes/incoterms",
+  "order": 0,
+  "children": [],
+  "path": "annexes/incoterms/incoterms-reference-codes",
+  "files": {
+    "description": [
+      "description.md",
+      "description.txt",
+      "description.typ"
+    ],
+    "code-table": [
+      "code-table.json",
+      "code-table.md",
+      "code-table.txt",
+      "code-table.typ"
+    ]
+  }
+}

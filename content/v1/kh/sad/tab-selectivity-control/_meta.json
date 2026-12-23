@@ -1,0 +1,18 @@
+{
+  "code": "tab-selectivity-control",
+  "title": "ផ្ទាំងត្រួតពិនិត្យ",
+  "type": "tab",
+  "parent": "sad",
+  "order": 8,
+  "children": [
+    "sad/tab-selectivity-control/selectivity-control"
+  ],
+  "path": "sad/tab-selectivity-control",
+  "files": {
+    "introduction": [
+      "introduction.md",
+      "introduction.txt",
+      "introduction.typ"
+    ]
+  }
+}

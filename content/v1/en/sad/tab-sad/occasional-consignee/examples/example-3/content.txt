@@ -1,0 +1,3 @@
+Example 3: Intentional Validation Error - Invalid Nationality Code, Expired ID, and Missing Address
+
+In this invalid scenario for an occasional trader declaration, the declarant enters a three-letter code ("KHM") instead of a two-letter ISO code in Nationality / Country Code, enters an expired date in an invalid format ("2020-01-15") in ID Validity / Expiry Date, and leaves Occasional Trader Address & Info blank (""). ASYCUDA World rejects the declaration because "KHM" violates the 2-letter ISO 3166-1 alpha-2 format, the identity document date is both improperly formatted and expired prior to the declaration registration date, and the occasional trader's name and address are missing.
